@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:49:20.002983+00:00",
+  "generated_at": "2026-12-06T14:40:42.380107+00:00",
   "legs_enabled": [
     "value",
     "prediction",
@@ -19,9 +19,9 @@
     "max_stake_pct": 2.5
   },
   "performance": {
-    "settled_bets": 10219,
+    "settled_bets": 10240,
     "win_rate_pct": 43.2,
-    "roi_pct": 4.32,
+    "roi_pct": 4.3,
     "clv_beat_pct": null
   },
   "all_books": [
@@ -41,21 +41,13 @@
     "Betsson",
     "Betsson (IT)",
     "Betway",
-    "bk:187",
-    "bk:278",
-    "bk:294",
-    "bk:295",
-    "bk:297",
-    "bk:34",
-    "bk:469",
+    "bk:126",
     "bk:485",
-    "bk:496",
-    "bk:61",
-    "bk:701",
-    "bk:71",
-    "bk:744",
+    "bk:487",
     "bk:759",
-    "bk:810",
+    "bk:77",
+    "bk:802",
+    "bk:804",
     "Bwin",
     "DafaSports",
     "DaznBet",
@@ -102,63 +94,218 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Europe UEFA Champions League",
+      "league": "Asia AFC Champions League",
       "event": {
-        "home": "FC Barcelona",
-        "away": "Manchester City",
+        "home": "Pakhtakor",
+        "away": "Tractor Sazi",
+        "commence": "2026-12-07T13:45:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Pakhtakor",
+          "book": "Ladbrokes",
+          "odds": 3.0,
+          "stake_pct": 2.14,
+          "fair_prob": 0.3904
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 17.12
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.561,
+      "stake_amount": 21.41,
+      "n_books": 10,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Africa CAF Champions League",
+      "event": {
+        "home": "Wiliete SC",
+        "away": "Petro de Luanda",
+        "commence": "2026-12-06T16:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Petro de Luanda",
+          "book": "MelBet",
+          "odds": 2.55,
+          "stake_pct": 2.5,
+          "fair_prob": 0.4543
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 15.86
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.201,
+      "stake_amount": 25.0,
+      "n_books": 13,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "England Championship",
+      "event": {
+        "home": "Birmingham City",
+        "away": "Watford",
         "commence": "2026-12-08T20:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Manchester City",
-          "book": "Unibet",
-          "odds": 3.9,
-          "stake_pct": 1.35,
-          "fair_prob": 0.2965
+          "selection": "Watford",
+          "book": "bwin",
+          "odds": 7.25,
+          "stake_pct": 0.55,
+          "fair_prob": 0.1568
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 15.64
+        "value": 13.64
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.372,
-      "stake_amount": 13.49,
+      "fair_odds": 6.38,
+      "stake_amount": 5.46,
+      "n_books": 12,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Europe UEFA Champions League",
+      "event": {
+        "home": "Roma",
+        "away": "Sporting CP",
+        "commence": "2026-12-08T20:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Sporting CP",
+          "book": "bet365",
+          "odds": 6.5,
+          "stake_pct": 0.61,
+          "fair_prob": 0.1745
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 13.44
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 5.73,
+      "stake_amount": 6.11,
       "n_books": 14,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Serbia SuperLiga",
+      "league": "Italy Serie B",
       "event": {
-        "home": "Radnički Kragujevac",
-        "away": "Partizan",
-        "commence": "2026-12-06T12:00:00+00:00"
+        "home": "Vicenza",
+        "away": "Mantova",
+        "commence": "2026-12-08T14:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Mantova",
+          "book": "Unibet",
+          "odds": 2.43,
+          "stake_pct": 1.89,
+          "fair_prob": 0.4561
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 10.84
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.192,
+      "stake_amount": 18.95,
+      "n_books": 10,
+      "official": true
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Asia AFC Champions League",
+      "event": {
+        "home": "Al Wasl",
+        "away": "Al Ittihad",
+        "commence": "2026-12-07T16:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Al Wasl",
+          "book": "bwin",
+          "odds": 2.85,
+          "stake_pct": 1.46,
+          "fair_prob": 0.3887
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 10.78
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.573,
+      "stake_amount": 14.57,
+      "n_books": 11,
+      "official": true
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Norway Eliteserien",
+      "event": {
+        "home": "HamKam",
+        "away": "Sandefjord",
+        "commence": "2026-12-06T18:15:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
           "selection": "Draw",
           "book": "bet365",
-          "odds": 3.7,
-          "stake_pct": 1.37,
-          "fair_prob": 0.3104
+          "odds": 3.8,
+          "stake_pct": 0.93,
+          "fair_prob": 0.2906
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 14.83
+        "value": 10.43
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.222,
-      "stake_amount": 13.73,
-      "n_books": 11,
+      "fair_odds": 3.441,
+      "stake_amount": 9.31,
+      "n_books": 14,
       "official": true
     },
     {
@@ -195,156 +342,63 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Norway Eliteserien",
+      "league": "Europe UEFA Champions League",
       "event": {
-        "home": "HamKam",
-        "away": "Sandefjord",
-        "commence": "2026-12-06T18:15:00+00:00"
+        "home": "FC Barcelona",
+        "away": "Manchester City",
+        "commence": "2026-12-08T20:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Manchester City",
+          "book": "Unibet",
+          "odds": 3.9,
+          "stake_pct": 0.85,
+          "fair_prob": 0.2816
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 9.84
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 3.551,
+      "stake_amount": 8.48,
+      "n_books": 14,
+      "official": true
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Serbia SuperLiga",
+      "event": {
+        "home": "Radnički Niš",
+        "away": "IMT Novi Beograd",
+        "commence": "2026-12-07T12:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
           "selection": "Draw",
           "book": "bet365",
-          "odds": 3.8,
-          "stake_pct": 0.9,
-          "fair_prob": 0.2898
+          "odds": 3.4,
+          "stake_pct": 0.85,
+          "fair_prob": 0.3182
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 10.13
+        "value": 8.18
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.451,
-      "stake_amount": 9.04,
-      "n_books": 13,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Germany 3. Liga",
-      "event": {
-        "home": "Hoffenheim II",
-        "away": "Saarbrucken",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Hoffenheim II",
-          "book": "Unibet",
-          "odds": 2.35,
-          "stake_pct": 1.8,
-          "fair_prob": 0.4669
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 9.73
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.142,
-      "stake_amount": 18.02,
-      "n_books": 12,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Turkey 1. Lig",
-      "event": {
-        "home": "Fatih Karagümrük",
-        "away": "Van BB",
-        "commence": "2026-12-07T17:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Van BB",
-          "book": "Unibet",
-          "odds": 4.5,
-          "stake_pct": 0.66,
-          "fair_prob": 0.2429
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 9.29
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 4.118,
-      "stake_amount": 6.63,
-      "n_books": 12,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain Segunda División",
-      "event": {
-        "home": "Ceuta",
-        "away": "Albacete Balompié",
-        "commence": "2026-12-06T17:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Albacete Balompié",
-          "book": "Unibet",
-          "odds": 2.65,
-          "stake_pct": 1.34,
-          "fair_prob": 0.4108
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 8.87
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.434,
-      "stake_amount": 13.44,
-      "n_books": 13,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Africa CAF Champions League",
-      "event": {
-        "home": "Nouadhibou",
-        "away": "ES Tunis",
-        "commence": "2026-12-06T19:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "ES Tunis",
-          "book": "MelBet",
-          "odds": 1.59,
-          "stake_pct": 2.5,
-          "fair_prob": 0.6832
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 8.62
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.464,
-      "stake_amount": 25.0,
-      "n_books": 9,
+      "fair_odds": 3.143,
+      "stake_amount": 8.52,
+      "n_books": 10,
       "official": true
     },
     {
@@ -381,33 +435,64 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Serbia SuperLiga",
+      "league": "England Championship",
       "event": {
-        "home": "Radnički Niš",
-        "away": "IMT Novi Beograd",
-        "commence": "2026-12-07T12:00:00+00:00"
+        "home": "West Bromwich Albion",
+        "away": "Cardiff City",
+        "commence": "2026-12-08T19:45:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "IMT Novi Beograd",
+          "selection": "West Bromwich Albion",
           "book": "Unibet",
-          "odds": 2.43,
-          "stake_pct": 1.16,
-          "fair_prob": 0.4389
+          "odds": 1.85,
+          "stake_pct": 2.09,
+          "fair_prob": 0.5789
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 6.66
+        "value": 7.1
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 2.278,
-      "stake_amount": 11.64,
-      "n_books": 8,
+      "fair_odds": 1.727,
+      "stake_amount": 20.88,
+      "n_books": 11,
       "official": true
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Turkey 1. Lig",
+      "event": {
+        "home": "Fatih Karagümrük",
+        "away": "Van BB",
+        "commence": "2026-12-07T17:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Van BB",
+          "book": "Unibet",
+          "odds": 4.5,
+          "stake_pct": 0.5,
+          "fair_prob": 0.2377
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 6.97
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 4.207,
+      "stake_amount": 4.98,
+      "n_books": 13,
+      "official": false
     },
     {
       "type": "value",
@@ -443,33 +528,95 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "England Championship",
+      "league": "Turkey 1. Lig",
       "event": {
-        "home": "Birmingham City",
-        "away": "Watford",
-        "commence": "2026-12-08T20:00:00+00:00"
+        "home": "76 Iğdır Belediyespor",
+        "away": "Sivasspor",
+        "commence": "2026-12-07T14:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Watford",
-          "book": "bwin",
-          "odds": 7.25,
-          "stake_pct": 0.22,
-          "fair_prob": 0.1455
+          "selection": "76 Iğdır Belediyespor",
+          "book": "Unibet",
+          "odds": 1.47,
+          "stake_pct": 2.5,
+          "fair_prob": 0.722
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 5.46
+        "value": 6.13
       },
-      "confidence": 0.738,
+      "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 6.874,
-      "stake_amount": 2.18,
-      "n_books": 7,
-      "official": false
+      "fair_odds": 1.385,
+      "stake_amount": 25.0,
+      "n_books": 13,
+      "official": true
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Italy Serie B",
+      "event": {
+        "home": "Ascoli",
+        "away": "Juve Stabia",
+        "commence": "2026-12-08T16:15:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Ascoli",
+          "book": "Unibet",
+          "odds": 1.92,
+          "stake_pct": 1.58,
+          "fair_prob": 0.5512
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 5.83
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.814,
+      "stake_amount": 15.85,
+      "n_books": 10,
+      "official": true
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Serbia SuperLiga",
+      "event": {
+        "home": "Radnički Niš",
+        "away": "IMT Novi Beograd",
+        "commence": "2026-12-07T12:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "IMT Novi Beograd",
+          "book": "Unibet",
+          "odds": 2.43,
+          "stake_pct": 0.99,
+          "fair_prob": 0.4349
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 5.67
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.3,
+      "stake_amount": 9.92,
+      "n_books": 10,
+      "official": true
     },
     {
       "type": "value",
@@ -486,176 +633,83 @@
           "selection": "Draw",
           "book": "1xbet",
           "odds": 3.63,
-          "stake_pct": 0.49,
-          "fair_prob": 0.2898
+          "stake_pct": 0.5,
+          "fair_prob": 0.29
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 5.2
+        "value": 5.28
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.45,
-      "stake_amount": 4.95,
-      "n_books": 13,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Netherlands Eerste Divisie",
-      "event": {
-        "home": "Den Bosch",
-        "away": "Ajax II",
-        "commence": "2026-12-06T15:45:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Ajax II",
-          "book": "Unibet",
-          "odds": 3.6,
-          "stake_pct": 0.48,
-          "fair_prob": 0.2917
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 5.01
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.428,
-      "stake_amount": 4.82,
-      "n_books": 13,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Romania Liga II",
-      "event": {
-        "home": "FC Bacău",
-        "away": "Chindia Târgovişte",
-        "commence": "2026-12-06T10:00:00+00:00"
-      },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Under 2.5",
-          "book": "bet365",
-          "odds": 2.2,
-          "stake_pct": 1.0,
-          "fair_prob": 0.4763
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 4.78
-      },
-      "confidence": 0.55,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.1,
-      "stake_amount": 9.96,
-      "n_books": 4,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Europe UEFA Champions League",
-      "event": {
-        "home": "Manchester United",
-        "away": "RB Leipzig",
-        "commence": "2026-12-08T20:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "RB Leipzig",
-          "book": "1xbet",
-          "odds": 3.43,
-          "stake_pct": 0.45,
-          "fair_prob": 0.3044
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 4.41
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.285,
-      "stake_amount": 4.53,
+      "fair_odds": 3.448,
+      "stake_amount": 5.02,
       "n_books": 14,
       "official": true
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Australia A-League",
+      "league": "Turkey 1. Lig",
       "event": {
-        "home": "Wellington Phoenix",
-        "away": "Adelaide United",
-        "commence": "2026-12-06T02:00:00+00:00"
+        "home": "Mardin BB",
+        "away": "Sarıyer",
+        "commence": "2026-12-07T14:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Adelaide United",
-          "book": "MansionBet",
-          "odds": 3.75,
-          "stake_pct": 0.38,
-          "fair_prob": 0.2779
+          "selection": "Mardin BB",
+          "book": "Unibet",
+          "odds": 1.9,
+          "stake_pct": 1.38,
+          "fair_prob": 0.5524
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 4.23
+        "value": 4.97
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.598,
-      "stake_amount": 3.84,
-      "n_books": 15,
+      "fair_odds": 1.81,
+      "stake_amount": 13.79,
+      "n_books": 13,
       "official": true
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Africa CAF Champions League",
+      "league": "England Championship",
       "event": {
-        "home": "Wiliete SC",
-        "away": "Petro de Luanda",
-        "commence": "2026-12-06T16:00:00+00:00"
+        "home": "Swansea City",
+        "away": "Bolton Wanderers",
+        "commence": "2026-12-08T19:45:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Petro de Luanda",
-          "book": "MelBet",
-          "odds": 2.55,
-          "stake_pct": 0.66,
-          "fair_prob": 0.4083
+          "selection": "Bolton Wanderers",
+          "book": "Unibet",
+          "odds": 4.7,
+          "stake_pct": 0.31,
+          "fair_prob": 0.2225
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 4.11
+        "value": 4.56
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 2.449,
-      "stake_amount": 6.63,
+      "fair_odds": 4.495,
+      "stake_amount": 3.08,
       "n_books": 9,
-      "official": true
+      "official": false
     },
     {
       "type": "value",
@@ -691,157 +745,95 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Greece Super League",
+      "league": "England Premier League",
       "event": {
-        "home": "Panathinaikos",
-        "away": "Aris",
-        "commence": "2026-12-06T15:30:00+00:00"
+        "home": "Tottenham Hotspur",
+        "away": "Arsenal",
+        "commence": "2026-12-06T16:30:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Panathinaikos",
-          "book": "Unibet",
-          "odds": 1.42,
-          "stake_pct": 2.36,
-          "fair_prob": 0.7322
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 3.97
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.366,
-      "stake_amount": 23.62,
-      "n_books": 13,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Serbia SuperLiga",
-      "event": {
-        "home": "Mačva Šabac",
-        "away": "Radnik Surdulica",
-        "commence": "2026-12-06T14:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
+          "selection": "Arsenal",
           "book": "1xbet",
-          "odds": 3.29,
-          "stake_pct": 0.41,
-          "fair_prob": 0.3155
+          "odds": 2.07,
+          "stake_pct": 0.83,
+          "fair_prob": 0.5003
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 3.78
+        "value": 3.55
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.17,
-      "stake_amount": 4.13,
-      "n_books": 12,
+      "fair_odds": 1.999,
+      "stake_amount": 8.3,
+      "n_books": 14,
       "official": true
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Croatia Prva HNL",
+      "league": "Europe UEFA Champions League",
       "event": {
-        "home": "Dinamo Zagreb",
-        "away": "Osijek",
-        "commence": "2026-12-06T17:00:00+00:00"
+        "home": "Manchester United",
+        "away": "RB Leipzig",
+        "commence": "2026-12-08T20:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Dinamo Zagreb",
-          "book": "Unibet",
-          "odds": 1.24,
-          "stake_pct": 2.5,
-          "fair_prob": 0.8368
+          "selection": "RB Leipzig",
+          "book": "1xbet",
+          "odds": 3.43,
+          "stake_pct": 0.35,
+          "fair_prob": 0.3015
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 3.77
+        "value": 3.42
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.195,
-      "stake_amount": 25.0,
-      "n_books": 12,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Turkey 1. Lig",
-      "event": {
-        "home": "Mardin BB",
-        "away": "Sarıyer",
-        "commence": "2026-12-07T14:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Mardin BB",
-          "book": "Unibet",
-          "odds": 1.9,
-          "stake_pct": 1.05,
-          "fair_prob": 0.5461
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 3.76
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.831,
-      "stake_amount": 10.46,
-      "n_books": 12,
+      "fair_odds": 3.316,
+      "stake_amount": 3.52,
+      "n_books": 14,
       "official": true
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "England Championship",
+      "league": "Africa CAF Champions League",
       "event": {
-        "home": "Swansea City",
-        "away": "Bolton Wanderers",
-        "commence": "2026-12-08T19:45:00+00:00"
+        "home": "Colombe",
+        "away": "Simba",
+        "commence": "2026-12-06T16:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Bolton Wanderers",
+          "selection": "Colombe",
           "book": "Unibet",
-          "odds": 4.7,
-          "stake_pct": 0.24,
-          "fair_prob": 0.2204
+          "odds": 3.75,
+          "stake_pct": 0.3,
+          "fair_prob": 0.2756
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 3.58
+        "value": 3.35
       },
-      "confidence": 0.738,
+      "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 4.538,
-      "stake_amount": 2.42,
-      "n_books": 7,
-      "official": false
+      "fair_odds": 3.629,
+      "stake_amount": 3.04,
+      "n_books": 12,
+      "official": true
     },
     {
       "type": "value",
@@ -858,225 +850,39 @@
           "selection": "Draw",
           "book": "1xbet",
           "odds": 3.46,
-          "stake_pct": 0.36,
-          "fair_prob": 0.2992
+          "stake_pct": 0.31,
+          "fair_prob": 0.2979
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 3.54
+        "value": 3.08
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.342,
-      "stake_amount": 3.6,
-      "n_books": 13,
+      "fair_odds": 3.357,
+      "stake_amount": 3.13,
+      "n_books": 14,
       "official": true
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Serbia SuperLiga",
+      "league": "Netherlands Eerste Divisie",
       "event": {
-        "home": "Radnički Niš",
-        "away": "IMT Novi Beograd",
-        "commence": "2026-12-07T12:00:00+00:00"
+        "home": "PSV II",
+        "away": "De Graafschap",
+        "commence": "2026-12-07T19:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Draw",
-          "book": "bet365",
-          "odds": 3.4,
-          "stake_pct": 0.37,
-          "fair_prob": 0.3045
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 3.52
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.284,
-      "stake_amount": 3.67,
-      "n_books": 8,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Morocco Botola Pro",
-      "event": {
-        "home": "FUS Rabat",
-        "away": "Ittihad Tanger",
-        "commence": "2026-12-06T20:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "FUS Rabat",
+          "selection": "De Graafschap",
           "book": "Unibet",
-          "odds": 2.14,
-          "stake_pct": 0.77,
-          "fair_prob": 0.4837
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 3.52
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.067,
-      "stake_amount": 7.71,
-      "n_books": 9,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Italy Serie B",
-      "event": {
-        "home": "Carrarese",
-        "away": "Pisa",
-        "commence": "2026-12-08T14:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Pisa",
-          "book": "Unibet",
-          "odds": 2.3,
-          "stake_pct": 0.64,
-          "fair_prob": 0.4493
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 3.33
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.226,
-      "stake_amount": 6.4,
-      "n_books": 9,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Czech Republic First League",
-      "event": {
-        "home": "Baník Ostrava",
-        "away": "Hradec Králové",
-        "commence": "2026-12-06T17:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Hradec Králové",
-          "book": "Unibet",
-          "odds": 3.1,
-          "stake_pct": 0.39,
-          "fair_prob": 0.3333
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 3.32
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.0,
-      "stake_amount": 3.95,
-      "n_books": 13,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Greece Super League",
-      "event": {
-        "home": "Asteras Tripolis",
-        "away": "Kifisia",
-        "commence": "2026-12-06T14:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "bwin",
-          "odds": 3.2,
-          "stake_pct": 0.37,
-          "fair_prob": 0.3227
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 3.26
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.099,
-      "stake_amount": 3.7,
-      "n_books": 13,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Greece Super League",
-      "event": {
-        "home": "Kalamata",
-        "away": "Levadiakos",
-        "commence": "2026-12-06T13:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "bwin",
-          "odds": 3.3,
-          "stake_pct": 0.34,
-          "fair_prob": 0.3124
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 3.09
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.201,
-      "stake_amount": 3.36,
-      "n_books": 13,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain La Liga",
-      "event": {
-        "home": "Getafe CF",
-        "away": "Valencia CF",
-        "commence": "2026-12-06T17:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "Unibet",
-          "odds": 3.1,
-          "stake_pct": 0.36,
-          "fair_prob": 0.3324
+          "odds": 2.07,
+          "stake_pct": 0.71,
+          "fair_prob": 0.4977
         }
       ],
       "edge": {
@@ -1086,134 +892,41 @@
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.009,
-      "stake_amount": 3.61,
-      "n_books": 14,
+      "fair_odds": 2.009,
+      "stake_amount": 7.08,
+      "n_books": 12,
       "official": true
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Portugal Liga NOS",
+      "league": "Africa CAF Champions League",
       "event": {
-        "home": "GD Estoril Praia",
-        "away": "Vitória Guimarães",
-        "commence": "2026-12-06T18:00:00+00:00"
+        "home": "Nouadhibou",
+        "away": "ES Tunis",
+        "commence": "2026-12-06T19:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
           "selection": "Draw",
-          "book": "1xbet",
-          "odds": 3.73,
-          "stake_pct": 0.26,
-          "fair_prob": 0.2757
+          "book": "Unibet",
+          "odds": 4.0,
+          "stake_pct": 0.23,
+          "fair_prob": 0.2569
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 2.85
+        "value": 2.75
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.627,
-      "stake_amount": 2.61,
+      "fair_odds": 3.893,
+      "stake_amount": 2.29,
       "n_books": 13,
       "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "England Premier League",
-      "event": {
-        "home": "Tottenham Hotspur",
-        "away": "Arsenal",
-        "commence": "2026-12-06T16:30:00+00:00"
-      },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Under 2.5",
-          "book": "1xbet",
-          "odds": 2.03,
-          "stake_pct": 0.69,
-          "fair_prob": 0.5066
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.84
-      },
-      "confidence": 0.675,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.974,
-      "stake_amount": 6.9,
-      "n_books": 6,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain La Liga",
-      "event": {
-        "home": "Athletic Club Bilbao",
-        "away": "Real Madrid",
-        "commence": "2026-12-06T15:15:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Real Madrid",
-          "book": "Unibet",
-          "odds": 1.62,
-          "stake_pct": 1.13,
-          "fair_prob": 0.6347
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.81
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.576,
-      "stake_amount": 11.35,
-      "n_books": 14,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Romania Liga I",
-      "event": {
-        "home": "UTA Arad",
-        "away": "Voluntari",
-        "commence": "2026-12-06T12:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Voluntari",
-          "book": "Unibet",
-          "odds": 4.6,
-          "stake_pct": 0.18,
-          "fair_prob": 0.223
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.6
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 4.483,
-      "stake_amount": 1.81,
-      "n_books": 13,
-      "official": false
     },
     {
       "type": "value",
@@ -1249,32 +962,94 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "England Premier League",
+      "league": "Italy Serie A",
       "event": {
-        "home": "Tottenham Hotspur",
-        "away": "Arsenal",
-        "commence": "2026-12-06T16:30:00+00:00"
+        "home": "Fiorentina",
+        "away": "Cagliari",
+        "commence": "2026-12-07T19:45:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Arsenal",
-          "book": "Interwetten",
-          "odds": 2.1,
-          "stake_pct": 0.56,
-          "fair_prob": 0.4879
+          "selection": "Cagliari",
+          "book": "bet365",
+          "odds": 5.25,
+          "stake_pct": 0.13,
+          "fair_prob": 0.1948
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 2.47
+        "value": 2.28
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 2.049,
-      "stake_amount": 5.61,
+      "fair_odds": 5.133,
+      "stake_amount": 1.34,
       "n_books": 14,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Turkey 1. Lig",
+      "event": {
+        "home": "Fatih Karagümrük",
+        "away": "Van BB",
+        "commence": "2026-12-07T17:00:00+00:00"
+      },
+      "market": "totals",
+      "legs": [
+        {
+          "selection": "Under 2.5",
+          "book": "Sbo",
+          "odds": 1.9,
+          "stake_pct": 0.61,
+          "fair_prob": 0.5378
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 2.18
+      },
+      "confidence": 0.55,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.859,
+      "stake_amount": 6.05,
+      "n_books": 4,
+      "official": true
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Turkey 1. Lig",
+      "event": {
+        "home": "Mardin BB",
+        "away": "Sarıyer",
+        "commence": "2026-12-07T14:00:00+00:00"
+      },
+      "market": "totals",
+      "legs": [
+        {
+          "selection": "Over 2.5",
+          "book": "Sbo",
+          "odds": 1.83,
+          "stake_pct": 0.65,
+          "fair_prob": 0.5583
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 2.16
+      },
+      "confidence": 0.613,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.791,
+      "stake_amount": 6.52,
+      "n_books": 5,
       "official": true
     },
     {
@@ -1290,145 +1065,21 @@
       "legs": [
         {
           "selection": "Trabzonspor",
-          "book": "Ladbrokes",
-          "odds": 1.44,
-          "stake_pct": 1.37,
-          "fair_prob": 0.7112
+          "book": "Coral",
+          "odds": 1.4,
+          "stake_pct": 1.32,
+          "fair_prob": 0.7294
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 2.41
+        "value": 2.12
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.406,
-      "stake_amount": 13.67,
-      "n_books": 13,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Romania Liga I",
-      "event": {
-        "home": "Petrolul 52",
-        "away": "CS U Craiova",
-        "commence": "2026-12-06T18:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Petrolul 52",
-          "book": "Unibet",
-          "odds": 6.0,
-          "stake_pct": 0.12,
-          "fair_prob": 0.1706
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.38
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 5.86,
-      "stake_amount": 1.19,
-      "n_books": 13,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Germany Bundesliga",
-      "event": {
-        "home": "Elversberg",
-        "away": "Stuttgart",
-        "commence": "2026-12-06T16:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Elversberg",
-          "book": "1xbet",
-          "odds": 3.8,
-          "stake_pct": 0.21,
-          "fair_prob": 0.2694
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.37
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.712,
-      "stake_amount": 2.11,
-      "n_books": 14,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain Segunda División",
-      "event": {
-        "home": "Celta de Vigo II",
-        "away": "RCD Mallorca",
-        "commence": "2026-12-06T13:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Celta de Vigo II",
-          "book": "Unibet",
-          "odds": 4.4,
-          "stake_pct": 0.17,
-          "fair_prob": 0.2325
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.32
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 4.3,
-      "stake_amount": 1.7,
-      "n_books": 14,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Italy Serie A",
-      "event": {
-        "home": "Venezia",
-        "away": "Sassuolo",
-        "commence": "2026-12-07T17:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Venezia",
-          "book": "Interwetten",
-          "odds": 2.3,
-          "stake_pct": 0.45,
-          "fair_prob": 0.4449
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.32
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.248,
-      "stake_amount": 4.47,
+      "fair_odds": 1.371,
+      "stake_amount": 13.24,
       "n_books": 14,
       "official": true
     },
@@ -1460,7 +1111,38 @@
       "expires_hint": null,
       "fair_odds": 1.675,
       "stake_amount": 7.25,
-      "n_books": 13,
+      "n_books": 14,
+      "official": true
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Germany Bundesliga",
+      "event": {
+        "home": "Elversberg",
+        "away": "Stuttgart",
+        "commence": "2026-12-06T16:30:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Elversberg",
+          "book": "1xbet",
+          "odds": 3.8,
+          "stake_pct": 0.18,
+          "fair_prob": 0.2685
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 2.02
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 3.725,
+      "stake_amount": 1.81,
+      "n_books": 14,
       "official": true
     },
     {
@@ -1478,7 +1160,7 @@
           "selection": "Sevilla FC",
           "book": "1xbet",
           "odds": 1.51,
-          "stake_pct": 0.98,
+          "stake_pct": 0.97,
           "fair_prob": 0.6754
         }
       ],
@@ -1489,9 +1171,40 @@
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.48,
-      "stake_amount": 9.77,
-      "n_books": 13,
+      "fair_odds": 1.481,
+      "stake_amount": 9.74,
+      "n_books": 14,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Serbia SuperLiga",
+      "event": {
+        "home": "Vojvodina",
+        "away": "Novi Pazar",
+        "commence": "2026-12-06T16:00:00+00:00"
+      },
+      "market": "totals",
+      "legs": [
+        {
+          "selection": "Under 2.5",
+          "book": "1xbet",
+          "odds": 2.37,
+          "stake_pct": 0.36,
+          "fair_prob": 0.4303
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 1.98
+      },
+      "confidence": 0.487,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.324,
+      "stake_amount": 3.61,
+      "n_books": 3,
       "official": false
     },
     {
@@ -1522,88 +1235,57 @@
       "expires_hint": null,
       "fair_odds": 2.797,
       "stake_amount": 2.58,
-      "n_books": 13,
+      "n_books": 14,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Italy Serie A",
+      "league": "Africa CAF Champions League",
       "event": {
-        "home": "Fiorentina",
-        "away": "Cagliari",
-        "commence": "2026-12-07T19:45:00+00:00"
+        "home": "Horoya",
+        "away": "Pyramids FC",
+        "commence": "2026-12-06T16:00:00+00:00"
       },
       "market": "totals",
       "legs": [
         {
-          "selection": "Under 2.5",
+          "selection": "Over 2.5",
+          "book": "bet365",
+          "odds": 1.8,
+          "stake_pct": 0.53,
+          "fair_prob": 0.5649
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 1.69
+      },
+      "confidence": 0.55,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.77,
+      "stake_amount": 5.28,
+      "n_books": 4,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Europe UEFA Champions League",
+      "event": {
+        "home": "FC Barcelona",
+        "away": "Manchester City",
+        "commence": "2026-12-08T20:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "FC Barcelona",
           "book": "1xbet",
-          "odds": 2.26,
-          "stake_pct": 0.37,
-          "fair_prob": 0.4507
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.85
-      },
-      "confidence": 0.613,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.219,
-      "stake_amount": 3.66,
-      "n_books": 5,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Slovenia PrvaLiga",
-      "event": {
-        "home": "Celje",
-        "away": "Bravo",
-        "commence": "2026-12-06T16:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Celje",
-          "book": "Unibet",
-          "odds": 1.56,
-          "stake_pct": 0.82,
-          "fair_prob": 0.6528
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.83
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.532,
-      "stake_amount": 8.17,
-      "n_books": 11,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Denmark 1st Division",
-      "event": {
-        "home": "Fredericia",
-        "away": "Hvidovre",
-        "commence": "2026-12-06T14:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Fredericia",
-          "book": "Unibet",
-          "odds": 1.58,
-          "stake_pct": 0.71,
-          "fair_prob": 0.6433
+          "odds": 1.97,
+          "stake_pct": 0.42,
+          "fair_prob": 0.5159
         }
       ],
       "edge": {
@@ -1613,70 +1295,8 @@
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.554,
-      "stake_amount": 7.08,
-      "n_books": 12,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Italy Serie A",
-      "event": {
-        "home": "Genoa",
-        "away": "Torino",
-        "commence": "2026-12-06T11:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "1xbet",
-          "odds": 3.32,
-          "stake_pct": 0.18,
-          "fair_prob": 0.3061
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.63
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.267,
-      "stake_amount": 1.75,
-      "n_books": 14,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "England Premier League",
-      "event": {
-        "home": "Newcastle United",
-        "away": "Sunderland",
-        "commence": "2026-12-06T14:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "1xbet",
-          "odds": 3.88,
-          "stake_pct": 0.14,
-          "fair_prob": 0.2619
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.61
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.818,
-      "stake_amount": 1.4,
+      "fair_odds": 1.938,
+      "stake_amount": 4.21,
       "n_books": 14,
       "official": false
     },
@@ -1714,20 +1334,20 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Spain La Liga",
+      "league": "Czech Republic First League",
       "event": {
-        "home": "Atlético Madrid",
-        "away": "Real Betis",
-        "commence": "2026-12-06T20:00:00+00:00"
+        "home": "Baník Ostrava",
+        "away": "Hradec Králové",
+        "commence": "2026-12-06T17:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Atlético Madrid",
-          "book": "1xbet",
-          "odds": 1.66,
-          "stake_pct": 0.6,
-          "fair_prob": 0.6119
+          "selection": "Hradec Králové",
+          "book": "Unibet",
+          "odds": 3.05,
+          "stake_pct": 0.19,
+          "fair_prob": 0.3331
         }
       ],
       "edge": {
@@ -1737,132 +1357,39 @@
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.634,
-      "stake_amount": 5.99,
-      "n_books": 13,
+      "fair_odds": 3.002,
+      "stake_amount": 1.93,
+      "n_books": 14,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Cyprus First Division",
+      "league": "Spain La Liga",
       "event": {
-        "home": "Anorthosis",
-        "away": "AEK Larnaca",
-        "commence": "2026-12-07T18:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "AEK Larnaca",
-          "book": "Sbo",
-          "odds": 1.91,
-          "stake_pct": 0.43,
-          "fair_prob": 0.5318
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.58
-      },
-      "confidence": 0.738,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.88,
-      "stake_amount": 4.34,
-      "n_books": 7,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain Segunda División",
-      "event": {
-        "home": "Sporting Gijón",
-        "away": "Granada CF",
+        "home": "Getafe CF",
+        "away": "Valencia CF",
         "commence": "2026-12-06T17:30:00+00:00"
       },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Under 2.5",
-          "book": "1xbet",
-          "odds": 1.86,
-          "stake_pct": 0.45,
-          "fair_prob": 0.546
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.56
-      },
-      "confidence": 0.613,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.832,
-      "stake_amount": 4.52,
-      "n_books": 5,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Switzerland Challenge League",
-      "event": {
-        "home": "Wil",
-        "away": "Étoile Carouge",
-        "commence": "2026-12-06T13:00:00+00:00"
-      },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Wil",
-          "book": "Unibet",
-          "odds": 2.12,
-          "stake_pct": 0.33,
-          "fair_prob": 0.4787
+          "selection": "Draw",
+          "book": "1xbet",
+          "odds": 3.05,
+          "stake_pct": 0.17,
+          "fair_prob": 0.3325
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 1.49
+        "value": 1.4
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 2.089,
-      "stake_amount": 3.33,
-      "n_books": 12,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain La Liga",
-      "event": {
-        "home": "CA Osasuna",
-        "away": "Elche CF",
-        "commence": "2026-12-06T13:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "CA Osasuna",
-          "book": "1xbet",
-          "odds": 2.1,
-          "stake_pct": 0.33,
-          "fair_prob": 0.4832
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.47
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.07,
-      "stake_amount": 3.34,
+      "fair_odds": 3.008,
+      "stake_amount": 1.71,
       "n_books": 14,
       "official": false
     },
@@ -1900,93 +1427,62 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Europe UEFA Champions League",
+      "league": "Spain La Liga",
       "event": {
-        "home": "Aston Villa",
-        "away": "PSG",
-        "commence": "2026-12-08T20:00:00+00:00"
+        "home": "Atlético Madrid",
+        "away": "Real Betis",
+        "commence": "2026-12-06T20:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Aston Villa",
+          "selection": "Atlético Madrid",
           "book": "1xbet",
-          "odds": 3.94,
-          "stake_pct": 0.12,
-          "fair_prob": 0.2573
+          "odds": 1.66,
+          "stake_pct": 0.51,
+          "fair_prob": 0.6106
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 1.37
+        "value": 1.35
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.887,
-      "stake_amount": 1.16,
+      "fair_odds": 1.638,
+      "stake_amount": 5.13,
       "n_books": 14,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Spain Segunda División",
+      "league": "Netherlands Eerste Divisie",
       "event": {
-        "home": "Girona FC",
-        "away": "Real Valladolid",
-        "commence": "2026-12-06T20:00:00+00:00"
+        "home": "Dordrecht",
+        "away": "Vitesse",
+        "commence": "2026-12-07T19:00:00+00:00"
       },
-      "market": "totals",
+      "market": "h2h",
       "legs": [
         {
-          "selection": "Under 2.5",
-          "book": "1xbet",
-          "odds": 2.21,
-          "stake_pct": 0.27,
-          "fair_prob": 0.4583
+          "selection": "Draw",
+          "book": "Dafabet",
+          "odds": 3.75,
+          "stake_pct": 0.12,
+          "fair_prob": 0.2701
         }
       ],
       "edge": {
         "metric": "ev_pct",
         "value": 1.29
       },
-      "confidence": 0.675,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.182,
-      "stake_amount": 2.67,
-      "n_books": 6,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain La Liga",
-      "event": {
-        "home": "Getafe CF",
-        "away": "Valencia CF",
-        "commence": "2026-12-06T17:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Valencia CF",
-          "book": "Unibet",
-          "odds": 3.25,
-          "stake_pct": 0.14,
-          "fair_prob": 0.3116
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.27
-      },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.209,
-      "stake_amount": 1.41,
+      "fair_odds": 3.702,
+      "stake_amount": 1.17,
       "n_books": 14,
       "official": false
     },
@@ -2024,187 +1520,125 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Turkey Süper Lig",
+      "league": "Italy Serie A",
       "event": {
-        "home": "Beşiktaş",
-        "away": "Samsunspor",
-        "commence": "2026-12-06T13:00:00+00:00"
+        "home": "Venezia",
+        "away": "Sassuolo",
+        "commence": "2026-12-07T17:30:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Beşiktaş",
-          "book": "Coral",
-          "odds": 1.28,
-          "stake_pct": 1.08,
-          "fair_prob": 0.7907
+          "selection": "Venezia",
+          "book": "1xbet",
+          "odds": 2.28,
+          "stake_pct": 0.22,
+          "fair_prob": 0.4436
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 1.21
+        "value": 1.14
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.265,
-      "stake_amount": 10.79,
+      "fair_odds": 2.254,
+      "stake_amount": 2.23,
       "n_books": 14,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Hungary NB I",
+      "league": "Spain Segunda División",
       "event": {
-        "home": "Honvéd",
-        "away": "Ferencváros",
-        "commence": "2026-12-06T18:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Ferencváros",
-          "book": "Unibet",
-          "odds": 1.54,
-          "stake_pct": 0.55,
-          "fair_prob": 0.6571
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.19
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.522,
-      "stake_amount": 5.52,
-      "n_books": 13,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "England Premier League",
-      "event": {
-        "home": "Everton",
-        "away": "Fulham",
-        "commence": "2026-12-06T14:00:00+00:00"
+        "home": "Girona FC",
+        "away": "Real Valladolid",
+        "commence": "2026-12-06T20:00:00+00:00"
       },
       "market": "totals",
       "legs": [
         {
           "selection": "Under 2.5",
           "book": "1xbet",
-          "odds": 1.97,
-          "stake_pct": 0.29,
-          "fair_prob": 0.5133
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.12
-      },
-      "confidence": 0.613,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.948,
-      "stake_amount": 2.88,
-      "n_books": 5,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Czech Republic First League",
-      "event": {
-        "home": "Viktoria Plzeň",
-        "away": "Teplice",
-        "commence": "2026-12-06T14:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Viktoria Plzeň",
-          "book": "bwin",
-          "odds": 1.41,
-          "stake_pct": 0.68,
-          "fair_prob": 0.7171
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.11
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.394,
-      "stake_amount": 6.79,
-      "n_books": 13,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Serbia SuperLiga",
-      "event": {
-        "home": "Vojvodina",
-        "away": "Novi Pazar",
-        "commence": "2026-12-06T16:00:00+00:00"
-      },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Under 2.5",
-          "book": "1xbet",
-          "odds": 2.37,
-          "stake_pct": 0.19,
-          "fair_prob": 0.4263
+          "odds": 2.21,
+          "stake_pct": 0.21,
+          "fair_prob": 0.4572
         }
       ],
       "edge": {
         "metric": "ev_pct",
         "value": 1.04
       },
-      "confidence": 0.487,
+      "confidence": 0.675,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 2.346,
-      "stake_amount": 1.9,
-      "n_books": 3,
+      "fair_odds": 2.187,
+      "stake_amount": 2.15,
+      "n_books": 6,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Spain La Liga",
+      "league": "Spain Segunda División",
       "event": {
-        "home": "CA Osasuna",
-        "away": "Elche CF",
-        "commence": "2026-12-06T13:00:00+00:00"
+        "home": "Ceuta",
+        "away": "Albacete Balompié",
+        "commence": "2026-12-06T17:30:00+00:00"
       },
-      "market": "totals",
+      "market": "h2h",
       "legs": [
         {
-          "selection": "Under 2.5",
+          "selection": "Ceuta",
           "book": "1xbet",
-          "odds": 1.81,
-          "stake_pct": 0.31,
-          "fair_prob": 0.558
+          "odds": 3.0,
+          "stake_pct": 0.12,
+          "fair_prob": 0.3366
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 1.0
+        "value": 0.99
       },
-      "confidence": 0.675,
+      "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.792,
-      "stake_amount": 3.08,
-      "n_books": 6,
+      "fair_odds": 2.971,
+      "stake_amount": 1.24,
+      "n_books": 14,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Asia AFC Champions League",
+      "event": {
+        "home": "Esteghlal",
+        "away": "Neftchi",
+        "commence": "2026-12-07T18:15:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Neftchi",
+          "book": "bwin",
+          "odds": 3.6,
+          "stake_pct": 0.09,
+          "fair_prob": 0.2805
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.99
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 3.565,
+      "stake_amount": 0.95,
+      "n_books": 11,
       "official": false
     },
     {
@@ -2235,7 +1669,7 @@
       "expires_hint": null,
       "fair_odds": 3.545,
       "stake_amount": 0.95,
-      "n_books": 13,
+      "n_books": 14,
       "official": false
     },
     {
@@ -2272,32 +1706,94 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Turkey Süper Lig",
+      "league": "Italy Serie A",
       "event": {
-        "home": "Gençlerbirliği",
-        "away": "Eyüpspor",
-        "commence": "2026-12-06T13:00:00+00:00"
+        "home": "Juventus",
+        "away": "Udinese",
+        "commence": "2026-12-06T17:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Gençlerbirliği",
-          "book": "Unibet",
-          "odds": 1.48,
-          "stake_pct": 0.5,
-          "fair_prob": 0.6822
+          "selection": "Udinese",
+          "book": "Betfair",
+          "odds": 8.0,
+          "stake_pct": 0.03,
+          "fair_prob": 0.1262
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.96
+        "value": 0.94
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.466,
-      "stake_amount": 5.03,
-      "n_books": 13,
+      "fair_odds": 7.925,
+      "stake_amount": 0.34,
+      "n_books": 14,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Greece Super League",
+      "event": {
+        "home": "Panathinaikos",
+        "away": "Aris",
+        "commence": "2026-12-06T15:30:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Panathinaikos",
+          "book": "Interwetten",
+          "odds": 1.35,
+          "stake_pct": 0.63,
+          "fair_prob": 0.7472
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.88
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.338,
+      "stake_amount": 6.27,
+      "n_books": 14,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "England Championship",
+      "event": {
+        "home": "West Bromwich Albion",
+        "away": "Cardiff City",
+        "commence": "2026-12-08T19:45:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Cardiff City",
+          "book": "Betfair",
+          "odds": 5.0,
+          "stake_pct": 0.05,
+          "fair_prob": 0.2017
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.87
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 4.957,
+      "stake_amount": 0.55,
+      "n_books": 11,
       "official": false
     },
     {
@@ -2315,349 +1811,163 @@
           "selection": "Vitesse",
           "book": "Betfair",
           "odds": 2.3,
-          "stake_pct": 0.18,
-          "fair_prob": 0.439
+          "stake_pct": 0.16,
+          "fair_prob": 0.4385
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.96
+        "value": 0.85
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 2.278,
-      "stake_amount": 1.85,
+      "fair_odds": 2.281,
+      "stake_amount": 1.63,
       "n_books": 14,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Japan J1 League",
+      "league": "Denmark Superliga",
       "event": {
-        "home": "Machida Zelvia",
-        "away": "Fagiano Okayama",
-        "commence": "2026-12-06T07:00:00+00:00"
+        "home": "Brøndby",
+        "away": "OB",
+        "commence": "2026-12-06T15:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Draw",
-          "book": "bet365",
-          "odds": 3.7,
-          "stake_pct": 0.09,
-          "fair_prob": 0.2728
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.94
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.666,
-      "stake_amount": 0.87,
-      "n_books": 13,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Serbia SuperLiga",
-      "event": {
-        "home": "Radnički Kragujevac",
-        "away": "Partizan",
-        "commence": "2026-12-06T12:00:00+00:00"
-      },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Over 2.5",
-          "book": "bet365",
-          "odds": 1.5,
-          "stake_pct": 0.46,
-          "fair_prob": 0.6728
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.92
-      },
-      "confidence": 0.613,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.486,
-      "stake_amount": 4.59,
-      "n_books": 5,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Poland 1. Liga",
-      "event": {
-        "home": "Polonia Warszawa",
-        "away": "Podbeskidzie",
-        "commence": "2026-12-06T11:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Polonia Warszawa",
-          "book": "Unibet",
-          "odds": 1.8,
+          "selection": "Brøndby",
+          "book": "bwin",
+          "odds": 1.78,
           "stake_pct": 0.27,
-          "fair_prob": 0.5604
+          "fair_prob": 0.5664
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.86
+        "value": 0.83
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.785,
-      "stake_amount": 2.7,
-      "n_books": 12,
+      "fair_odds": 1.765,
+      "stake_amount": 2.65,
+      "n_books": 14,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Norway Eliteserien",
+      "league": "Europe UEFA Champions League",
       "event": {
-        "home": "Kristiansund",
-        "away": "Lillestrøm",
-        "commence": "2026-12-06T16:00:00+00:00"
+        "home": "Aston Villa",
+        "away": "PSG",
+        "commence": "2026-12-08T20:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Kristiansund",
-          "book": "Unibet",
-          "odds": 2.65,
-          "stake_pct": 0.12,
-          "fair_prob": 0.3803
+          "selection": "PSG",
+          "book": "1xbet",
+          "odds": 1.92,
+          "stake_pct": 0.21,
+          "fair_prob": 0.5248
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.79
+        "value": 0.77
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 2.629,
-      "stake_amount": 1.2,
-      "n_books": 13,
+      "fair_odds": 1.905,
+      "stake_amount": 2.08,
+      "n_books": 14,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Serbia SuperLiga",
+      "league": "Greece Super League",
       "event": {
-        "home": "Mačva Šabac",
-        "away": "Radnik Surdulica",
-        "commence": "2026-12-06T14:00:00+00:00"
+        "home": "PAOK",
+        "away": "Volos NFC",
+        "commence": "2026-12-06T17:30:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "PAOK",
+          "book": "bwin",
+          "odds": 1.21,
+          "stake_pct": 0.72,
+          "fair_prob": 0.8315
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.61
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.203,
+      "stake_amount": 7.21,
+      "n_books": 14,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Spain Segunda División",
+      "event": {
+        "home": "Sporting Gijón",
+        "away": "Granada CF",
+        "commence": "2026-12-06T17:30:00+00:00"
       },
       "market": "totals",
       "legs": [
         {
           "selection": "Under 2.5",
           "book": "1xbet",
-          "odds": 1.66,
-          "stake_pct": 0.28,
-          "fair_prob": 0.6068
+          "odds": 1.84,
+          "stake_pct": 0.17,
+          "fair_prob": 0.5466
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.74
+        "value": 0.58
       },
-      "confidence": 0.613,
+      "confidence": 0.675,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.648,
-      "stake_amount": 2.78,
-      "n_books": 5,
+      "fair_odds": 1.829,
+      "stake_amount": 1.73,
+      "n_books": 6,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "England Premier League",
+      "league": "Europe UEFA Champions League",
       "event": {
-        "home": "Everton",
-        "away": "Fulham",
-        "commence": "2026-12-06T14:00:00+00:00"
+        "home": "Roma",
+        "away": "Sporting CP",
+        "commence": "2026-12-08T20:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Fulham",
+          "selection": "Roma",
           "book": "1xbet",
-          "odds": 3.21,
-          "stake_pct": 0.08,
-          "fair_prob": 0.3137
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.7
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.188,
-      "stake_amount": 0.79,
-      "n_books": 14,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Portugal LigaPro",
-      "event": {
-        "home": "Torreense",
-        "away": "Sporting CP II",
-        "commence": "2026-12-06T18:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Sporting CP II",
-          "book": "Unibet",
-          "odds": 3.25,
-          "stake_pct": 0.08,
-          "fair_prob": 0.3098
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.69
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.228,
-      "stake_amount": 0.77,
-      "n_books": 12,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Norway Eliteserien",
-      "event": {
-        "home": "KFUM",
-        "away": "Fredrikstad",
-        "commence": "2026-12-06T16:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "KFUM",
-          "book": "Unibet",
-          "odds": 2.63,
-          "stake_pct": 0.09,
-          "fair_prob": 0.3825
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.6
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.614,
-      "stake_amount": 0.93,
-      "n_books": 13,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Poland Ekstraklasa",
-      "event": {
-        "home": "Pogoń Szczecin",
-        "away": "Górnik Zabrze",
-        "commence": "2026-12-06T13:45:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "Unibet",
-          "odds": 3.45,
-          "stake_pct": 0.05,
-          "fair_prob": 0.2914
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.53
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.432,
-      "stake_amount": 0.54,
-      "n_books": 13,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Denmark 1st Division",
-      "event": {
-        "home": "Vejle",
-        "away": "Hobro",
-        "commence": "2026-12-06T13:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Vejle",
-          "book": "Unibet",
-          "odds": 1.36,
-          "stake_pct": 0.36,
-          "fair_prob": 0.7391
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.52
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.353,
-      "stake_amount": 3.6,
-      "n_books": 12,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "England Premier League",
-      "event": {
-        "home": "Tottenham Hotspur",
-        "away": "Arsenal",
-        "commence": "2026-12-06T16:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "1xbet",
-          "odds": 3.66,
-          "stake_pct": 0.05,
-          "fair_prob": 0.2746
+          "odds": 1.61,
+          "stake_pct": 0.2,
+          "fair_prob": 0.6242
         }
       ],
       "edge": {
@@ -2667,9 +1977,40 @@
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.642,
-      "stake_amount": 0.46,
+      "fair_odds": 1.602,
+      "stake_amount": 2.01,
       "n_books": 14,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Asia AFC Champions League",
+      "event": {
+        "home": "Al Hilal",
+        "away": "Al Ain",
+        "commence": "2026-12-07T18:15:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Al Hilal",
+          "book": "bwin",
+          "odds": 1.51,
+          "stake_pct": 0.23,
+          "fair_prob": 0.6654
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.48
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.503,
+      "stake_amount": 2.34,
+      "n_books": 11,
       "official": false
     },
     {
@@ -2706,82 +2047,51 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Bulgaria First League",
+      "league": "France Ligue 1",
       "event": {
-        "home": "Arda",
-        "away": "Dunav 2010",
-        "commence": "2026-12-06T10:45:00+00:00"
+        "home": "Olympique Marseille",
+        "away": "Nice",
+        "commence": "2026-12-06T19:45:00+00:00"
       },
-      "market": "totals",
+      "market": "h2h",
       "legs": [
         {
-          "selection": "Under 2.5",
-          "book": "bet365",
-          "odds": 1.85,
-          "stake_pct": 0.13,
-          "fair_prob": 0.543
+          "selection": "Draw",
+          "book": "1xbet",
+          "odds": 4.04,
+          "stake_pct": 0.04,
+          "fair_prob": 0.2486
         }
       ],
       "edge": {
         "metric": "ev_pct",
         "value": 0.45
       },
-      "confidence": 0.675,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.842,
-      "stake_amount": 1.34,
-      "n_books": 6,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Europe UEFA Champions League",
-      "event": {
-        "home": "Roma",
-        "away": "Sporting CP",
-        "commence": "2026-12-08T20:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Roma",
-          "book": "1xbet",
-          "odds": 1.61,
-          "stake_pct": 0.18,
-          "fair_prob": 0.6238
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.44
-      },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.603,
-      "stake_amount": 1.79,
+      "fair_odds": 4.022,
+      "stake_amount": 0.37,
       "n_books": 14,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Japan J1 League",
+      "league": "Spain La Liga",
       "event": {
-        "home": "Sanfrecce Hiroshima",
-        "away": "Vissel Kobe",
-        "commence": "2026-12-06T05:00:00+00:00"
+        "home": "Athletic Club Bilbao",
+        "away": "Real Madrid",
+        "commence": "2026-12-06T15:15:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Vissel Kobe",
-          "book": "1xbet",
-          "odds": 3.88,
-          "stake_pct": 0.03,
-          "fair_prob": 0.2587
+          "selection": "Real Madrid",
+          "book": "Coral",
+          "odds": 1.57,
+          "stake_pct": 0.16,
+          "fair_prob": 0.6393
         }
       ],
       "edge": {
@@ -2791,28 +2101,28 @@
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.866,
-      "stake_amount": 0.32,
+      "fair_odds": 1.564,
+      "stake_amount": 1.64,
       "n_books": 14,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Netherlands Eerste Divisie",
+      "league": "Romania Liga I",
       "event": {
-        "home": "NAC Breda",
-        "away": "Volendam",
-        "commence": "2026-12-06T15:45:00+00:00"
+        "home": "Petrolul 52",
+        "away": "CS U Craiova",
+        "commence": "2026-12-06T18:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "NAC Breda",
-          "book": "Unibet",
-          "odds": 1.4,
-          "stake_pct": 0.19,
-          "fair_prob": 0.7164
+          "selection": "CS U Craiova",
+          "book": "Interwetten",
+          "odds": 1.6,
+          "stake_pct": 0.13,
+          "fair_prob": 0.6269
         }
       ],
       "edge": {
@@ -2822,195 +2132,71 @@
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.396,
-      "stake_amount": 1.86,
-      "n_books": 13,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Italy Serie A",
-      "event": {
-        "home": "Lazio",
-        "away": "Atalanta",
-        "commence": "2026-12-06T14:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Atalanta",
-          "book": "bet365",
-          "odds": 3.6,
-          "stake_pct": 0.03,
-          "fair_prob": 0.2785
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.27
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.59,
-      "stake_amount": 0.26,
+      "fair_odds": 1.595,
+      "stake_amount": 1.26,
       "n_books": 14,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Netherlands Eerste Divisie",
+      "league": "England Premier League",
       "event": {
-        "home": "PSV II",
-        "away": "De Graafschap",
-        "commence": "2026-12-07T19:00:00+00:00"
+        "home": "Tottenham Hotspur",
+        "away": "Arsenal",
+        "commence": "2026-12-06T16:30:00+00:00"
       },
-      "market": "h2h",
+      "market": "totals",
       "legs": [
         {
-          "selection": "De Graafschap",
-          "book": "Unibet",
-          "odds": 2.07,
-          "stake_pct": 0.06,
-          "fair_prob": 0.4843
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.26
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.065,
-      "stake_amount": 0.6,
-      "n_books": 12,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Netherlands Eredivisie",
-      "event": {
-        "home": "Heerenveen",
-        "away": "Cambuur",
-        "commence": "2026-12-06T11:15:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Cambuur",
-          "book": "Unibet",
-          "odds": 5.5,
-          "stake_pct": 0.01,
-          "fair_prob": 0.1823
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.24
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 5.487,
-      "stake_amount": 0.13,
-      "n_books": 13,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Netherlands Eerste Divisie",
-      "event": {
-        "home": "Dordrecht",
-        "away": "Vitesse",
-        "commence": "2026-12-07T19:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "Dafabet",
-          "odds": 3.75,
-          "stake_pct": 0.02,
-          "fair_prob": 0.2673
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.22
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.742,
-      "stake_amount": 0.2,
-      "n_books": 14,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "France Ligue 1",
-      "event": {
-        "home": "Rennes",
-        "away": "Brest",
-        "commence": "2026-12-06T16:15:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "bet365",
-          "odds": 4.0,
-          "stake_pct": 0.02,
-          "fair_prob": 0.2505
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.22
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.991,
-      "stake_amount": 0.18,
-      "n_books": 14,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Greece Super League",
-      "event": {
-        "home": "PAOK",
-        "away": "Volos NFC",
-        "commence": "2026-12-06T17:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "PAOK",
-          "book": "bwin",
-          "odds": 1.21,
-          "stake_pct": 0.19,
-          "fair_prob": 0.8278
+          "selection": "Under 2.5",
+          "book": "1xbet",
+          "odds": 2.03,
+          "stake_pct": 0.04,
+          "fair_prob": 0.4934
         }
       ],
       "edge": {
         "metric": "ev_pct",
         "value": 0.16
       },
-      "confidence": 0.8,
+      "confidence": 0.675,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.208,
-      "stake_amount": 1.95,
-      "n_books": 13,
+      "fair_odds": 2.027,
+      "stake_amount": 0.38,
+      "n_books": 6,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Cyprus First Division",
+      "event": {
+        "home": "AEL",
+        "away": "Apollon",
+        "commence": "2026-12-06T17:00:00+00:00"
+      },
+      "market": "totals",
+      "legs": [
+        {
+          "selection": "Under 2.5",
+          "book": "Sbo",
+          "odds": 2.06,
+          "stake_pct": 0.03,
+          "fair_prob": 0.4861
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.14
+      },
+      "confidence": 0.675,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.057,
+      "stake_amount": 0.34,
+      "n_books": 6,
       "official": false
     },
     {
@@ -3047,113 +2233,20 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Australia A-League",
+      "league": "Italy Serie A",
       "event": {
-        "home": "Sydney FC",
-        "away": "Melbourne Victory FC",
-        "commence": "2026-12-06T06:00:00+00:00"
+        "home": "AC Milan",
+        "away": "Parma",
+        "commence": "2026-12-06T19:45:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Draw",
-          "book": "MelBet",
-          "odds": 3.63,
-          "stake_pct": 0.01,
-          "fair_prob": 0.2758
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.11
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.626,
-      "stake_amount": 0.11,
-      "n_books": 13,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Poland 1. Liga",
-      "event": {
-        "home": "Ruch Chorzów",
-        "away": "Puszcza Niepołomice",
-        "commence": "2026-12-06T13:30:00+00:00"
-      },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Under 2.5",
-          "book": "bet365",
-          "odds": 2.07,
-          "stake_pct": 0.02,
-          "fair_prob": 0.4835
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.09
-      },
-      "confidence": 0.613,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.068,
-      "stake_amount": 0.22,
-      "n_books": 5,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Germany Bundesliga",
-      "event": {
-        "home": "Schalke 04",
-        "away": "Borussia Dortmund",
-        "commence": "2026-12-06T14:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
+          "selection": "AC Milan",
           "book": "1xbet",
-          "odds": 4.57,
-          "stake_pct": 0.0,
-          "fair_prob": 0.219
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.07
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 4.567,
-      "stake_amount": 0.05,
-      "n_books": 14,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain Segunda División",
-      "event": {
-        "home": "Burgos CF",
-        "away": "Cádiz",
-        "commence": "2026-12-07T15:15:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Burgos CF",
-          "book": "MansionBet",
-          "odds": 1.99,
-          "stake_pct": 0.01,
-          "fair_prob": 0.5027
+          "odds": 1.26,
+          "stake_pct": 0.04,
+          "fair_prob": 0.794
         }
       ],
       "edge": {
@@ -3163,39 +2256,70 @@
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.989,
-      "stake_amount": 0.09,
+      "fair_odds": 1.259,
+      "stake_amount": 0.41,
+      "n_books": 14,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Slovenia PrvaLiga",
+      "event": {
+        "home": "Celje",
+        "away": "Bravo",
+        "commence": "2026-12-06T16:30:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Celje",
+          "book": "Unibet",
+          "odds": 1.47,
+          "stake_pct": 0.02,
+          "fair_prob": 0.6806
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.04
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.469,
+      "stake_amount": 0.23,
       "n_books": 13,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "France Ligue 1",
+      "league": "Portugal Liga NOS",
       "event": {
-        "home": "Olympique Marseille",
-        "away": "Nice",
-        "commence": "2026-12-06T19:45:00+00:00"
+        "home": "GD Estoril Praia",
+        "away": "Vitória Guimarães",
+        "commence": "2026-12-06T18:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Nice",
-          "book": "Unibet",
-          "odds": 3.65,
+          "selection": "Draw",
+          "book": "1xbet",
+          "odds": 3.7,
           "stake_pct": 0.0,
-          "fair_prob": 0.274
+          "fair_prob": 0.2703
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.01
+        "value": 0.02
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.65,
-      "stake_amount": 0.01,
+      "fair_odds": 3.699,
+      "stake_amount": 0.02,
       "n_books": 14,
       "official": false
     },
@@ -3357,86 +2481,6 @@
       "fs_potential": {
         "o25": 59,
         "btts": 50
-      }
-    },
-    {
-      "type": "prediction",
-      "sport": "soccer",
-      "league": "",
-      "event": {
-        "home": "Western Sydney Wanderers",
-        "away": "Melbourne Victory FC",
-        "commence": "2027-05-02T05:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Western Sydney Wanderers",
-          "book": "(trh)",
-          "odds": 0.0,
-          "fair_prob": 0.7142
-        }
-      ],
-      "edge": {
-        "metric": "model_prob",
-        "value": 0.714
-      },
-      "confidence": 1.0,
-      "label": "predikcia (neoverená value)",
-      "expires_hint": "2027-05-02T05:00:00+00:00",
-      "source": "footystats",
-      "match_id": 8597319,
-      "xg": {
-        "home": 2.29,
-        "away": 0.78
-      },
-      "pick": "home",
-      "model_ev_pct": null,
-      "probs_1x2": {
-        "home": 0.714,
-        "draw": 0.175,
-        "away": 0.111
-      },
-      "ou25": {
-        "over": 0.592,
-        "under": 0.408
-      },
-      "btts": {
-        "yes": 0.487,
-        "no": 0.513
-      },
-      "top_scores": [
-        [
-          "2-0",
-          0.122
-        ],
-        [
-          "1-0",
-          0.106
-        ],
-        [
-          "2-1",
-          0.095
-        ],
-        [
-          "3-0",
-          0.093
-        ],
-        [
-          "1-1",
-          0.083
-        ]
-      ],
-      "market_odds": {
-        "1": 0.0,
-        "x": 0.0,
-        "2": 0.0,
-        "over25": 0.0,
-        "btts_yes": 0.0
-      },
-      "fs_potential": {
-        "o25": 67,
-        "btts": 84
       }
     },
     {
@@ -3837,6 +2881,86 @@
       "fs_potential": {
         "o25": 70,
         "btts": 64
+      }
+    },
+    {
+      "type": "prediction",
+      "sport": "soccer",
+      "league": "",
+      "event": {
+        "home": "Western Sydney Wanderers",
+        "away": "Melbourne Victory FC",
+        "commence": "2027-05-02T05:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Western Sydney Wanderers",
+          "book": "(trh)",
+          "odds": 0.0,
+          "fair_prob": 0.7072
+        }
+      ],
+      "edge": {
+        "metric": "model_prob",
+        "value": 0.707
+      },
+      "confidence": 1.0,
+      "label": "predikcia (neoverená value)",
+      "expires_hint": "2027-05-02T05:00:00+00:00",
+      "source": "footystats",
+      "match_id": 8597319,
+      "xg": {
+        "home": 2.29,
+        "away": 0.81
+      },
+      "pick": "home",
+      "model_ev_pct": null,
+      "probs_1x2": {
+        "home": 0.707,
+        "draw": 0.176,
+        "away": 0.116
+      },
+      "ou25": {
+        "over": 0.599,
+        "under": 0.401
+      },
+      "btts": {
+        "yes": 0.499,
+        "no": 0.501
+      },
+      "top_scores": [
+        [
+          "2-0",
+          0.118
+        ],
+        [
+          "1-0",
+          0.103
+        ],
+        [
+          "2-1",
+          0.096
+        ],
+        [
+          "3-0",
+          0.09
+        ],
+        [
+          "1-1",
+          0.084
+        ]
+      ],
+      "market_odds": {
+        "1": 0.0,
+        "x": 0.0,
+        "2": 0.0,
+        "over25": 0.0,
+        "btts_yes": 0.0
+      },
+      "fs_potential": {
+        "o25": 71,
+        "btts": 84
       }
     },
     {
@@ -5613,7 +4737,7 @@
         {
           "selection": "Twente",
           "book": "(trh)",
-          "odds": 0.0,
+          "odds": 1.78,
           "fair_prob": 0.6853
         }
       ],
@@ -5631,7 +4755,7 @@
         "away": 2.64
       },
       "pick": "away",
-      "model_ev_pct": null,
+      "model_ev_pct": 21.98,
       "probs_1x2": {
         "home": 0.149,
         "draw": 0.166,
@@ -5668,11 +4792,11 @@
         ]
       ],
       "market_odds": {
-        "1": 0.0,
-        "x": 0.0,
-        "2": 0.0,
-        "over25": 0.0,
-        "btts_yes": 0.0
+        "1": 3.48,
+        "x": 3.84,
+        "2": 1.78,
+        "over25": 1.61,
+        "btts_yes": 1.56
       },
       "fs_potential": {
         "o25": 50,
@@ -6093,7 +5217,7 @@
         {
           "selection": "Red Star Belgrade",
           "book": "(trh)",
-          "odds": 0.0,
+          "odds": 1.61,
           "fair_prob": 0.6803
         }
       ],
@@ -6111,7 +5235,7 @@
         "away": 2.08
       },
       "pick": "away",
-      "model_ev_pct": null,
+      "model_ev_pct": 9.53,
       "probs_1x2": {
         "home": 0.125,
         "draw": 0.194,
@@ -6148,11 +5272,11 @@
         ]
       ],
       "market_odds": {
-        "1": 0.0,
-        "x": 0.0,
-        "2": 0.0,
-        "over25": 0.0,
-        "btts_yes": 0.0
+        "1": 5.0,
+        "x": 4.0,
+        "2": 1.61,
+        "over25": 1.61,
+        "btts_yes": 1.62
       },
       "fs_potential": {
         "o25": 50,
@@ -6391,8 +5515,8 @@
         "1": 1.18,
         "x": 8.4,
         "2": 15.0,
-        "over25": 0.0,
-        "btts_yes": 0.0
+        "over25": 1.2,
+        "btts_yes": 1.9
       },
       "fs_potential": {
         "o25": 63,
@@ -6637,86 +5761,6 @@
       "fs_potential": {
         "o25": 59,
         "btts": 84
-      }
-    },
-    {
-      "type": "prediction",
-      "sport": "soccer",
-      "league": "",
-      "event": {
-        "home": "Adelaide United",
-        "away": "Melbourne Victory FC",
-        "commence": "2027-02-06T08:40:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Adelaide United",
-          "book": "(trh)",
-          "odds": 0.0,
-          "fair_prob": 0.6773
-        }
-      ],
-      "edge": {
-        "metric": "model_prob",
-        "value": 0.677
-      },
-      "confidence": 1.0,
-      "label": "predikcia (neoverená value)",
-      "expires_hint": "2027-02-06T08:40:00+00:00",
-      "source": "footystats",
-      "match_id": 8597489,
-      "xg": {
-        "home": 2.09,
-        "away": 0.78
-      },
-      "pick": "home",
-      "model_ev_pct": null,
-      "probs_1x2": {
-        "home": 0.677,
-        "draw": 0.194,
-        "away": 0.128
-      },
-      "ou25": {
-        "over": 0.547,
-        "under": 0.453
-      },
-      "btts": {
-        "yes": 0.475,
-        "no": 0.525
-      },
-      "top_scores": [
-        [
-          "2-0",
-          0.124
-        ],
-        [
-          "1-0",
-          0.119
-        ],
-        [
-          "2-1",
-          0.097
-        ],
-        [
-          "1-1",
-          0.092
-        ],
-        [
-          "3-0",
-          0.086
-        ]
-      ],
-      "market_odds": {
-        "1": 0.0,
-        "x": 0.0,
-        "2": 0.0,
-        "over25": 0.0,
-        "btts_yes": 0.0
-      },
-      "fs_potential": {
-        "o25": 84,
-        "btts": 100
       }
     },
     {
@@ -7197,6 +6241,86 @@
       "fs_potential": {
         "o25": 80,
         "btts": 54
+      }
+    },
+    {
+      "type": "prediction",
+      "sport": "soccer",
+      "league": "",
+      "event": {
+        "home": "Adelaide United",
+        "away": "Melbourne Victory FC",
+        "commence": "2027-02-06T08:40:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Adelaide United",
+          "book": "(trh)",
+          "odds": 0.0,
+          "fair_prob": 0.67
+        }
+      ],
+      "edge": {
+        "metric": "model_prob",
+        "value": 0.67
+      },
+      "confidence": 1.0,
+      "label": "predikcia (neoverená value)",
+      "expires_hint": "2027-02-06T08:40:00+00:00",
+      "source": "footystats",
+      "match_id": 8597489,
+      "xg": {
+        "home": 2.09,
+        "away": 0.81
+      },
+      "pick": "home",
+      "model_ev_pct": null,
+      "probs_1x2": {
+        "home": 0.67,
+        "draw": 0.196,
+        "away": 0.134
+      },
+      "ou25": {
+        "over": 0.554,
+        "under": 0.446
+      },
+      "btts": {
+        "yes": 0.486,
+        "no": 0.514
+      },
+      "top_scores": [
+        [
+          "2-0",
+          0.12
+        ],
+        [
+          "1-0",
+          0.115
+        ],
+        [
+          "2-1",
+          0.097
+        ],
+        [
+          "1-1",
+          0.093
+        ],
+        [
+          "3-0",
+          0.084
+        ]
+      ],
+      "market_odds": {
+        "1": 0.0,
+        "x": 0.0,
+        "2": 0.0,
+        "over25": 0.0,
+        "btts_yes": 0.0
+      },
+      "fs_potential": {
+        "o25": 88,
+        "btts": 100
       }
     },
     {
@@ -7924,86 +7048,6 @@
       "sport": "soccer",
       "league": "",
       "event": {
-        "home": "Slavia Praha",
-        "away": "Zlín",
-        "commence": "2027-03-06T00:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Slavia Praha",
-          "book": "(trh)",
-          "odds": 0.0,
-          "fair_prob": 0.6635
-        }
-      ],
-      "edge": {
-        "metric": "model_prob",
-        "value": 0.664
-      },
-      "confidence": 1.0,
-      "label": "predikcia (neoverená value)",
-      "expires_hint": "2027-03-06T00:00:00+00:00",
-      "source": "footystats",
-      "match_id": 8560447,
-      "xg": {
-        "home": 2.5,
-        "away": 1.17
-      },
-      "pick": "home",
-      "model_ev_pct": null,
-      "probs_1x2": {
-        "home": 0.664,
-        "draw": 0.176,
-        "away": 0.161
-      },
-      "ou25": {
-        "over": 0.709,
-        "under": 0.291
-      },
-      "btts": {
-        "yes": 0.633,
-        "no": 0.367
-      },
-      "top_scores": [
-        [
-          "2-1",
-          0.093
-        ],
-        [
-          "2-0",
-          0.08
-        ],
-        [
-          "3-1",
-          0.078
-        ],
-        [
-          "1-1",
-          0.075
-        ],
-        [
-          "3-0",
-          0.066
-        ]
-      ],
-      "market_odds": {
-        "1": 0.0,
-        "x": 0.0,
-        "2": 0.0,
-        "over25": 0.0,
-        "btts_yes": 0.0
-      },
-      "fs_potential": {
-        "o25": 75,
-        "btts": 75
-      }
-    },
-    {
-      "type": "prediction",
-      "sport": "soccer",
-      "league": "",
-      "event": {
         "home": "Newcastle Jets FC",
         "away": "Johor Darul Ta'zim",
         "commence": "2027-02-09T07:45:00+00:00"
@@ -8151,8 +7195,8 @@
         "1": 5.09,
         "x": 3.47,
         "2": 1.6,
-        "over25": 1.71,
-        "btts_yes": 1.76
+        "over25": 1.8,
+        "btts_yes": 1.73
       },
       "fs_potential": {
         "o25": 30,
@@ -9600,109 +8644,104 @@
       }
     },
     {
-      "type": "arb",
-      "sport": "Tenis",
-      "league": "World. ATP Challenger. Chisinau. Singles",
+      "type": "prediction",
+      "sport": "soccer",
+      "league": "",
       "event": {
-        "home": "Talan Lopatic, Luka",
-        "away": "Faurel, Thomas",
-        "commence": "2026-12-06T11:00:00+00:00"
+        "home": "AEK Athens",
+        "away": "Asteras Tripolis",
+        "commence": "2027-02-20T00:00:00+00:00"
       },
-      "market": "8:3",
+      "market": "h2h",
       "legs": [
         {
-          "selection": "Nad 9.5",
-          "book": "Superbet",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 9.5",
-          "book": "bk:294",
-          "odds": 2.02
+          "selection": "AEK Athens",
+          "book": "(trh)",
+          "odds": 0.0,
+          "fair_prob": 0.653
         }
       ],
       "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
+        "metric": "model_prob",
+        "value": 0.653
       },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T11:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "60d754040b0ca40d26b25ed001d3c3e6",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        128,
-        0,
-        0,
-        4398046511104
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Tenis",
-      "league": "World. ATP Challenger. Chisinau. Singles",
-      "event": {
-        "home": "Talan Lopatic, Luka",
-        "away": "Faurel, Thomas",
-        "commence": "2026-12-06T11:00:00+00:00"
+      "confidence": 1.0,
+      "label": "predikcia (neoverená value)",
+      "expires_hint": "2027-02-20T00:00:00+00:00",
+      "source": "footystats",
+      "match_id": 8603704,
+      "xg": {
+        "home": 2.32,
+        "away": 1.07
       },
-      "market": "8:3",
-      "legs": [
-        {
-          "selection": "Nad 9.5",
-          "book": "Superbet",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 9.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
+      "pick": "home",
+      "model_ev_pct": null,
+      "probs_1x2": {
+        "home": 0.653,
+        "draw": 0.186,
+        "away": 0.161
       },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T11:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "1ee38bfbb62dac3c9c34dddf111b7de8",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8320
+      "ou25": {
+        "over": 0.658,
+        "under": 0.342
+      },
+      "btts": {
+        "yes": 0.592,
+        "no": 0.408
+      },
+      "top_scores": [
+        [
+          "2-1",
+          0.097
+        ],
+        [
+          "2-0",
+          0.091
+        ],
+        [
+          "1-1",
+          0.084
+        ],
+        [
+          "1-0",
+          0.078
+        ],
+        [
+          "3-1",
+          0.075
+        ]
       ],
-      "direct_links": [
-        "",
-        ""
-      ]
+      "market_odds": {
+        "1": 0.0,
+        "x": 0.0,
+        "2": 0.0,
+        "over25": 0.0,
+        "btts_yes": 0.0
+      },
+      "fs_potential": {
+        "o25": 90,
+        "btts": 57
+      }
     },
     {
       "type": "arb",
       "sport": "Basketbal",
-      "league": "Italy. Serie B",
+      "league": "Germany. Bundesliga",
       "event": {
-        "home": "Lucca",
-        "away": "Piombino",
+        "home": "Bayern Munchen",
+        "away": "Telekom Baskets Bonn",
         "commence": "2026-12-06T17:00:00+00:00"
       },
-      "market": "2:3",
+      "market": "2:2",
       "legs": [
         {
-          "selection": "Nad 38.5",
-          "book": "bk:71",
+          "selection": "AH 1 -1.5",
+          "book": "1xBet",
           "odds": 2.02
         },
         {
-          "selection": "Pod 38.5",
-          "book": "Leon",
+          "selection": "AH 2 2",
+          "book": "BetFast",
           "odds": 2.02
         }
       ],
@@ -9714,11 +8753,17 @@
       "label": "surebet",
       "expires_hint": "2026-12-06T17:00:00+00:00",
       "source": "betburger",
-      "arb_id": "936769e83f7ba8905840548fe0ffab8a",
+      "arb_id": "d90d68dd4c06f06ee2f840ab0bc8e1d2",
       "is_live": false,
       "bk_ids": [
-        1073741824,
-        256
+        2097152,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33554432
       ],
       "direct_links": [
         "",
@@ -9728,22 +8773,116 @@
     {
       "type": "arb",
       "sport": "Basketbal",
-      "league": "Denmark. Cup",
+      "league": "Germany. Bundesliga",
       "event": {
-        "home": "Team FOG Naestved",
-        "away": "Svendborg Rabbits",
-        "commence": "2026-12-06T15:00:00+00:00"
+        "home": "Bayern Munchen",
+        "away": "Telekom Baskets Bonn",
+        "commence": "2026-12-06T17:00:00+00:00"
       },
-      "market": "2:4",
+      "market": "2:2",
       "legs": [
         {
-          "selection": "Nad 19.5 (hos.)",
-          "book": "Stoiximan",
+          "selection": "AH 1 -1.5",
+          "book": "Marathon",
           "odds": 2.02
         },
         {
-          "selection": "Pod 19.5 (hos.)",
-          "book": "Leon",
+          "selection": "AH 2 2",
+          "book": "BetFast",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T17:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "dc67a7830e76dbb5652a2932d8e02be0",
+      "is_live": false,
+      "bk_ids": [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33554432
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Lithuania. LKL",
+      "event": {
+        "home": "Zalgiris Kaunas",
+        "away": "Rytas Vilnius",
+        "commence": "2026-12-06T14:50:00+00:00"
+      },
+      "market": "2:3",
+      "legs": [
+        {
+          "selection": "Nad 175.5",
+          "book": "Betfair",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 175.5",
+          "book": "StarCasino",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T14:50:00+00:00",
+      "source": "betburger",
+      "arb_id": "06329fe2d038500d2ee3f5a44fa96b4d",
+      "is_live": false,
+      "bk_ids": [
+        2048,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        65536
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Israel. Premier League Women",
+      "event": {
+        "home": "Maccabi Ashdod Women",
+        "away": "Bnei Yehuda Women",
+        "commence": "2026-12-06T15:00:00+00:00"
+      },
+      "market": "2:2",
+      "legs": [
+        {
+          "selection": "AH 1 -6.5",
+          "book": "bk:759",
+          "odds": 2.02
+        },
+        {
+          "selection": "AH 2 6.5",
+          "book": "bk:77",
           "odds": 2.02
         }
       ],
@@ -9755,11 +8894,22 @@
       "label": "surebet",
       "expires_hint": "2026-12-06T15:00:00+00:00",
       "source": "betburger",
-      "arb_id": "e610a64c4160977b55aa55ab63d66e3b",
+      "arb_id": "8adad0082893203b4d628601f03031f0",
       "is_live": false,
       "bk_ids": [
-        1073741824,
-        8192
+        0,
+        16384,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
       ],
       "direct_links": [
         "",
@@ -9769,22 +8919,1016 @@
     {
       "type": "arb",
       "sport": "Basketbal",
-      "league": "Denmark. Cup",
+      "league": "Lithuania. LKL",
       "event": {
-        "home": "Team FOG Naestved",
-        "away": "Svendborg Rabbits",
-        "commence": "2026-12-06T15:00:00+00:00"
+        "home": "Zalgiris Kaunas",
+        "away": "Rytas Vilnius",
+        "commence": "2026-12-06T14:50:00+00:00"
       },
-      "market": "2:4",
+      "market": "2:3",
       "legs": [
         {
-          "selection": "Nad 19.5 (hos.)",
+          "selection": "Nad 175.5",
+          "book": "Betfair",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 175.5",
+          "book": "Tipos",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T14:50:00+00:00",
+      "source": "betburger",
+      "arb_id": "7065415e3051e47b4adad8667f5d3a44",
+      "is_live": false,
+      "bk_ids": [
+        2048,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        281474976710656
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Lithuania. LKL",
+      "event": {
+        "home": "Zalgiris Kaunas",
+        "away": "Rytas Vilnius",
+        "commence": "2026-12-06T14:50:00+00:00"
+      },
+      "market": "2:3",
+      "legs": [
+        {
+          "selection": "Nad 175.5",
+          "book": "Betfair",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 175.5",
+          "book": "Betsson (IT)",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T14:50:00+00:00",
+      "source": "betburger",
+      "arb_id": "0c76596b0a77919123f5a32cd5729d66",
+      "is_live": false,
+      "bk_ids": [
+        2048,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        144115188075855872
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Lithuania. LKL",
+      "event": {
+        "home": "Zalgiris Kaunas",
+        "away": "Rytas Vilnius",
+        "commence": "2026-12-06T14:50:00+00:00"
+      },
+      "market": "2:3",
+      "legs": [
+        {
+          "selection": "Nad 175.5",
+          "book": "Betfair",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 175.5",
+          "book": "bk:802",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T14:50:00+00:00",
+      "source": "betburger",
+      "arb_id": "a4dbb1de1778d69f125ed5b5355c51d8",
+      "is_live": false,
+      "bk_ids": [
+        2048,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        70368744177664
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. TTCup. Singles",
+      "event": {
+        "home": "Dohnal, Jaroslav",
+        "away": "Koutnik, Vojtech",
+        "commence": "2026-12-06T15:20:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Unibet",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "bk:126",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T15:20:00+00:00",
+      "source": "betburger",
+      "arb_id": "810adebfafe115af0b1b18fa0d2b33d6",
+      "is_live": false,
+      "bk_ids": [
+        524288,
+        0,
+        1
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. TTCup. Singles",
+      "event": {
+        "home": "Dohnal, Jaroslav",
+        "away": "Koutnik, Vojtech",
+        "commence": "2026-12-06T15:20:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Betplay",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "bk:126",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T15:20:00+00:00",
+      "source": "betburger",
+      "arb_id": "54c59904db25e5c307f6275e873f1a84",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        35184372088832
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. TTCup. Singles",
+      "event": {
+        "home": "Dohnal, Jaroslav",
+        "away": "Koutnik, Vojtech",
+        "commence": "2026-12-06T15:20:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Betplay",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "bk:802",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T15:20:00+00:00",
+      "source": "betburger",
+      "arb_id": "5f9b8ece1c6e0ef1a829dcaf2f1fcfb6",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35184372088832,
+        0,
+        0,
+        0,
+        0,
+        70368744177664
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. TTCup. Singles",
+      "event": {
+        "home": "Dohnal, Jaroslav",
+        "away": "Koutnik, Vojtech",
+        "commence": "2026-12-06T15:20:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Unibet",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "bk:802",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T15:20:00+00:00",
+      "source": "betburger",
+      "arb_id": "634a7096ddfd26c250614f2430c033e3",
+      "is_live": false,
+      "bk_ids": [
+        524288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        70368744177664
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. TTCup. Singles",
+      "event": {
+        "home": "Dohnal, Jaroslav",
+        "away": "Koutnik, Vojtech",
+        "commence": "2026-12-06T15:20:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Unibet",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "BetFast",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T15:20:00+00:00",
+      "source": "betburger",
+      "arb_id": "150e571d405c8767e231cbd7de4520da",
+      "is_live": false,
+      "bk_ids": [
+        524288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33554432
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. TTCup. Singles",
+      "event": {
+        "home": "Dohnal, Jaroslav",
+        "away": "Koutnik, Vojtech",
+        "commence": "2026-12-06T15:20:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Betplay",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "bk:804",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T15:20:00+00:00",
+      "source": "betburger",
+      "arb_id": "e496df872ae33fe692cabf331be9a094",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35184372088832,
+        0,
+        0,
+        0,
+        0,
+        281474976710656
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. TTCup. Singles",
+      "event": {
+        "home": "Dohnal, Jaroslav",
+        "away": "Koutnik, Vojtech",
+        "commence": "2026-12-06T15:20:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Unibet",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "bk:804",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T15:20:00+00:00",
+      "source": "betburger",
+      "arb_id": "5baa40441508733b77699519377fd600",
+      "is_live": false,
+      "bk_ids": [
+        524288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        281474976710656
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. TTCup. Singles",
+      "event": {
+        "home": "Dohnal, Jaroslav",
+        "away": "Koutnik, Vojtech",
+        "commence": "2026-12-06T15:20:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Betplay",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "BetFast",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T15:20:00+00:00",
+      "source": "betburger",
+      "arb_id": "a060b22495d81cf03e56865d3c39b221",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35184405643264
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Europe. Euro Championship Women",
+      "event": {
+        "home": "Germany Women",
+        "away": "Serbia Women",
+        "commence": "2026-12-06T17:00:00+00:00"
+      },
+      "market": "5:4",
+      "legs": [
+        {
+          "selection": "Nad 33.5 (dom.)",
+          "book": "Fortuna",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 33.5 (dom.)",
+          "book": "bk:487",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T17:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "8a0f6f03a103bc9ee92943076f5e1518",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        131072,
+        0,
+        0,
+        0,
+        0,
+        0,
+        70368744177664
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Europe. Euro Championship Women",
+      "event": {
+        "home": "Germany Women",
+        "away": "Serbia Women",
+        "commence": "2026-12-06T17:00:00+00:00"
+      },
+      "market": "5:4",
+      "legs": [
+        {
+          "selection": "Nad 33.5 (dom.)",
+          "book": "Fortuna",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 33.5 (dom.)",
+          "book": "BetRivers",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T17:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "85f05769f5871fccc6427e504f357e78",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        131072,
+        0,
+        0,
+        0,
+        0,
+        281474976710656
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Europe. Euro Championship Women",
+      "event": {
+        "home": "Germany Women",
+        "away": "Serbia Women",
+        "commence": "2026-12-06T17:00:00+00:00"
+      },
+      "market": "5:4",
+      "legs": [
+        {
+          "selection": "Nad 33.5 (dom.)",
+          "book": "Fortuna",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 33.5 (dom.)",
+          "book": "Olimpo",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T17:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "d7d2d0406dee4ec7f55c22e9247cef80",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        131072,
+        0,
+        0,
+        0,
+        8589934592
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Europe. Euro Championship Women",
+      "event": {
+        "home": "Germany Women",
+        "away": "Serbia Women",
+        "commence": "2026-12-06T17:00:00+00:00"
+      },
+      "market": "5:4",
+      "legs": [
+        {
+          "selection": "Nad 33.5 (dom.)",
+          "book": "Fortuna",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 33.5 (dom.)",
+          "book": "bk:485",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T17:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "4c8e982047f58a6b6f80cfb115d89f1b",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        131072,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17592186044416
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Europe. Euro Championship Women",
+      "event": {
+        "home": "Germany Women",
+        "away": "Serbia Women",
+        "commence": "2026-12-06T17:00:00+00:00"
+      },
+      "market": "5:4",
+      "legs": [
+        {
+          "selection": "Nad 33.5 (dom.)",
+          "book": "Fortuna",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 33.5 (dom.)",
+          "book": "Betplay",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T17:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "99176dc3a8f5f1c6d1f6cd1a76d19330",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        131072,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35184372088832
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Europe. Euro Championship Women",
+      "event": {
+        "home": "Germany Women",
+        "away": "Serbia Women",
+        "commence": "2026-12-06T17:00:00+00:00"
+      },
+      "market": "5:4",
+      "legs": [
+        {
+          "selection": "Nad 33.5 (dom.)",
+          "book": "Fortuna",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 33.5 (dom.)",
+          "book": "Unibet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T17:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "48bb6d0178cbbd2f3946b8db34262cb5",
+      "is_live": false,
+      "bk_ids": [
+        524288,
+        131072
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Europe. Euro Championship Women",
+      "event": {
+        "home": "Germany Women",
+        "away": "Serbia Women",
+        "commence": "2026-12-06T17:00:00+00:00"
+      },
+      "market": "5:4",
+      "legs": [
+        {
+          "selection": "Nad 33.5 (dom.)",
+          "book": "Fortuna",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 33.5 (dom.)",
+          "book": "Virginbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T17:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "a757d0c2475c3834033e31d5e7a7a132",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        131072,
+        0,
+        0,
+        0,
+        16
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Uruguay. Primera Division",
+      "event": {
+        "home": "CA Penarol Montevideo",
+        "away": "Liverpool Montevideo",
+        "commence": "2026-12-06T22:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 3.5",
+          "book": "Betcity",
+          "odds": 2.65
+        },
+        {
+          "selection": "typ56 3.5",
+          "book": "Pinnacle",
+          "odds": 1.632
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T22:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "946eecfc3fb89737e4bb12e3f6f8c84a",
+      "is_live": false,
+      "bk_ids": [
+        6,
+        0
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Portugal. Primeira Liga",
+      "event": {
+        "home": "Estrela Amadora",
+        "away": "Gil Vicente",
+        "commence": "2026-12-06T15:30:00+00:00"
+      },
+      "market": "7:9",
+      "legs": [
+        {
+          "selection": "typ761 1.5",
+          "book": "BetFast",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ762 1.5",
+          "book": "Novibet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T15:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "c6a471124976fc9943fee74a787e7483",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        1048576,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33554432
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "USA. NCAA",
+      "event": {
+        "home": "Missouri Tigers",
+        "away": "Kansas Jayhawks",
+        "commence": "2026-12-06T22:00:00+00:00"
+      },
+      "market": "2:3",
+      "legs": [
+        {
+          "selection": "Nad 71.5",
+          "book": "Virginbet",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 72.5",
           "book": "Betano",
           "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T22:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "57342e3a6c903d6d37aa0f2c9e176484",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68719476736
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "USA. NCAA",
+      "event": {
+        "home": "Missouri Tigers",
+        "away": "Kansas Jayhawks",
+        "commence": "2026-12-06T22:00:00+00:00"
+      },
+      "market": "2:3",
+      "legs": [
+        {
+          "selection": "Nad 71.5",
+          "book": "Virginbet",
+          "odds": 2.02
         },
         {
-          "selection": "Pod 19.5 (hos.)",
-          "book": "Leon",
+          "selection": "Pod 72.5",
+          "book": "Stoiximan",
           "odds": 2.02
         }
       ],
@@ -9794,12 +9938,57 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-06T15:00:00+00:00",
+      "expires_hint": "2026-12-06T22:00:00+00:00",
       "source": "betburger",
-      "arb_id": "0fd43dbe0e4cf7bbedd9480e5b7614b3",
+      "arb_id": "6caa1483216f75ac666643dea1874499",
       "is_live": false,
       "bk_ids": [
-        1073741824,
+        0,
+        8192,
+        0,
+        0,
+        0,
+        16
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "USA. NCAA",
+      "event": {
+        "home": "Missouri Tigers",
+        "away": "Kansas Jayhawks",
+        "commence": "2026-12-06T22:00:00+00:00"
+      },
+      "market": "2:3",
+      "legs": [
+        {
+          "selection": "Nad 71.5",
+          "book": "Unibet",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 72.5",
+          "book": "Betano",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-06T22:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "83d95eca02e4e2af7e455e1ca8aeab50",
+      "is_live": false,
+      "bk_ids": [
+        524288,
         0,
         0,
         0,
@@ -9820,408 +10009,23 @@
     {
       "type": "arb",
       "sport": "Basketbal",
-      "league": "Spain. Liga ACB",
+      "league": "USA. NCAA",
       "event": {
-        "home": "Saski Baskonia",
-        "away": "UCAM Murcia",
-        "commence": "2026-12-06T17:00:00+00:00"
+        "home": "Missouri Tigers",
+        "away": "Kansas Jayhawks",
+        "commence": "2026-12-06T22:00:00+00:00"
       },
-      "market": "2:4",
+      "market": "2:3",
       "legs": [
         {
-          "selection": "Nad 40.5 (hos.)",
-          "book": "bk:295",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 41.5 (hos.)",
-          "book": "Superbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T17:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "ef82e5bff611856863e38bacc3ed6aef",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        128,
-        0,
-        0,
-        8796093022208
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Volejbal",
-      "league": "USA. NCAA Women",
-      "event": {
-        "home": "Purdue Boilermakers Women",
-        "away": "Eastern Kentucky Colonels Women",
-        "commence": "2026-12-05T23:00:00+00:00"
-      },
-      "market": "9:1",
-      "legs": [
-        {
-          "selection": "1",
-          "book": "bk:61",
-          "odds": 1.067
-        },
-        {
-          "selection": "2",
-          "book": "bk:759",
-          "odds": 19.0
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-05T23:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "f71d43d6a22aa04c29576a44eb92d8cc",
-      "is_live": false,
-      "bk_ids": [
-        2305843009213693952,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        8
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Volejbal",
-      "league": "USA. NCAA Women",
-      "event": {
-        "home": "Purdue Boilermakers Women",
-        "away": "Eastern Kentucky Colonels Women",
-        "commence": "2026-12-05T23:00:00+00:00"
-      },
-      "market": "9:1",
-      "legs": [
-        {
-          "selection": "1",
-          "book": "bk:810",
-          "odds": 1.067
-        },
-        {
-          "selection": "2",
-          "book": "bk:759",
-          "odds": 19.0
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-05T23:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "26d7c8d9b66ff5284500fc1f30174bfa",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        18014398509481992
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Volejbal",
-      "league": "USA. NCAA Women",
-      "event": {
-        "home": "Purdue Boilermakers Women",
-        "away": "Eastern Kentucky Colonels Women",
-        "commence": "2026-12-05T23:00:00+00:00"
-      },
-      "market": "9:1",
-      "legs": [
-        {
-          "selection": "1",
-          "book": "bk:496",
-          "odds": 1.067
-        },
-        {
-          "selection": "2",
-          "book": "bk:759",
-          "odds": 19.0
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-05T23:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "9551316ae0441d169659024aaa9c5770",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        36028797018963968,
-        0,
-        0,
-        0,
-        0,
-        8
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Championship",
-      "event": {
-        "home": "Cardiff City",
-        "away": "Southampton",
-        "commence": "2026-12-12T15:00:00+00:00"
-      },
-      "market": "7:2",
-      "legs": [
-        {
-          "selection": "AH 1 0.25",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 -0.25",
-          "book": "Olimpo",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T15:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "d3464675da67d1ce168911003ea1d7c9",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        8589934592
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Championship",
-      "event": {
-        "home": "Cardiff City",
-        "away": "Southampton",
-        "commence": "2026-12-12T15:00:00+00:00"
-      },
-      "market": "7:2",
-      "legs": [
-        {
-          "selection": "AH 1 0.25",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 -0.25",
-          "book": "Betplay",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T15:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "57e4b7730567bcfd1943d2224d0b2007",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        0,
-        35184372088832
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Championship",
-      "event": {
-        "home": "Cardiff City",
-        "away": "Southampton",
-        "commence": "2026-12-12T15:00:00+00:00"
-      },
-      "market": "7:2",
-      "legs": [
-        {
-          "selection": "AH 1 0.25",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 -0.25",
-          "book": "BetRivers",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T15:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "f78524a215c07e3e483d211f044211a3",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        281474976710656
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Championship",
-      "event": {
-        "home": "Cardiff City",
-        "away": "Southampton",
-        "commence": "2026-12-12T15:00:00+00:00"
-      },
-      "market": "7:2",
-      "legs": [
-        {
-          "selection": "AH 1 0.25",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 -0.25",
-          "book": "bk:485",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T15:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "584dcbd186567f49417360ddfe70dcf9",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        0,
-        17592186044416
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Championship",
-      "event": {
-        "home": "Cardiff City",
-        "away": "Southampton",
-        "commence": "2026-12-12T15:00:00+00:00"
-      },
-      "market": "7:2",
-      "legs": [
-        {
-          "selection": "AH 1 0.25",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 -0.25",
+          "selection": "Nad 71.5",
           "book": "Unibet",
           "odds": 2.02
+        },
+        {
+          "selection": "Pod 72.5",
+          "book": "Stoiximan",
+          "odds": 2.02
         }
       ],
       "edge": {
@@ -10230,9 +10034,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-12T15:00:00+00:00",
+      "expires_hint": "2026-12-06T22:00:00+00:00",
       "source": "betburger",
-      "arb_id": "c0bd6c1742e7b8ed4d1eee4df2938ce3",
+      "arb_id": "68fb52c52095344d211325fe94880cfe",
       "is_live": false,
       "bk_ids": [
         524288,
@@ -10245,23 +10049,23 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Championship",
+      "sport": "Basketbal",
+      "league": "USA. NCAA",
       "event": {
-        "home": "Cardiff City",
-        "away": "Southampton",
-        "commence": "2026-12-12T15:00:00+00:00"
+        "home": "Missouri Tigers",
+        "away": "Kansas Jayhawks",
+        "commence": "2026-12-06T22:00:00+00:00"
       },
-      "market": "7:2",
+      "market": "2:3",
       "legs": [
         {
-          "selection": "AH 1 0.25",
-          "book": "Stoiximan",
+          "selection": "Nad 71.5",
+          "book": "bk:485",
           "odds": 2.02
         },
         {
-          "selection": "AH 2 -0.25",
-          "book": "Virginbet",
+          "selection": "Pod 72.5",
+          "book": "Betano",
           "odds": 2.02
         }
       ],
@@ -10271,17 +10075,23 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-12T15:00:00+00:00",
+      "expires_hint": "2026-12-06T22:00:00+00:00",
       "source": "betburger",
-      "arb_id": "963a9b3951696bb9b3fde838eaf80514",
+      "arb_id": "b181bf4478bbb73e6e51f0b4d3852050",
       "is_live": false,
       "bk_ids": [
         0,
-        8192,
         0,
         0,
         0,
-        16
+        0,
+        0,
+        0,
+        17592186044416,
+        0,
+        0,
+        0,
+        68719476736
       ],
       "direct_links": [
         "",
@@ -10290,23 +10100,23 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
+      "sport": "Basketbal",
+      "league": "USA. NCAA",
       "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
+        "home": "Missouri Tigers",
+        "away": "Kansas Jayhawks",
+        "commence": "2026-12-06T22:00:00+00:00"
       },
-      "market": "7:9",
+      "market": "2:3",
       "legs": [
         {
-          "selection": "typ769 2.5",
-          "book": "bk:744",
+          "selection": "Nad 71.5",
+          "book": "BetRivers",
           "odds": 2.02
         },
         {
-          "selection": "typ770 2.5",
-          "book": "bk:34",
+          "selection": "Pod 72.5",
+          "book": "Betano",
           "odds": 2.02
         }
       ],
@@ -10316,60 +10126,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
+      "expires_hint": "2026-12-06T22:00:00+00:00",
       "source": "betburger",
-      "arb_id": "6a2051ac410292adbed3a55b9653569b",
-      "is_live": false,
-      "bk_ids": [
-        17179869184,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2251799813685248
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:744",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "Lvbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "c9ceb2663236fa6bbef0127fb7913dd5",
+      "arb_id": "ec409dcceb19f5b7ccbd12d1b638ec3c",
       "is_live": false,
       "bk_ids": [
         0,
@@ -10377,612 +10136,13 @@
         0,
         0,
         0,
-        8,
         0,
+        281474976710656,
         0,
         0,
         0,
         0,
-        2251799813685248
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:278",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "bk:34",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "2c51b3d45f488b9d07bff89aaea5887a",
-      "is_live": false,
-      "bk_ids": [
-        17179869184,
-        0,
-        0,
-        0,
-        67108864
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:469",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "Lvbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "c3eb79ef0721c91e8d761f60f0d43c8b",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        8,
-        0,
-        268435456
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:187",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "bk:34",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "47f1172e51b791ade8c3c00ff074bd67",
-      "is_live": false,
-      "bk_ids": [
-        17179869184,
-        0,
-        2305843009213693952
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:701",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "Lvbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "5a1a1f883b8dd3164dddb36d0739e16f",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        8,
-        0,
-        0,
-        0,
-        0,
-        0,
-        256
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:295",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "Lvbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "efbb56bb8817dc49d09993f3ef6f8c6f",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        8796093022208,
-        8
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:469",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "bk:34",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "8d1a2131a99c9d7dc854f01ca57bd7b7",
-      "is_live": false,
-      "bk_ids": [
-        17179869184,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        268435456
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:295",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "bk:34",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "182247e96fc3009a3aa1ccbe39c21a59",
-      "is_live": false,
-      "bk_ids": [
-        17179869184,
-        0,
-        0,
-        0,
-        8796093022208
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "Betsson (IT)",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "bk:34",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "91d32886761d42fb8a41d341f05cdc23",
-      "is_live": false,
-      "bk_ids": [
-        17179869184,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        144115188075855872
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:297",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "bk:34",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "dc24ba5fab5532d325012eef92bd2717",
-      "is_live": false,
-      "bk_ids": [
-        17179869184,
-        0,
-        0,
-        0,
-        35184372088832
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "StarCasino",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "Lvbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "6116db45d9ae2df26a6b032be0f8d7cc",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        8,
-        0,
-        65536
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:187",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "Lvbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "623787dd743c2713eacf3d9ea783fc71",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        2305843009213693952,
-        0,
-        0,
-        8
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:297",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "Lvbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "f13365967cda1270d16bbb879e7cecce",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        35184372088832,
-        8
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Portugal. Primeira Liga",
-      "event": {
-        "home": "Estrela Amadora",
-        "away": "Gil Vicente",
-        "commence": "2026-12-06T15:30:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 2.5",
-          "book": "bk:701",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 2.5",
-          "book": "bk:34",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-06T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "8d39d25548945992658d77de26b6daee",
-      "is_live": false,
-      "bk_ids": [
-        17179869184,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        256
+        68719476736
       ],
       "direct_links": [
         "",
