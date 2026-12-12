@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:06:13.506587+00:00",
+  "generated_at": "2026-12-12T08:25:47.928285+00:00",
   "legs_enabled": [
     "value",
     "prediction",
@@ -19,7 +19,7 @@
     "max_stake_pct": 2.5
   },
   "performance": {
-    "settled_bets": 10563,
+    "settled_bets": 10564,
     "win_rate_pct": 43.1,
     "roi_pct": 3.95,
     "clv_beat_pct": null
@@ -41,20 +41,15 @@
     "Betsson",
     "Betsson (IT)",
     "Betway",
-    "bk:148",
-    "bk:22",
     "bk:433",
+    "bk:455",
     "bk:485",
     "bk:487",
     "bk:492",
-    "bk:71",
-    "bk:755",
+    "bk:61",
     "bk:763",
-    "bk:77",
-    "bk:790",
+    "bk:801",
     "bk:81",
-    "bk:819",
-    "bk:822",
     "Bwin",
     "DafaSports",
     "DaznBet",
@@ -10003,23 +9998,70 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Premier League",
+      "sport": "Tenis",
+      "league": "World. ITF. San Diego. Singles",
       "event": {
-        "home": "Liverpool",
-        "away": "Leeds United",
-        "commence": "2026-12-12T15:00:00+00:00"
+        "home": "Seggerman, Ryan",
+        "away": "Balciunas, Manvydas",
+        "commence": "2026-12-12T20:00:00+00:00"
       },
-      "market": "7:8",
+      "market": "8:1",
       "legs": [
         {
-          "selection": "typ51 10",
-          "book": "Betano",
+          "selection": "1",
+          "book": "Polymarket",
+          "odds": 1.429
+        },
+        {
+          "selection": "2",
+          "book": "bk:492",
+          "odds": 3.447
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-12T20:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "2e4c045b1890c84e4980629d02d0f401",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2256197860196352
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Portugal. Primeira Liga",
+      "event": {
+        "home": "Gil Vicente",
+        "away": "Sporting Lisbon",
+        "commence": "2026-12-12T20:30:00+00:00"
+      },
+      "market": "7:5",
+      "legs": [
+        {
+          "selection": "typ279 2.5",
+          "book": "Superbet",
           "odds": 2.02
         },
         {
-          "selection": "typ52 10",
-          "book": "bk:790",
+          "selection": "typ280 2.5",
+          "book": "1win",
           "odds": 2.02
         }
       ],
@@ -10029,9 +10071,102 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-12T15:00:00+00:00",
+      "expires_hint": "2026-12-12T20:30:00+00:00",
       "source": "betburger",
-      "arb_id": "a836fdc4f9cac9775fef9c4b1eb6b721",
+      "arb_id": "a715a87b18f478566ed7739dbbbf62fe",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        140737488355328
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Portugal. Primeira Liga",
+      "event": {
+        "home": "Gil Vicente",
+        "away": "Sporting Lisbon",
+        "commence": "2026-12-12T20:30:00+00:00"
+      },
+      "market": "7:5",
+      "legs": [
+        {
+          "selection": "typ279 2.5",
+          "book": "BetFast",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ280 2.5",
+          "book": "1win",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-12T20:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "caab0f65a2acc5611ce8aea578b89d70",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        140737488355328,
+        33554432
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "USA. NHL",
+      "event": {
+        "home": "Minnesota Wild",
+        "away": "Winnipeg Jets",
+        "commence": "2026-12-12T20:30:00+00:00"
+      },
+      "market": "6:10",
+      "legs": [
+        {
+          "selection": "typ1394 0.5",
+          "book": "Betano",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ1395 0.5",
+          "book": "bk:801",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-12T20:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "c6c68d3a2b597adb89eed71dc6dd3709",
       "is_live": false,
       "bk_ids": [
         0,
@@ -10046,7 +10181,7 @@
         0,
         0,
         68719476736,
-        17179869184
+        35184372088832
       ],
       "direct_links": [
         "",
@@ -10055,23 +10190,23 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Premier League",
+      "sport": "Hokej",
+      "league": "USA. NHL",
       "event": {
-        "home": "Liverpool",
-        "away": "Leeds United",
-        "commence": "2026-12-12T15:00:00+00:00"
+        "home": "Minnesota Wild",
+        "away": "Winnipeg Jets",
+        "commence": "2026-12-12T20:30:00+00:00"
       },
-      "market": "7:8",
+      "market": "6:10",
       "legs": [
         {
-          "selection": "typ51 10",
+          "selection": "typ1394 0.5",
           "book": "Stoiximan",
           "odds": 2.02
         },
         {
-          "selection": "typ52 10",
-          "book": "bk:790",
+          "selection": "typ1395 0.5",
+          "book": "bk:801",
           "odds": 2.02
         }
       ],
@@ -10081,9 +10216,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-12T15:00:00+00:00",
+      "expires_hint": "2026-12-12T20:30:00+00:00",
       "source": "betburger",
-      "arb_id": "4dc12e0f2612b723ff20542f38d0e8c9",
+      "arb_id": "121a2a8a397404d957dc96c4f44e3d2a",
       "is_live": false,
       "bk_ids": [
         0,
@@ -10098,7 +10233,7 @@
         0,
         0,
         0,
-        17179869184
+        35184372088832
       ],
       "direct_links": [
         "",
@@ -10108,22 +10243,22 @@
     {
       "type": "arb",
       "sport": "Basketbal",
-      "league": "Portugal. LPB",
+      "league": "USA. NBA",
       "event": {
-        "home": "CA Queluz",
-        "away": "CD Povoa",
-        "commence": "2026-12-12T18:15:00+00:00"
+        "home": "Washington Wizards",
+        "away": "Charlotte Hornets",
+        "commence": "2026-12-13T00:10:00+00:00"
       },
-      "market": "2:3",
+      "market": "2:10",
       "legs": [
         {
-          "selection": "Nad 41.5",
-          "book": "bk:71",
+          "selection": "typ972 3.5",
+          "book": "Stoiximan",
           "odds": 2.02
         },
         {
-          "selection": "Pod 41.5",
-          "book": "Betano",
+          "selection": "typ973 3.5",
+          "book": "bk:61",
           "odds": 2.02
         }
       ],
@@ -10133,13 +10268,95 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-12T18:15:00+00:00",
+      "expires_hint": "2026-12-13T00:10:00+00:00",
       "source": "betburger",
-      "arb_id": "6e83ca5df7b69b6baa65fb2794e2ebdc",
+      "arb_id": "215238744d1887e4759e97f875046475",
       "is_live": false,
       "bk_ids": [
+        2305843009213693952,
+        8192
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "USA. NBA",
+      "event": {
+        "home": "Washington Wizards",
+        "away": "Charlotte Hornets",
+        "commence": "2026-12-13T00:10:00+00:00"
+      },
+      "market": "2:10",
+      "legs": [
+        {
+          "selection": "typ972 3.5",
+          "book": "Leon",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ973 3.5",
+          "book": "bk:61",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-13T00:10:00+00:00",
+      "source": "betburger",
+      "arb_id": "79f56bf53af2b5476c8f504303037c48",
+      "is_live": false,
+      "bk_ids": [
+        2305843010287435776,
+        0
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "USA. NBA",
+      "event": {
+        "home": "Washington Wizards",
+        "away": "Charlotte Hornets",
+        "commence": "2026-12-13T00:10:00+00:00"
+      },
+      "market": "2:10",
+      "legs": [
+        {
+          "selection": "typ972 3.5",
+          "book": "Betano",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ973 3.5",
+          "book": "bk:61",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-13T00:10:00+00:00",
+      "source": "betburger",
+      "arb_id": "250da3e048463746147c8ca9e7fb99d8",
+      "is_live": false,
+      "bk_ids": [
+        2305843009213693952,
         0,
-        256,
         0,
         0,
         0,
@@ -10158,22 +10375,433 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "Portugal. LPB",
+      "sport": "Hokej",
+      "league": "USA. NHL",
       "event": {
-        "home": "CA Queluz",
-        "away": "CD Povoa",
-        "commence": "2026-12-12T18:15:00+00:00"
+        "home": "Columbus Blue Jackets",
+        "away": "Montreal Canadiens",
+        "commence": "2026-12-12T18:00:00+00:00"
       },
-      "market": "2:3",
+      "market": "6:10",
       "legs": [
         {
-          "selection": "Nad 41.5",
-          "book": "bk:71",
+          "selection": "typ966 2.5",
+          "book": "PariMatch",
           "odds": 2.02
         },
         {
-          "selection": "Pod 41.5",
+          "selection": "typ967 2.5",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-12T18:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "c38e6ad87a0c922d36226fd61421da8b",
+      "is_live": false,
+      "bk_ids": [
+        131072,
+        128
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "Great Britain. Elite League",
+      "event": {
+        "home": "Dundee Stars",
+        "away": "Sheffield Steelers",
+        "commence": "2026-12-12T19:00:00+00:00"
+      },
+      "market": "6:4",
+      "legs": [
+        {
+          "selection": "Nad 4.5 (hos.)",
+          "book": "bk:763",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 4.5 (hos.)",
+          "book": "bk:455",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-12T19:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "be12e10c7cacbadb3948f57517663a33",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16384,
+        0,
+        0,
+        0,
+        0,
+        128
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Netherlands. Eredivisie",
+      "event": {
+        "home": "AZ Alkmaar",
+        "away": "NEC Nijmegen",
+        "commence": "2026-12-13T15:45:00+00:00"
+      },
+      "market": "7:9",
+      "legs": [
+        {
+          "selection": "typ769 1.5",
+          "book": "Virginbet",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ770 1.5",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-13T15:45:00+00:00",
+      "source": "betburger",
+      "arb_id": "03b3d2cbb60cfdccfe8eb89526eeefa0",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        16
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Netherlands. Eredivisie",
+      "event": {
+        "home": "AZ Alkmaar",
+        "away": "NEC Nijmegen",
+        "commence": "2026-12-13T15:45:00+00:00"
+      },
+      "market": "7:9",
+      "legs": [
+        {
+          "selection": "typ769 1.5",
+          "book": "BetRivers",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ770 1.5",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-13T15:45:00+00:00",
+      "source": "betburger",
+      "arb_id": "0932b7b25fcdc2cb68d8cbb2e1443dd7",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        281474976710656
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Netherlands. Eredivisie",
+      "event": {
+        "home": "AZ Alkmaar",
+        "away": "NEC Nijmegen",
+        "commence": "2026-12-13T15:45:00+00:00"
+      },
+      "market": "7:9",
+      "legs": [
+        {
+          "selection": "typ769 1.5",
+          "book": "bk:485",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ770 1.5",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-13T15:45:00+00:00",
+      "source": "betburger",
+      "arb_id": "68d7445bb5f58d1b9be32a2be20db954",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17592186044416
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Netherlands. Eredivisie",
+      "event": {
+        "home": "AZ Alkmaar",
+        "away": "NEC Nijmegen",
+        "commence": "2026-12-13T15:45:00+00:00"
+      },
+      "market": "7:9",
+      "legs": [
+        {
+          "selection": "typ769 1.5",
+          "book": "bk:487",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ770 1.5",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-13T15:45:00+00:00",
+      "source": "betburger",
+      "arb_id": "632c526b566c8ca0ebb2051e976d1c61",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        70368744177664
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Netherlands. Eredivisie",
+      "event": {
+        "home": "AZ Alkmaar",
+        "away": "NEC Nijmegen",
+        "commence": "2026-12-13T15:45:00+00:00"
+      },
+      "market": "7:9",
+      "legs": [
+        {
+          "selection": "typ769 1.5",
+          "book": "Unibet",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ770 1.5",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-13T15:45:00+00:00",
+      "source": "betburger",
+      "arb_id": "d6dbb28c8bd19603ce0e442ef91f75dd",
+      "is_live": false,
+      "bk_ids": [
+        524288,
+        128
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Netherlands. Eredivisie",
+      "event": {
+        "home": "AZ Alkmaar",
+        "away": "NEC Nijmegen",
+        "commence": "2026-12-13T15:45:00+00:00"
+      },
+      "market": "7:9",
+      "legs": [
+        {
+          "selection": "typ769 1.5",
+          "book": "Olimpo",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ770 1.5",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-13T15:45:00+00:00",
+      "source": "betburger",
+      "arb_id": "ebc0453e5c913011e1d322aa9961c17c",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        8589934592
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Netherlands. Eredivisie",
+      "event": {
+        "home": "AZ Alkmaar",
+        "away": "NEC Nijmegen",
+        "commence": "2026-12-13T15:45:00+00:00"
+      },
+      "market": "7:9",
+      "legs": [
+        {
+          "selection": "typ769 1.5",
+          "book": "Betplay",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ770 1.5",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-13T15:45:00+00:00",
+      "source": "betburger",
+      "arb_id": "d46e4a401cf0320fcd864655d2fa69c5",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35184372088832
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "France. Ligue 1",
+      "event": {
+        "home": "Nice",
+        "away": "Lens",
+        "commence": "2026-12-12T19:45:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ51 10",
+          "book": "Pamestoixima",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ52 10",
           "book": "Stoiximan",
           "odds": 2.02
         }
@@ -10184,13 +10812,13 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-12T18:15:00+00:00",
+      "expires_hint": "2026-12-12T19:45:00+00:00",
       "source": "betburger",
-      "arb_id": "f55bce319f34b097010588635760fa81",
+      "arb_id": "ef9ce870c97cedfd8b0c9280addd09e4",
       "is_live": false,
       "bk_ids": [
         0,
-        8448
+        2147491840
       ],
       "direct_links": [
         "",
@@ -10200,22 +10828,22 @@
     {
       "type": "arb",
       "sport": "Futbal",
-      "league": "Italy. Serie B",
+      "league": "France. Ligue 1",
       "event": {
-        "home": "Pisa",
-        "away": "Ascoli",
-        "commence": "2026-12-12T14:00:00+00:00"
+        "home": "Nice",
+        "away": "Lens",
+        "commence": "2026-12-12T19:45:00+00:00"
       },
       "market": "7:8",
       "legs": [
         {
-          "selection": "typ53 5.5",
-          "book": "bk:81",
+          "selection": "typ51 10",
+          "book": "Pamestoixima",
           "odds": 2.02
         },
         {
-          "selection": "typ54 5.5",
-          "book": "bk:485",
+          "selection": "typ52 10",
+          "book": "Betano",
           "odds": 2.02
         }
       ],
@@ -10225,19 +10853,305 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-12T14:00:00+00:00",
+      "expires_hint": "2026-12-12T19:45:00+00:00",
       "source": "betburger",
-      "arb_id": "d5020d3d8556fd43b75178a9849d38de",
+      "arb_id": "61281417674b0cff58384f0ba7a2c9c8",
       "is_live": false,
       "bk_ids": [
         0,
-        262144,
+        2147483648,
         0,
         0,
         0,
         0,
         0,
-        17592186044416
+        0,
+        0,
+        0,
+        0,
+        68719476736
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Hungary. NB I",
+      "event": {
+        "home": "Veszprem KC",
+        "away": "Szigetszentmiklosi",
+        "commence": "2026-12-12T13:00:00+00:00"
+      },
+      "market": "5:3",
+      "legs": [
+        {
+          "selection": "Nad 66.75",
+          "book": "1xBet",
+          "odds": 1.929
+        },
+        {
+          "selection": "Pod 67",
+          "book": "Lvbet",
+          "odds": 2.12
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-12T13:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "33d9af5843215669c821d5fec51b8e37",
+      "is_live": false,
+      "bk_ids": [
+        2097152,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "USA. NCAA",
+      "event": {
+        "home": "Louisiana Monroe Warhawks",
+        "away": "Ole Miss Rebels",
+        "commence": "2026-12-12T19:00:00+00:00"
+      },
+      "market": "2:2",
+      "legs": [
+        {
+          "selection": "AH 1 16.5",
+          "book": "Superbet",
+          "odds": 2.02
+        },
+        {
+          "selection": "AH 2 -16.5",
+          "book": "Stoiximan",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-12T19:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "846820e6c30100884a388e882a80da79",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        8320
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "USA. NCAA",
+      "event": {
+        "home": "Louisiana Monroe Warhawks",
+        "away": "Ole Miss Rebels",
+        "commence": "2026-12-12T19:00:00+00:00"
+      },
+      "market": "2:2",
+      "legs": [
+        {
+          "selection": "AH 1 16.5",
+          "book": "Superbet",
+          "odds": 2.02
+        },
+        {
+          "selection": "AH 2 -16.5",
+          "book": "Betano",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-12T19:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "9c2cda0a0071e3a8b3fb394e6e426864",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68719476736
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "England. Premier League",
+      "event": {
+        "home": "Liverpool",
+        "away": "Leeds United",
+        "commence": "2026-12-12T15:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ51 10",
+          "book": "Stoiximan",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ52 10",
+          "book": "bk:455",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-12T15:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "30ee8149e4bd9ad3693fa82a24e35256",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        8192,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16384
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "England. Premier League",
+      "event": {
+        "home": "Liverpool",
+        "away": "Leeds United",
+        "commence": "2026-12-12T15:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ51 10",
+          "book": "Betano",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ52 10",
+          "book": "bk:455",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-12T15:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "710819f8873c702389984c1f705fa26f",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16384,
+        0,
+        0,
+        0,
+        68719476736
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Italy. Serie A",
+      "event": {
+        "home": "Como 1907",
+        "away": "Bologna",
+        "commence": "2026-12-12T19:45:00+00:00"
+      },
+      "market": "7:9",
+      "legs": [
+        {
+          "selection": "typ761 3.5",
+          "book": "FB Sports",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ762 3.5",
+          "book": "bk:433",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-12T19:45:00+00:00",
+      "source": "betburger",
+      "arb_id": "5f548e5e8af158b9f568240e87f65ab0",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36028797018963968,
+        32
       ],
       "direct_links": [
         "",
@@ -10283,133 +11197,6 @@
         0,
         0,
         16
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Italy. Serie B",
-      "event": {
-        "home": "Pisa",
-        "away": "Ascoli",
-        "commence": "2026-12-12T14:00:00+00:00"
-      },
-      "market": "7:8",
-      "legs": [
-        {
-          "selection": "typ53 5.5",
-          "book": "bk:81",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ54 5.5",
-          "book": "Olimpo",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T14:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "4a522b82bdd2dfe9245b80757eba2bec",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        262144,
-        0,
-        0,
-        0,
-        8589934592
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Italy. Serie B",
-      "event": {
-        "home": "Pisa",
-        "away": "Ascoli",
-        "commence": "2026-12-12T14:00:00+00:00"
-      },
-      "market": "7:8",
-      "legs": [
-        {
-          "selection": "typ53 5.5",
-          "book": "bk:81",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ54 5.5",
-          "book": "Unibet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T14:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "bbf4af9bc245da002c84d7a8d199d8a9",
-      "is_live": false,
-      "bk_ids": [
-        524288,
-        262144
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Italy. Serie B",
-      "event": {
-        "home": "Pisa",
-        "away": "Ascoli",
-        "commence": "2026-12-12T14:00:00+00:00"
-      },
-      "market": "7:8",
-      "legs": [
-        {
-          "selection": "typ53 5.5",
-          "book": "bk:81",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ54 5.5",
-          "book": "Pamestoixima",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T14:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "6d0da78b035fb7741e1def80fe9b9ee1",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        2147745792
       ],
       "direct_links": [
         "",
@@ -10532,7 +11319,7 @@
         },
         {
           "selection": "typ54 5.5",
-          "book": "bk:487",
+          "book": "bk:485",
           "odds": 2.02
         }
       ],
@@ -10544,7 +11331,7 @@
       "label": "surebet",
       "expires_hint": "2026-12-12T14:00:00+00:00",
       "source": "betburger",
-      "arb_id": "00334799d6cb1c812ad43e351c2d232e",
+      "arb_id": "d5020d3d8556fd43b75178a9849d38de",
       "is_live": false,
       "bk_ids": [
         0,
@@ -10554,7 +11341,7 @@
         0,
         0,
         0,
-        70368744177664
+        17592186044416
       ],
       "direct_links": [
         "",
@@ -10602,807 +11389,6 @@
         0,
         0,
         35184372088832
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Šípky",
-      "league": "World. PDC World Championship",
-      "event": {
-        "home": "White, Ian",
-        "away": "Cheng, Kam Weng",
-        "commence": "2026-12-13T12:45:00+00:00"
-      },
-      "market": "12:2",
-      "legs": [
-        {
-          "selection": "AH 1 -1.5",
-          "book": "bk:487",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 1.5",
-          "book": "Superbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-13T12:45:00+00:00",
-      "source": "betburger",
-      "arb_id": "acb6448314207bfa2c62201d6256bb3a",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        128,
-        0,
-        0,
-        0,
-        0,
-        0,
-        70368744177664
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Šípky",
-      "league": "World. PDC World Championship",
-      "event": {
-        "home": "White, Ian",
-        "away": "Cheng, Kam Weng",
-        "commence": "2026-12-13T12:45:00+00:00"
-      },
-      "market": "12:2",
-      "legs": [
-        {
-          "selection": "AH 1 -1.5",
-          "book": "Unibet",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 1.5",
-          "book": "Superbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-13T12:45:00+00:00",
-      "source": "betburger",
-      "arb_id": "8c22ef1c9411929f7b6d51f2c47a9bde",
-      "is_live": false,
-      "bk_ids": [
-        524288,
-        128
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Šípky",
-      "league": "World. PDC World Championship",
-      "event": {
-        "home": "White, Ian",
-        "away": "Cheng, Kam Weng",
-        "commence": "2026-12-13T12:45:00+00:00"
-      },
-      "market": "12:2",
-      "legs": [
-        {
-          "selection": "AH 1 -1.5",
-          "book": "Olimpo",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 1.5",
-          "book": "Superbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-13T12:45:00+00:00",
-      "source": "betburger",
-      "arb_id": "791aad574fb894f9b2a7cb282e069697",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        128,
-        0,
-        0,
-        0,
-        8589934592
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Šípky",
-      "league": "World. PDC World Championship",
-      "event": {
-        "home": "White, Ian",
-        "away": "Cheng, Kam Weng",
-        "commence": "2026-12-13T12:45:00+00:00"
-      },
-      "market": "12:2",
-      "legs": [
-        {
-          "selection": "AH 1 -1.5",
-          "book": "Virginbet",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 1.5",
-          "book": "Superbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-13T12:45:00+00:00",
-      "source": "betburger",
-      "arb_id": "6be9715c837d07d49a5e654974aef2b1",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        128,
-        0,
-        0,
-        0,
-        16
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Šípky",
-      "league": "World. PDC World Championship",
-      "event": {
-        "home": "White, Ian",
-        "away": "Cheng, Kam Weng",
-        "commence": "2026-12-13T12:45:00+00:00"
-      },
-      "market": "12:2",
-      "legs": [
-        {
-          "selection": "AH 1 -1.5",
-          "book": "BetRivers",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 1.5",
-          "book": "Superbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-13T12:45:00+00:00",
-      "source": "betburger",
-      "arb_id": "554f182292b168a6e02f2135e6ac24dd",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        128,
-        0,
-        0,
-        0,
-        0,
-        281474976710656
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Šípky",
-      "league": "World. PDC World Championship",
-      "event": {
-        "home": "White, Ian",
-        "away": "Cheng, Kam Weng",
-        "commence": "2026-12-13T12:45:00+00:00"
-      },
-      "market": "12:2",
-      "legs": [
-        {
-          "selection": "AH 1 -1.5",
-          "book": "Betplay",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 1.5",
-          "book": "Superbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-13T12:45:00+00:00",
-      "source": "betburger",
-      "arb_id": "fc993de14fca9e002b8bb1cf40f2e7b5",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        128,
-        0,
-        0,
-        0,
-        0,
-        0,
-        35184372088832
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Šípky",
-      "league": "World. PDC World Championship",
-      "event": {
-        "home": "White, Ian",
-        "away": "Cheng, Kam Weng",
-        "commence": "2026-12-13T12:45:00+00:00"
-      },
-      "market": "12:2",
-      "legs": [
-        {
-          "selection": "AH 1 -1.5",
-          "book": "bk:485",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 1.5",
-          "book": "Superbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-13T12:45:00+00:00",
-      "source": "betburger",
-      "arb_id": "7420713036f91892c4692a40ad7d0b3a",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        128,
-        0,
-        0,
-        0,
-        0,
-        0,
-        17592186044416
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. NHL",
-      "event": {
-        "home": "Seattle Kraken",
-        "away": "Nashville Predators",
-        "commence": "2026-12-13T03:00:00+00:00"
-      },
-      "market": "6:10",
-      "legs": [
-        {
-          "selection": "typ966 2.5",
-          "book": "bk:148",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ967 2.5",
-          "book": "Superbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-13T03:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "daef9e8129b180d202dd97aa2e91792d",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        128,
-        4194304
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Premier League",
-      "event": {
-        "home": "Coventry City",
-        "away": "Aston Villa",
-        "commence": "2026-12-13T16:30:00+00:00"
-      },
-      "market": "7:1",
-      "legs": [
-        {
-          "selection": "X",
-          "book": "FB Sports",
-          "odds": 3.92
-        },
-        {
-          "selection": "12",
-          "book": "bk:822",
-          "odds": 1.361
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-13T16:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "2a8bc3cf16f6f0bdeb3d73250d55e167",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        32,
-        0,
-        0,
-        0,
-        0,
-        0,
-        8
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Italy. Serie A",
-      "event": {
-        "home": "Lecce",
-        "away": "Sassuolo",
-        "commence": "2026-12-12T17:00:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 1.5",
-          "book": "bk:819",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 1.5",
-          "book": "bk:22",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T17:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "7d1ce456e19b83214e073249b69a8d29",
-      "is_live": false,
-      "bk_ids": [
-        4194304,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Italy. Serie A",
-      "event": {
-        "home": "Lecce",
-        "away": "Sassuolo",
-        "commence": "2026-12-12T17:00:00+00:00"
-      },
-      "market": "7:9",
-      "legs": [
-        {
-          "selection": "typ769 1.5",
-          "book": "bk:433",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ770 1.5",
-          "book": "bk:22",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T17:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "990254900f8f9a1b52701d9472a51979",
-      "is_live": false,
-      "bk_ids": [
-        4194304,
-        0,
-        0,
-        0,
-        0,
-        0,
-        36028797018963968
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Tenis",
-      "league": "World. ITF. San Diego. Singles",
-      "event": {
-        "home": "Seggerman, Ryan",
-        "away": "Balciunas, Manvydas",
-        "commence": "2026-12-12T20:00:00+00:00"
-      },
-      "market": "8:1",
-      "legs": [
-        {
-          "selection": "1",
-          "book": "Polymarket",
-          "odds": 1.429
-        },
-        {
-          "selection": "2",
-          "book": "bk:492",
-          "odds": 3.447
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T20:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "facb79a5b2b267eb5ac28e3e573e221a",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2256197860196352
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. NHL",
-      "event": {
-        "home": "Minnesota Wild",
-        "away": "Winnipeg Jets",
-        "commence": "2026-12-12T20:30:00+00:00"
-      },
-      "market": "6:10",
-      "legs": [
-        {
-          "selection": "typ1394 0.5",
-          "book": "Betano",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ1395 0.5",
-          "book": "bk:755",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T20:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "876d99ad7bb72a79f13864ca67d29ca3",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4611686087146864640
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. NHL",
-      "event": {
-        "home": "Minnesota Wild",
-        "away": "Winnipeg Jets",
-        "commence": "2026-12-12T20:30:00+00:00"
-      },
-      "market": "6:10",
-      "legs": [
-        {
-          "selection": "typ1394 0.5",
-          "book": "Betano",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ1395 0.5",
-          "book": "FortuneJack",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T20:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "46743b3ff99f7d8071c565f1417ba751",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. NHL",
-      "event": {
-        "home": "Minnesota Wild",
-        "away": "Winnipeg Jets",
-        "commence": "2026-12-12T20:30:00+00:00"
-      },
-      "market": "6:10",
-      "legs": [
-        {
-          "selection": "typ1394 0.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ1395 0.5",
-          "book": "FortuneJack",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T20:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "c4b460044a1db72a073bafef887d8949",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        2
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. NHL",
-      "event": {
-        "home": "Minnesota Wild",
-        "away": "Winnipeg Jets",
-        "commence": "2026-12-12T20:30:00+00:00"
-      },
-      "market": "6:10",
-      "legs": [
-        {
-          "selection": "typ1394 0.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ1395 0.5",
-          "book": "bk:755",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-12T20:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "003ed7f091812a96d715a08ea0c7500a",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4611686018427387904
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Peru. Primera Division",
-      "event": {
-        "home": "Alianza Lima",
-        "away": "Universitario De Deportes",
-        "commence": "2026-12-13T22:00:00+00:00"
-      },
-      "market": "7:8",
-      "legs": [
-        {
-          "selection": "typ55 3.5",
-          "book": "bk:485",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ56 3.5",
-          "book": "bk:77",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-13T22:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "0789860b6f347d0d2443f0e35c8ec30c",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        16384,
-        0,
-        0,
-        0,
-        0,
-        0,
-        17592186044416
       ],
       "direct_links": [
         "",
