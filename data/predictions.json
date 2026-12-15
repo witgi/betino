@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:36:17.978964+00:00",
+  "generated_at": "2026-12-15T10:16:55.333836+00:00",
   "bankroll": 1000,
   "kelly_fraction": 0.25,
   "sports": [
@@ -17,8 +17,8 @@
     "max_odds": 4.0,
     "min_books": 4
   },
-  "requests_remaining": "FS:3466",
-  "n_events_considered": 62,
+  "requests_remaining": "FS:3463",
+  "n_events_considered": 68,
   "n_picks": 3,
   "performance": {
     "settled_bets": 10802,
@@ -239,23 +239,23 @@
       "match_id": 8701031
     },
     {
-      "league": "Australia A-League",
+      "league": "England EFL League One",
       "sport_key": "soccer",
-      "home": "Adelaide United",
-      "away": "Brisbane Roar",
-      "commence": "2026-12-15T08:30:00+00:00",
+      "home": "Peterborough United",
+      "away": "Notts County",
+      "commence": "2026-12-15T19:45:00+00:00",
       "market": "h2h",
-      "selection": "Brisbane Roar",
-      "best_odds": 3.11,
-      "bookmaker": "1xbet",
-      "fair_prob": 0.3241,
-      "fair_odds": 3.085,
-      "ev_pct": 0.8,
-      "stake_pct": 0.09,
-      "stake_amount": 0.95,
+      "selection": "Notts County",
+      "best_odds": 3.05,
+      "bookmaker": "MelBet",
+      "fair_prob": 0.3312,
+      "fair_odds": 3.019,
+      "ev_pct": 1.03,
+      "stake_pct": 0.13,
+      "stake_amount": 1.25,
       "confidence": 0.8,
-      "n_books": 15,
-      "match_id": 8597408
+      "n_books": 10,
+      "match_id": 8565333
     },
     {
       "league": "Europe UEFA Europa Conference League",
@@ -408,6 +408,25 @@
       "confidence": 0.613,
       "n_books": 5,
       "match_id": 8701026
+    },
+    {
+      "league": "Australia A-League",
+      "sport_key": "soccer",
+      "home": "Sydney FC",
+      "away": "Perth Glory FC",
+      "commence": "2026-12-18T08:40:00+00:00",
+      "market": "h2h",
+      "selection": "Sydney FC",
+      "best_odds": 1.76,
+      "bookmaker": "1xbet",
+      "fair_prob": 0.5683,
+      "fair_odds": 1.76,
+      "ev_pct": 0.03,
+      "stake_pct": 0.01,
+      "stake_amount": 0.09,
+      "confidence": 0.8,
+      "n_books": 13,
+      "match_id": 8597496
     }
   ],
   "staking": {
@@ -423,7 +442,7 @@
     "min_books": 4
   },
   "notes": [
-    "value zdroj: FootyStats — 96 líg | nadchádzajúcich 7551 | v horizonte 31 | detailov 31 | s kurzami 31 | eventov 62",
+    "value zdroj: FootyStats — 96 líg | nadchádzajúcich 7570 | v horizonte 34 | detailov 34 | s kurzami 34 | eventov 68",
     "[value-debug] odds_comparison tvar: {'type': 'dict', 'markets': ['FT Result', 'Goals Over/Under', '1st Half Goals', 'Half Time Result', 'Corners', 'Both Teams to Score in 1st Half', 'Both Teams To Score', 'Second Half Result', 'Double Chance', 'Win To Nil'], 'ft_type': 'dict', 'ft_keys': ['Away', 'Home', 'Draw'], 'ft_sample': \"{'1xbet': '2.28', 'bet365': '2.20', 'MelBet': '3.32', 'Betfair': '2.20', 'WilliamHill': '2.20', 'Sbo': '2.09', 'Pinnacle': '2.22', 'Dafabet': '2.23', 'BetVictor': '2.15'}\"}",
     "ratings.json chyba -> model preskoceny, pouziva sa cisty trh (OK pre MS)."
   ]

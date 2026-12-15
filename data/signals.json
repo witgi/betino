@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:36:17.978964+00:00",
+  "generated_at": "2026-12-15T10:16:55.333836+00:00",
   "legs_enabled": [
     "value",
     "prediction",
@@ -42,18 +42,16 @@
     "Betsson (IT)",
     "Betway",
     "bk:16",
+    "bk:26",
     "bk:294",
-    "bk:42",
-    "bk:455",
-    "bk:480",
     "bk:485",
     "bk:487",
-    "bk:71",
+    "bk:714",
     "bk:74",
+    "bk:782",
     "bk:798",
-    "bk:804",
-    "bk:811",
-    "bk:822",
+    "bk:801",
+    "bk:802",
     "Bwin",
     "DafaSports",
     "DaznBet",
@@ -348,32 +346,32 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Australia A-League",
+      "league": "England EFL League One",
       "event": {
-        "home": "Adelaide United",
-        "away": "Brisbane Roar",
-        "commence": "2026-12-15T08:30:00+00:00"
+        "home": "Peterborough United",
+        "away": "Notts County",
+        "commence": "2026-12-15T19:45:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Brisbane Roar",
-          "book": "1xbet",
-          "odds": 3.11,
-          "stake_pct": 0.09,
-          "fair_prob": 0.3241
+          "selection": "Notts County",
+          "book": "MelBet",
+          "odds": 3.05,
+          "stake_pct": 0.13,
+          "fair_prob": 0.3312
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.8
+        "value": 1.03
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.085,
-      "stake_amount": 0.95,
-      "n_books": 15,
+      "fair_odds": 3.019,
+      "stake_amount": 1.25,
+      "n_books": 10,
       "official": false
     },
     {
@@ -622,6 +620,37 @@
       "fair_odds": 1.619,
       "stake_amount": 0.25,
       "n_books": 5,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Australia A-League",
+      "event": {
+        "home": "Sydney FC",
+        "away": "Perth Glory FC",
+        "commence": "2026-12-18T08:40:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Sydney FC",
+          "book": "1xbet",
+          "odds": 1.76,
+          "stake_pct": 0.01,
+          "fair_prob": 0.5683
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.03
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.76,
+      "stake_amount": 0.09,
+      "n_books": 13,
       "official": false
     },
     {
@@ -5909,6 +5938,86 @@
       "sport": "soccer",
       "league": "",
       "event": {
+        "home": "FAR Rabat",
+        "away": "Amal Tiznit",
+        "commence": "2026-12-23T20:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "FAR Rabat",
+          "book": "(trh)",
+          "odds": 0.0,
+          "fair_prob": 0.6565
+        }
+      ],
+      "edge": {
+        "metric": "model_prob",
+        "value": 0.657
+      },
+      "confidence": 1.0,
+      "label": "predikcia (neoverená value)",
+      "expires_hint": "2026-12-23T20:00:00+00:00",
+      "source": "footystats",
+      "match_id": 8787168,
+      "xg": {
+        "home": 2.12,
+        "away": 0.89
+      },
+      "pick": "home",
+      "model_ev_pct": null,
+      "probs_1x2": {
+        "home": 0.657,
+        "draw": 0.197,
+        "away": 0.147
+      },
+      "ou25": {
+        "over": 0.579,
+        "under": 0.421
+      },
+      "btts": {
+        "yes": 0.519,
+        "no": 0.481
+      },
+      "top_scores": [
+        [
+          "2-0",
+          0.111
+        ],
+        [
+          "1-0",
+          0.104
+        ],
+        [
+          "2-1",
+          0.099
+        ],
+        [
+          "1-1",
+          0.093
+        ],
+        [
+          "3-0",
+          0.078
+        ]
+      ],
+      "market_odds": {
+        "1": 0.0,
+        "x": 0.0,
+        "2": 0.0,
+        "over25": 0.0,
+        "btts_yes": 0.0
+      },
+      "fs_potential": {
+        "o25": 25,
+        "btts": 42
+      }
+    },
+    {
+      "type": "prediction",
+      "sport": "soccer",
+      "league": "",
+      "event": {
         "home": "FC Barcelona",
         "away": "RCD Espanyol",
         "commence": "2027-04-18T00:00:00+00:00"
@@ -6945,103 +7054,23 @@
       }
     },
     {
-      "type": "prediction",
-      "sport": "soccer",
-      "league": "",
-      "event": {
-        "home": "Werder Bremen",
-        "away": "Union Berlin",
-        "commence": "2027-01-10T14:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Werder Bremen",
-          "book": "(trh)",
-          "odds": 0.0,
-          "fair_prob": 0.6478
-        }
-      ],
-      "edge": {
-        "metric": "model_prob",
-        "value": 0.648
-      },
-      "confidence": 1.0,
-      "label": "predikcia (neoverená value)",
-      "expires_hint": "2027-01-10T14:30:00+00:00",
-      "source": "footystats",
-      "match_id": 8572433,
-      "xg": {
-        "home": 1.86,
-        "away": 0.71
-      },
-      "pick": "home",
-      "model_ev_pct": null,
-      "probs_1x2": {
-        "home": 0.648,
-        "draw": 0.216,
-        "away": 0.136
-      },
-      "ou25": {
-        "over": 0.474,
-        "under": 0.526
-      },
-      "btts": {
-        "yes": 0.429,
-        "no": 0.571
-      },
-      "top_scores": [
-        [
-          "1-0",
-          0.142
-        ],
-        [
-          "2-0",
-          0.132
-        ],
-        [
-          "1-1",
-          0.101
-        ],
-        [
-          "2-1",
-          0.094
-        ],
-        [
-          "3-0",
-          0.082
-        ]
-      ],
-      "market_odds": {
-        "1": 0.0,
-        "x": 0.0,
-        "2": 0.0,
-        "over25": 0.0,
-        "btts_yes": 0.0
-      },
-      "fs_potential": {
-        "o25": 77,
-        "btts": 54
-      }
-    },
-    {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
       "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
       },
-      "market": "2:10",
+      "market": "7:2",
       "legs": [
         {
-          "selection": "typ970 4.5",
-          "book": "Stoiximan",
+          "selection": "EH 1 1",
+          "book": "bk:782",
           "odds": 2.02
         },
         {
-          "selection": "typ971 4.5",
+          "selection": "2",
           "book": "bk:485",
           "odds": 2.02
         }
@@ -7052,154 +7081,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
       "source": "betburger",
-      "arb_id": "80836e528122e62a582981909c6b9526",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        0,
-        17592186044416
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ970 4.5",
-          "book": "Betano",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ971 4.5",
-          "book": "Unibet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "d4650edec05c4fab09ecfb8b1436e5a0",
-      "is_live": false,
-      "bk_ids": [
-        524288,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ970 4.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ971 4.5",
-          "book": "Betplay",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "6d2c4e3a1cde8f5e36524212ea91cc54",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        0,
-        35184372088832
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ970 4.5",
-          "book": "Betano",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ971 4.5",
-          "book": "bk:485",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "4023817bf9fc698cf4441086f378604a",
+      "arb_id": "31f46d6dd0127c33799e57c85b6ebf43",
       "is_live": false,
       "bk_ids": [
         0,
@@ -7213,7 +7097,8 @@
         0,
         0,
         0,
-        68719476736
+        0,
+        67108864
       ],
       "direct_links": [
         "",
@@ -7222,23 +7107,23 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
       "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
       },
-      "market": "2:10",
+      "market": "7:1",
       "legs": [
         {
-          "selection": "typ970 4.5",
-          "book": "Betano",
+          "selection": "2",
+          "book": "bk:485",
           "odds": 2.02
         },
         {
-          "selection": "typ971 4.5",
-          "book": "BetRivers",
+          "selection": "1X",
+          "book": "Expekt",
           "odds": 2.02
         }
       ],
@@ -7248,9 +7133,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
       "source": "betburger",
-      "arb_id": "7187fc04fc73ded1046b307c7aa69504",
+      "arb_id": "edd50e1473b1e14a500ba14a7b0d65e8",
       "is_live": false,
       "bk_ids": [
         0,
@@ -7259,12 +7144,12 @@
         0,
         0,
         0,
-        281474976710656,
+        0,
+        17592186044416,
         0,
         0,
         0,
-        0,
-        68719476736
+        128
       ],
       "direct_links": [
         "",
@@ -7273,22 +7158,22 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
       "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
       },
-      "market": "2:10",
+      "market": "7:2",
       "legs": [
         {
-          "selection": "typ970 4.5",
-          "book": "Betano",
+          "selection": "EH 1 1",
+          "book": "bk:802",
           "odds": 2.02
         },
         {
-          "selection": "typ971 4.5",
+          "selection": "2",
           "book": "bk:487",
           "odds": 2.02
         }
@@ -7299,9 +7184,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
       "source": "betburger",
-      "arb_id": "c86a1b970c1e1ab71fcd1ab89dff0950",
+      "arb_id": "a4675d1b139dbef15ceb43bec0063548",
       "is_live": false,
       "bk_ids": [
         0,
@@ -7315,7 +7200,8 @@
         0,
         0,
         0,
-        68719476736
+        0,
+        70368744177664
       ],
       "direct_links": [
         "",
@@ -7324,23 +7210,23 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
       "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
       },
-      "market": "2:10",
+      "market": "7:2",
       "legs": [
         {
-          "selection": "typ970 4.5",
-          "book": "Stoiximan",
+          "selection": "EH 1 1",
+          "book": "bk:782",
           "odds": 2.02
         },
         {
-          "selection": "typ971 4.5",
-          "book": "BetRivers",
+          "selection": "2",
+          "book": "Unibet",
           "odds": 2.02
         }
       ],
@@ -7350,18 +7236,24 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
       "source": "betburger",
-      "arb_id": "74b385ce035c713f62db0ef714c9cc97",
+      "arb_id": "33723408967eef1503014b525f01c830",
       "is_live": false,
       "bk_ids": [
-        0,
-        8192,
-        0,
+        524288,
         0,
         0,
         0,
-        281474976710656
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        67108864
       ],
       "direct_links": [
         "",
@@ -7370,255 +7262,22 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
       "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
       },
-      "market": "2:10",
+      "market": "7:2",
       "legs": [
         {
-          "selection": "typ970 4.5",
-          "book": "Betano",
+          "selection": "EH 1 1",
+          "book": "bk:782",
           "odds": 2.02
         },
         {
-          "selection": "typ971 4.5",
-          "book": "Virginbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "f7697b48bc313d31dd118ef93ab8aadc",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        16,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ970 4.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ971 4.5",
-          "book": "Virginbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "5cb05446e881c88162864f386c90143b",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        16
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ970 4.5",
-          "book": "Betano",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ971 4.5",
-          "book": "Olimpo",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "d623cbc83627259c0af2914ea964d052",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        8589934592,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ970 4.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ971 4.5",
-          "book": "Olimpo",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "2a564db97274078ec24eacc5e9c63b79",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        8589934592
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "Philippines. PBA Governors Cup",
-      "event": {
-        "home": "TnT Tropang Giga",
-        "away": "NLEX Road Warriors",
-        "commence": "2026-12-16T11:00:00+00:00"
-      },
-      "market": "2:3",
-      "legs": [
-        {
-          "selection": "Nad 48.5",
-          "book": "Olimp",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 48.5",
-          "book": "bk:16",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-16T11:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "ef3dde67a95f1ddff37c9b88865a0770",
-      "is_live": false,
-      "bk_ids": [
-        134283264,
-        0
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ970 4.5",
-          "book": "Betano",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ971 4.5",
+          "selection": "2",
           "book": "Betplay",
           "odds": 2.02
         }
@@ -7629,9 +7288,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
       "source": "betburger",
-      "arb_id": "14d628c6f5d372035dfeb4686f24b949",
+      "arb_id": "26450878e1aa6a7f4ba0e9c1394dacab",
       "is_live": false,
       "bk_ids": [
         0,
@@ -7645,7 +7304,8 @@
         0,
         0,
         0,
-        68719476736
+        0,
+        67108864
       ],
       "direct_links": [
         "",
@@ -7654,23 +7314,23 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
       "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
       },
-      "market": "2:10",
+      "market": "7:1",
       "legs": [
         {
-          "selection": "typ970 4.5",
-          "book": "Stoiximan",
+          "selection": "2",
+          "book": "Unibet",
           "odds": 2.02
         },
         {
-          "selection": "typ971 4.5",
-          "book": "Unibet",
+          "selection": "1X",
+          "book": "Expekt",
           "odds": 2.02
         }
       ],
@@ -7680,13 +7340,23 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
       "source": "betburger",
-      "arb_id": "53b7679c5043a560f8e26a92393406fd",
+      "arb_id": "67dfcd1896dafc4efc9a0c389a71db3e",
       "is_live": false,
       "bk_ids": [
         524288,
-        8192
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        128
       ],
       "direct_links": [
         "",
@@ -7695,23 +7365,23 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "Philippines. PBA Governors Cup",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
       "event": {
-        "home": "TnT Tropang Giga",
-        "away": "NLEX Road Warriors",
-        "commence": "2026-12-16T11:00:00+00:00"
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
       },
-      "market": "2:2",
+      "market": "7:2",
       "legs": [
         {
-          "selection": "AH 1 -8.5",
-          "book": "bk:294",
+          "selection": "EH 1 1",
+          "book": "bk:802",
           "odds": 2.02
         },
         {
-          "selection": "AH 2 8.5",
-          "book": "bk:71",
+          "selection": "2",
+          "book": "Virginbet",
           "odds": 2.02
         }
       ],
@@ -7721,57 +7391,18 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-16T11:00:00+00:00",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
       "source": "betburger",
-      "arb_id": "667714015398f67eaf75339927b33a1f",
+      "arb_id": "0ff8623231929bd9cf27e77335141b63",
       "is_live": false,
       "bk_ids": [
         0,
-        256,
         0,
         0,
-        4398046511104
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Cleveland Cavaliers",
-        "away": "San Antonio Spurs",
-        "commence": "2026-12-16T01:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ970 4.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ971 4.5",
-          "book": "bk:487",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "dc0054509f163b9d99f9149ad40fc8b6",
-      "is_live": false,
-      "bk_ids": [
         0,
-        8192,
+        0,
+        16,
+        0,
         0,
         0,
         0,
@@ -7787,22 +7418,22 @@
     {
       "type": "arb",
       "sport": "Futbal",
-      "league": "Europe. UEFA Conference League",
+      "league": "England. Premier League Cup U21",
       "event": {
-        "home": "Inter Club d'Escaldes",
-        "away": "AGF Aarhus",
-        "commence": "2026-12-17T20:00:00+00:00"
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
       },
-      "market": "7:8",
+      "market": "7:2",
       "legs": [
         {
-          "selection": "typ51 9",
-          "book": "Pamestoixima",
+          "selection": "EH 1 1",
+          "book": "bk:802",
           "odds": 2.02
         },
         {
-          "selection": "typ52 9",
-          "book": "Stoiximan",
+          "selection": "2",
+          "book": "Unibet",
           "odds": 2.02
         }
       ],
@@ -7812,13 +7443,24 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-17T20:00:00+00:00",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
       "source": "betburger",
-      "arb_id": "be063ad8fb05098823d93cf9f8270c8a",
+      "arb_id": "d8a63e77226739fe03a1112be4b1ed9f",
       "is_live": false,
       "bk_ids": [
+        524288,
         0,
-        2147491840
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        70368744177664
       ],
       "direct_links": [
         "",
@@ -7828,22 +7470,22 @@
     {
       "type": "arb",
       "sport": "Futbal",
-      "league": "Europe. UEFA Conference League",
+      "league": "England. Premier League Cup U21",
       "event": {
-        "home": "Inter Club d'Escaldes",
-        "away": "AGF Aarhus",
-        "commence": "2026-12-17T20:00:00+00:00"
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
       },
-      "market": "7:8",
+      "market": "7:2",
       "legs": [
         {
-          "selection": "typ51 9",
-          "book": "Pamestoixima",
+          "selection": "EH 1 1",
+          "book": "bk:782",
           "odds": 2.02
         },
         {
-          "selection": "typ52 9",
-          "book": "Betano",
+          "selection": "2",
+          "book": "Virginbet",
           "odds": 2.02
         }
       ],
@@ -7853,13 +7495,373 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-17T20:00:00+00:00",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
       "source": "betburger",
-      "arb_id": "bf51dce8dd102e42ff2be5176746a426",
+      "arb_id": "f0cabaf54274b292823b174508f3a42c",
       "is_live": false,
       "bk_ids": [
         0,
-        2147483648,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        67108864
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
+      "event": {
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
+      },
+      "market": "7:1",
+      "legs": [
+        {
+          "selection": "2",
+          "book": "Betplay",
+          "odds": 2.02
+        },
+        {
+          "selection": "1X",
+          "book": "Expekt",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "1146284f7757819d0420fe61a3829810",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35184372088832,
+        0,
+        0,
+        0,
+        128
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
+      "event": {
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
+      },
+      "market": "7:1",
+      "legs": [
+        {
+          "selection": "2",
+          "book": "bk:487",
+          "odds": 2.02
+        },
+        {
+          "selection": "1X",
+          "book": "Expekt",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "551c19996af5969fbaef8eb322f50a52",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        70368744177664,
+        0,
+        0,
+        0,
+        128
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
+      "event": {
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
+      },
+      "market": "7:1",
+      "legs": [
+        {
+          "selection": "2",
+          "book": "Virginbet",
+          "odds": 2.02
+        },
+        {
+          "selection": "1X",
+          "book": "Expekt",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "8b341dbe6cd614bb85e15b540c9363cd",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        128
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
+      "event": {
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
+      },
+      "market": "7:2",
+      "legs": [
+        {
+          "selection": "EH 1 1",
+          "book": "bk:802",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "bk:485",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "6ef8728fda3201c7b2b44187f91ff31c",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17592186044416,
+        0,
+        0,
+        0,
+        0,
+        70368744177664
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
+      "event": {
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
+      },
+      "market": "7:2",
+      "legs": [
+        {
+          "selection": "EH 1 1",
+          "book": "bk:782",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "bk:487",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "db1f5752ac9ee621d6c7c17535a8c3ed",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        70368744177664,
+        0,
+        0,
+        0,
+        0,
+        67108864
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "England. Premier League Cup U21",
+      "event": {
+        "home": "Exeter City U21",
+        "away": "Bristol City U21",
+        "commence": "2026-12-15T19:00:00+00:00"
+      },
+      "market": "7:2",
+      "legs": [
+        {
+          "selection": "EH 1 1",
+          "book": "bk:802",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "Betplay",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-15T19:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "9614bd1991e85afc1bb0516dc1da01d2",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35184372088832,
+        0,
+        0,
+        0,
+        0,
+        70368744177664
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Europe. UEFA Champions League Women",
+      "event": {
+        "home": "Olympique Lyonnais Women",
+        "away": "BK Hacken Women",
+        "commence": "2026-12-16T20:00:00+00:00"
+      },
+      "market": "7:6",
+      "legs": [
+        {
+          "selection": "Oba skórujú – nie",
+          "book": "Leon",
+          "odds": 2.02
+        },
+        {
+          "selection": "Nad 0.5 (hos.)",
+          "book": "bk:714",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-16T20:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "aff222c4a5326350f94c160021e12aa3",
+      "is_live": false,
+      "bk_ids": [
+        1073741824,
         0,
         0,
         0,
@@ -7869,7 +7871,283 @@
         0,
         0,
         0,
-        68719476736
+        0,
+        2097152
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Germany. Bundesliga",
+      "event": {
+        "home": "Bayern Munich",
+        "away": "Werder Bremen",
+        "commence": "2026-12-18T19:30:00+00:00"
+      },
+      "market": "7:4",
+      "legs": [
+        {
+          "selection": "Nad 1 (hos.)",
+          "book": "Olimp",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 1 (hos.)",
+          "book": "HGA (Crown)",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-18T19:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "f676a0a135240fd51347b1231c5bdf7c",
+      "is_live": false,
+      "bk_ids": [
+        134217728,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35184372088832
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Europe. UEFA Champions League Women",
+      "event": {
+        "home": "Olympique Lyonnais Women",
+        "away": "BK Hacken Women",
+        "commence": "2026-12-16T20:00:00+00:00"
+      },
+      "market": "7:6",
+      "legs": [
+        {
+          "selection": "Oba skórujú – áno",
+          "book": "bk:294",
+          "odds": 2.02
+        },
+        {
+          "selection": "Oba skórujú – nie",
+          "book": "Leon",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-16T20:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "d06a4aa0b38d5b3aee6813aea707d20d",
+      "is_live": false,
+      "bk_ids": [
+        1073741824,
+        0,
+        0,
+        0,
+        4398046511104
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Germany. Bundesliga",
+      "event": {
+        "home": "Bayern Munich",
+        "away": "Werder Bremen",
+        "commence": "2026-12-18T19:30:00+00:00"
+      },
+      "market": "7:4",
+      "legs": [
+        {
+          "selection": "Nad 1 (hos.)",
+          "book": "Olimp",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 1 (hos.)",
+          "book": "bk:26",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-18T19:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "c15f860b2c182355749ce4eb0631e1de",
+      "is_live": false,
+      "bk_ids": [
+        201326592,
+        0
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Germany. Bundesliga",
+      "event": {
+        "home": "Bayern Munich",
+        "away": "Werder Bremen",
+        "commence": "2026-12-18T19:30:00+00:00"
+      },
+      "market": "7:4",
+      "legs": [
+        {
+          "selection": "Nad 1 (hos.)",
+          "book": "Leon",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 1 (hos.)",
+          "book": "HGA (Crown)",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-18T19:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "4b585707754abbe40ff87a7927002397",
+      "is_live": false,
+      "bk_ids": [
+        1073741824,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35184372088832
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Germany. Bundesliga",
+      "event": {
+        "home": "Bayern Munich",
+        "away": "Werder Bremen",
+        "commence": "2026-12-18T19:30:00+00:00"
+      },
+      "market": "7:4",
+      "legs": [
+        {
+          "selection": "Nad 1 (hos.)",
+          "book": "Leon",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 1 (hos.)",
+          "book": "bk:26",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-18T19:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "8d3d19a64dd4e644815f17cf97a0ab53",
+      "is_live": false,
+      "bk_ids": [
+        1140850688,
+        0
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Greece. A1 Ethniki",
+      "event": {
+        "home": "Panathinaikos",
+        "away": "Doxa Lefkadas",
+        "commence": "2026-12-20T18:00:00+00:00"
+      },
+      "market": "2:2",
+      "legs": [
+        {
+          "selection": "AH 1 -6.5",
+          "book": "FB Sports",
+          "odds": 2.02
+        },
+        {
+          "selection": "AH 2 6.5",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-20T18:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "7982528b1f9e9eab1bd53dce4ec417c7",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32
       ],
       "direct_links": [
         "",
@@ -7881,21 +8159,21 @@
       "sport": "Hokej",
       "league": "USA. NHL",
       "event": {
-        "home": "Minnesota Wild",
-        "away": "Toronto Maple Leafs",
-        "commence": "2026-12-16T01:00:00+00:00"
+        "home": "Utah Mammoth",
+        "away": "New York Islanders",
+        "commence": "2026-12-16T02:00:00+00:00"
       },
-      "market": "6:2",
+      "market": "6:10",
       "legs": [
         {
-          "selection": "AH 1 -2.5",
-          "book": "bk:42",
-          "odds": 3.92
+          "selection": "typ966 2.5",
+          "book": "bk:801",
+          "odds": 2.02
         },
         {
-          "selection": "AH 2 2.5",
-          "book": "bk:822",
-          "odds": 1.361
+          "selection": "typ967 2.5",
+          "book": "Superbet",
+          "odds": 2.02
         }
       ],
       "edge": {
@@ -7904,12 +8182,13 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-16T01:00:00+00:00",
+      "expires_hint": "2026-12-16T02:00:00+00:00",
       "source": "betburger",
-      "arb_id": "131dc6613710f66fe94002c409aad4d3",
+      "arb_id": "d9dc976216fbf14d40866ea6e60a2bbf",
       "is_live": false,
       "bk_ids": [
-        4398046511104,
+        0,
+        128,
         0,
         0,
         0,
@@ -7920,9 +8199,7 @@
         0,
         0,
         0,
-        0,
-        0,
-        8
+        35184372088832
       ],
       "direct_links": [
         "",
@@ -7931,24 +8208,24 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "Denmark. Basketball League",
+      "sport": "Futbal",
+      "league": "Spain. Primera",
       "event": {
-        "home": "Vaerlose",
-        "away": "Gladsaxe",
-        "commence": "2026-12-15T18:00:00+00:00"
+        "home": "Celta Vigo",
+        "away": "Atletico Madrid",
+        "commence": "2026-12-20T15:15:00+00:00"
       },
-      "market": "2:2",
+      "market": "7:8",
       "legs": [
         {
-          "selection": "AH 1 -5.5",
+          "selection": "typ51 8.5",
           "book": "Betano",
-          "odds": 2.65
+          "odds": 2.02
         },
         {
-          "selection": "AH 2 7.5",
+          "selection": "typ52 8.5",
           "book": "Pinnacle",
-          "odds": 1.632
+          "odds": 2.02
         }
       ],
       "edge": {
@@ -7957,9 +8234,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-15T18:00:00+00:00",
+      "expires_hint": "2026-12-20T15:15:00+00:00",
       "source": "betburger",
-      "arb_id": "7bf0d6fa3d5e8563d8bf48d59d1fe2f8",
+      "arb_id": "1ad9e0a53b256f30098c119dc4ed1730",
       "is_live": false,
       "bk_ids": [
         2,
@@ -7982,24 +8259,24 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "Denmark. Basketball League",
+      "sport": "Futbal",
+      "league": "Spain. Primera",
       "event": {
-        "home": "Vaerlose",
-        "away": "Gladsaxe",
-        "commence": "2026-12-15T18:00:00+00:00"
+        "home": "Celta Vigo",
+        "away": "Atletico Madrid",
+        "commence": "2026-12-20T15:15:00+00:00"
       },
-      "market": "2:2",
+      "market": "7:8",
       "legs": [
         {
-          "selection": "AH 1 -5.5",
+          "selection": "typ51 8.5",
           "book": "Stoiximan",
-          "odds": 2.65
+          "odds": 2.02
         },
         {
-          "selection": "AH 2 7.5",
+          "selection": "typ52 8.5",
           "book": "Pinnacle",
-          "odds": 1.632
+          "odds": 2.02
         }
       ],
       "edge": {
@@ -8008,9 +8285,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-15T18:00:00+00:00",
+      "expires_hint": "2026-12-20T15:15:00+00:00",
       "source": "betburger",
-      "arb_id": "5965961bce67bef3aa0925d96511fa0f",
+      "arb_id": "b8e187c1effb1304175c87c334ba4b56",
       "is_live": false,
       "bk_ids": [
         2,
@@ -8157,23 +8434,23 @@
     },
     {
       "type": "arb",
-      "sport": "Hokej",
-      "league": "Europe. Champions Hockey League",
+      "sport": "Basketbal",
+      "league": "Philippines. PBA Governors Cup",
       "event": {
-        "home": "Dynamo Pardubice",
-        "away": "Eisbaren Berlin",
-        "commence": "2026-12-15T17:00:00+00:00"
+        "home": "TnT Tropang Giga",
+        "away": "NLEX Road Warriors",
+        "commence": "2026-12-16T11:00:00+00:00"
       },
-      "market": "6:4",
+      "market": "2:3",
       "legs": [
         {
-          "selection": "Nad 2.5 (hos.)",
+          "selection": "Nad 48.5",
           "book": "Olimp",
           "odds": 2.02
         },
         {
-          "selection": "Pod 2.5 (hos.)",
-          "book": "Lvbet",
+          "selection": "Pod 48.5",
+          "book": "bk:16",
           "odds": 2.02
         }
       ],
@@ -8183,17 +8460,13 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-15T17:00:00+00:00",
+      "expires_hint": "2026-12-16T11:00:00+00:00",
       "source": "betburger",
-      "arb_id": "35ade461770e2724481ca52026bfc782",
+      "arb_id": "ef3dde67a95f1ddff37c9b88865a0770",
       "is_live": false,
       "bk_ids": [
-        134217728,
-        0,
-        0,
-        0,
-        0,
-        8
+        134283264,
+        0
       ],
       "direct_links": [
         "",
@@ -8202,23 +8475,23 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "England. League Cup",
+      "sport": "Am. futbal",
+      "league": "USA. NFL",
       "event": {
-        "home": "Liverpool",
-        "away": "Bournemouth",
-        "commence": "2026-12-16T20:00:00+00:00"
+        "home": "Buffalo Bills",
+        "away": "Chicago Bears",
+        "commence": "2026-12-20T01:20:00+00:00"
       },
-      "market": "7:8",
+      "market": "10:2",
       "legs": [
         {
-          "selection": "typ49 -1.5",
+          "selection": "2 (bez remízy)",
           "book": "bk:74",
           "odds": 2.02
         },
         {
-          "selection": "typ50 1.5",
-          "book": "HKJC",
+          "selection": "AH 1 0",
+          "book": "PariMatch",
           "odds": 2.02
         }
       ],
@@ -8228,231 +8501,13 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-16T20:00:00+00:00",
+      "expires_hint": "2026-12-20T01:20:00+00:00",
       "source": "betburger",
-      "arb_id": "3efb66daf7060cf858e81ec9435c48cd",
+      "arb_id": "05b8090bb354ed5bd03b3857f333ac72",
       "is_live": false,
       "bk_ids": [
-        0,
-        2048,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        549755813888
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Super League Women",
-      "event": {
-        "home": "Charlton Athletic Women",
-        "away": "Arsenal Women",
-        "commence": "2026-12-20T12:00:00+00:00"
-      },
-      "market": "7:2",
-      "legs": [
-        {
-          "selection": "EH 1 2",
-          "book": "bk:811",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 -1.5",
-          "book": "bk:455",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-20T12:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "8d9e5289164decf08b0eaafc3136d1a2",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        16384,
-        0,
-        0,
-        0,
-        0,
-        36028797018963968
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Am. futbal",
-      "league": "USA. NFL",
-      "event": {
-        "home": "Los Angeles Rams",
-        "away": "Dallas Cowboys",
-        "commence": "2026-12-20T21:25:00+00:00"
-      },
-      "market": "10:2",
-      "legs": [
-        {
-          "selection": "AH 1 -4",
-          "book": "bk:480",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 4",
-          "book": "bk:804",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-20T21:25:00+00:00",
-      "source": "betburger",
-      "arb_id": "d5bb8f37ad5de7c11cc8f6ee7360f74d",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        549755813888,
-        0,
-        0,
-        0,
-        0,
-        281474976710656
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Am. futbal",
-      "league": "USA. NFL",
-      "event": {
-        "home": "Los Angeles Rams",
-        "away": "Dallas Cowboys",
-        "commence": "2026-12-20T21:25:00+00:00"
-      },
-      "market": "10:2",
-      "legs": [
-        {
-          "selection": "AH 1 -4",
-          "book": "Betfair",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 4",
-          "book": "bk:804",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-20T21:25:00+00:00",
-      "source": "betburger",
-      "arb_id": "a02a3d6d56389266cea9f6b96e47dfe9",
-      "is_live": false,
-      "bk_ids": [
-        2048,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        281474976710656
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Am. futbal",
-      "league": "USA. NFL",
-      "event": {
-        "home": "Los Angeles Rams",
-        "away": "Dallas Cowboys",
-        "commence": "2026-12-20T21:25:00+00:00"
-      },
-      "market": "10:2",
-      "legs": [
-        {
-          "selection": "AH 1 -4",
-          "book": "bk:294",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 4",
-          "book": "bk:804",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-20T21:25:00+00:00",
-      "source": "betburger",
-      "arb_id": "28547ca079001cef486a303ab5b259b2",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        4398046511104,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        281474976710656
+        131072,
+        2048
       ],
       "direct_links": [
         "",
