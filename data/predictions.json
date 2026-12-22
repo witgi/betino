@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:06:46.711533+00:00",
+  "generated_at": "2026-12-22T19:36:00.000041+00:00",
   "bankroll": 1000,
   "kelly_fraction": 0.25,
   "sports": [
@@ -17,8 +17,8 @@
     "max_odds": 4.0,
     "min_books": 4
   },
-  "requests_remaining": "FS:3482",
-  "n_events_considered": 30,
+  "requests_remaining": "FS:3484",
+  "n_events_considered": 26,
   "n_picks": 1,
   "performance": {
     "settled_bets": 11165,
@@ -85,25 +85,6 @@
       "confidence": 0.8,
       "n_books": 14,
       "match_id": 8603976
-    },
-    {
-      "league": "Portugal Liga NOS",
-      "sport_key": "soccer",
-      "home": "Sporting Braga",
-      "away": "Academico Viseu",
-      "commence": "2026-12-22T18:45:00+00:00",
-      "market": "totals",
-      "selection": "Over 2.5",
-      "best_odds": 1.7,
-      "bookmaker": "1xbet",
-      "fair_prob": 0.5994,
-      "fair_odds": 1.668,
-      "ev_pct": 1.9,
-      "stake_pct": 0.68,
-      "stake_amount": 6.8,
-      "confidence": 0.55,
-      "n_books": 4,
-      "match_id": 8574350
     },
     {
       "league": "Morocco Botola Pro",
@@ -195,8 +176,8 @@
     "min_books": 4
   },
   "notes": [
-    "value zdroj: FootyStats — 96 líg | nadchádzajúcich 7629 | v horizonte 15 | detailov 15 | s kurzami 15 | eventov 30",
-    "[value-debug] odds_comparison tvar: {'type': 'dict', 'markets': ['2nd Half Goals', 'Half Time Result', '1st Half Goals', 'Corners', 'Both Teams To Score', 'Second Half Result', 'Goals Over/Under', 'FT Result', 'Both Teams to Score in 1st Half', 'Both Teams to Score in 2nd Half'], 'ft_type': 'dict', 'ft_keys': ['Draw', 'Away', 'Home'], 'ft_sample': \"{'bwin': '4.60', 'bet365': '4.50', 'Unibet': '4.35', 'MelBet': '4.50', 'Sbo': '4.32', 'Ladbrokes': '4.60', 'WilliamHill': '4.33', 'Betsson': '4.55', 'MansionBet': '4.65', 'Betfair': '4.60', 'Interwett\"}",
+    "value zdroj: FootyStats — 96 líg | nadchádzajúcich 7924 | v horizonte 13 | detailov 13 | s kurzami 13 | eventov 26",
+    "[value-debug] odds_comparison tvar: {'type': 'dict', 'markets': ['Second Half Result', '1st Half Goals', '2nd Half Goals', 'Goals Over/Under', 'Both Teams to Score in 1st Half', 'Both Teams to Score in 2nd Half', 'Corners', 'Double Chance', 'Half Time Result', 'FT Result'], 'ft_type': 'dict', 'ft_keys': ['Away', 'Home', 'Draw'], 'ft_sample': \"{'bet365': '12.00', '1xbet': '14.60', 'Sbo': '9.26', 'Betfair': '15.00', 'MansionBet': '12.00', 'BetVictor': '13.00', 'WilliamHill': '12.00', 'bwin': '10.50', 'Ladbrokes': '10.00', 'Macauslot': '14.00\"}",
     "ratings.json chyba -> model preskoceny, pouziva sa cisty trh (OK pre MS).",
     "7 zapasov preskocenych (ostra kniha nepokryva vsetky vybery)."
   ]
