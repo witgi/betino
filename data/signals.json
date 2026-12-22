@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:36:00.000041+00:00",
+  "generated_at": "2026-12-22T21:39:58.660792+00:00",
   "legs_enabled": [
     "value",
     "prediction",
@@ -41,19 +41,16 @@
     "Betsson",
     "Betsson (IT)",
     "Betway",
-    "bk:278",
+    "bk:200",
     "bk:294",
     "bk:485",
     "bk:487",
-    "bk:496",
-    "bk:61",
-    "bk:69",
-    "bk:711",
+    "bk:71",
     "bk:714",
     "bk:755",
-    "bk:759",
-    "bk:810",
-    "bk:821",
+    "bk:792",
+    "bk:796",
+    "bk:812",
     "Bwin",
     "DafaSports",
     "DaznBet",
@@ -193,37 +190,6 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "England EFL League One",
-      "event": {
-        "home": "Mansfield Town",
-        "away": "Leyton Orient",
-        "commence": "2026-12-22T19:45:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Mansfield Town",
-          "book": "Dafabet",
-          "odds": 2.11,
-          "stake_pct": 0.24,
-          "fair_prob": 0.479
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.07
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.088,
-      "stake_amount": 2.4,
-      "n_books": 10,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
       "league": "Scotland League One",
       "event": {
         "home": "Alloa Athletic",
@@ -250,37 +216,6 @@
       "fair_odds": 1.945,
       "stake_amount": 2.01,
       "n_books": 12,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Portugal Liga NOS",
-      "event": {
-        "home": "Sporting CP",
-        "away": "GD Estoril Praia",
-        "commence": "2026-12-22T20:45:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Sporting CP",
-          "book": "Ladbrokes",
-          "odds": 1.22,
-          "stake_pct": 0.18,
-          "fair_prob": 0.821
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.16
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.218,
-      "stake_amount": 1.79,
-      "n_books": 14,
       "official": false
     },
     {
@@ -4992,10 +4927,10 @@
         ]
       ],
       "market_odds": {
-        "1": 1.25,
-        "x": 4.7,
-        "2": 7.5,
-        "over25": 1.87,
+        "1": 1.28,
+        "x": 4.4,
+        "2": 8.0,
+        "over25": 1.81,
         "btts_yes": 2.32
       },
       "fs_potential": {
@@ -6685,23 +6620,23 @@
     },
     {
       "type": "arb",
-      "sport": "Hádzaná",
-      "league": "Spain. Liga Asobal",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
       "event": {
-        "home": "Reale Ademar Leon",
-        "away": "Proin Triana Sevilla",
-        "commence": "2026-12-23T18:30:00+00:00"
+        "home": "Falkirk",
+        "away": "Dundee United",
+        "commence": "2026-12-26T15:00:00+00:00"
       },
-      "market": "5:2",
+      "market": "7:5",
       "legs": [
         {
-          "selection": "X2",
-          "book": "Betplay",
+          "selection": "typ1188 29.5",
+          "book": "Betano",
           "odds": 2.02
         },
         {
-          "selection": "AH 1 -0.5",
-          "book": "bk:714",
+          "selection": "typ1189 29.5",
+          "book": "Superbet",
           "odds": 2.02
         }
       ],
@@ -6711,23 +6646,116 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-23T18:30:00+00:00",
+      "expires_hint": "2026-12-26T15:00:00+00:00",
       "source": "betburger",
-      "arb_id": "592af90c58c4a71353cce45dcfd6efab",
+      "arb_id": "e6922cd4fd8fdc093325090ded451a4a",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68719476736
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Kilmarnock",
+        "away": "Glasgow Rangers FC",
+        "commence": "2026-12-26T17:45:00+00:00"
+      },
+      "market": "7:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "bk:812",
+          "odds": 8.5
+        },
+        {
+          "selection": "X2",
+          "book": "bk:200",
+          "odds": 1.146
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-26T17:45:00+00:00",
+      "source": "betburger",
+      "arb_id": "d08448ce8cd7ef5ccdb9ca3af52f1c63",
       "is_live": false,
       "bk_ids": [
         0,
         0,
         0,
+        2048,
         0,
         0,
         0,
         0,
-        35184372088832,
         0,
         0,
         0,
-        2097152
+        0,
+        72057594037927936
+      ],
+      "direct_links": [
+        "",
+        null
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Falkirk",
+        "away": "Dundee United",
+        "commence": "2026-12-26T15:00:00+00:00"
+      },
+      "market": "7:5",
+      "legs": [
+        {
+          "selection": "typ1188 29.5",
+          "book": "Stoiximan",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ1189 29.5",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-26T15:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "a1d1a1fc0fb7b55c623e664f453fb54b",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        8320
       ],
       "direct_links": [
         "",
@@ -6743,16 +6771,16 @@
         "away": "Proin Triana Sevilla",
         "commence": "2026-12-23T18:30:00+00:00"
       },
-      "market": "5:2",
+      "market": "5:1",
       "legs": [
         {
-          "selection": "X2",
-          "book": "Virginbet",
+          "selection": "1",
+          "book": "bk:792",
           "odds": 2.02
         },
         {
-          "selection": "AH 1 -0.5",
-          "book": "bk:294",
+          "selection": "X2",
+          "book": "bk:485",
           "odds": 2.02
         }
       ],
@@ -6764,15 +6792,22 @@
       "label": "surebet",
       "expires_hint": "2026-12-23T18:30:00+00:00",
       "source": "betburger",
-      "arb_id": "e6e25e814e43810fd20b07e6f6010b8b",
+      "arb_id": "ebc65890b0c05348aaf05130949bb848",
       "is_live": false,
       "bk_ids": [
         0,
         0,
         0,
         0,
-        4398046511104,
-        16
+        0,
+        0,
+        0,
+        17592186044416,
+        0,
+        0,
+        0,
+        0,
+        68719476736
       ],
       "direct_links": [
         "",
@@ -6820,496 +6855,6 @@
         8589934592,
         0,
         0,
-        0,
-        0,
-        0,
-        2097152
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hádzaná",
-      "league": "Spain. Liga Asobal",
-      "event": {
-        "home": "Reale Ademar Leon",
-        "away": "Proin Triana Sevilla",
-        "commence": "2026-12-23T18:30:00+00:00"
-      },
-      "market": "5:2",
-      "legs": [
-        {
-          "selection": "X2",
-          "book": "FortuneJack",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 -0.5",
-          "book": "bk:294",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T18:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "0673077a745d8e3c019d186332e7bf8f",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        2,
-        0,
-        4398046511104
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hádzaná",
-      "league": "Spain. Liga Asobal",
-      "event": {
-        "home": "Reale Ademar Leon",
-        "away": "Proin Triana Sevilla",
-        "commence": "2026-12-23T18:30:00+00:00"
-      },
-      "market": "5:2",
-      "legs": [
-        {
-          "selection": "X2",
-          "book": "bk:487",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 -0.5",
-          "book": "bk:714",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T18:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "b26b8d7edadafdbc0a28d5262ee18f12",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        70368744177664,
-        0,
-        0,
-        0,
-        2097152
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hádzaná",
-      "league": "Spain. Liga Asobal",
-      "event": {
-        "home": "Reale Ademar Leon",
-        "away": "Proin Triana Sevilla",
-        "commence": "2026-12-23T18:30:00+00:00"
-      },
-      "market": "5:2",
-      "legs": [
-        {
-          "selection": "X2",
-          "book": "BetRivers",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 -0.5",
-          "book": "bk:714",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T18:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "4f4da30593ed7895902bbfb0d34f82e2",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        281474976710656,
-        0,
-        0,
-        0,
-        0,
-        2097152
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hádzaná",
-      "league": "Spain. Liga Asobal",
-      "event": {
-        "home": "Reale Ademar Leon",
-        "away": "Proin Triana Sevilla",
-        "commence": "2026-12-23T18:30:00+00:00"
-      },
-      "market": "5:2",
-      "legs": [
-        {
-          "selection": "X2",
-          "book": "bk:485",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 -0.5",
-          "book": "bk:294",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T18:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "20404ca83b2159ec1378d3fa4056b8ee",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        4398046511104,
-        0,
-        0,
-        17592186044416
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hádzaná",
-      "league": "Spain. Liga Asobal",
-      "event": {
-        "home": "Reale Ademar Leon",
-        "away": "Proin Triana Sevilla",
-        "commence": "2026-12-23T18:30:00+00:00"
-      },
-      "market": "5:2",
-      "legs": [
-        {
-          "selection": "X2",
-          "book": "FortuneJack",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 -0.5",
-          "book": "bk:714",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T18:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "2f1f7bd3b7291029b7f636a6329ca2bd",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2097152
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hádzaná",
-      "league": "Spain. Liga Asobal",
-      "event": {
-        "home": "Reale Ademar Leon",
-        "away": "Proin Triana Sevilla",
-        "commence": "2026-12-23T18:30:00+00:00"
-      },
-      "market": "5:2",
-      "legs": [
-        {
-          "selection": "X2",
-          "book": "bk:487",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 -0.5",
-          "book": "bk:294",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T18:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "36b095f342e8385b41dd3799bd3fadad",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        4398046511104,
-        0,
-        0,
-        70368744177664
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hádzaná",
-      "league": "Spain. Liga Asobal",
-      "event": {
-        "home": "Reale Ademar Leon",
-        "away": "Proin Triana Sevilla",
-        "commence": "2026-12-23T18:30:00+00:00"
-      },
-      "market": "5:2",
-      "legs": [
-        {
-          "selection": "X2",
-          "book": "BetRivers",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 -0.5",
-          "book": "bk:294",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T18:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "af915c3df1669c3bc71239d979b7506e",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        4398046511104,
-        0,
-        281474976710656
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hádzaná",
-      "league": "Spain. Liga Asobal",
-      "event": {
-        "home": "Reale Ademar Leon",
-        "away": "Proin Triana Sevilla",
-        "commence": "2026-12-23T18:30:00+00:00"
-      },
-      "market": "5:2",
-      "legs": [
-        {
-          "selection": "X2",
-          "book": "Virginbet",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 -0.5",
-          "book": "bk:714",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T18:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "e3aacb2221006443842eb6fcd63e9684",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        16,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2097152
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hádzaná",
-      "league": "Spain. Liga Asobal",
-      "event": {
-        "home": "Reale Ademar Leon",
-        "away": "Proin Triana Sevilla",
-        "commence": "2026-12-23T18:30:00+00:00"
-      },
-      "market": "5:2",
-      "legs": [
-        {
-          "selection": "X2",
-          "book": "bk:755",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 -0.5",
-          "book": "bk:714",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T18:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "0794a88120b62f73fbade93fb133ecf5",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4611686018429485056
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hádzaná",
-      "league": "Spain. Liga Asobal",
-      "event": {
-        "home": "Reale Ademar Leon",
-        "away": "Proin Triana Sevilla",
-        "commence": "2026-12-23T18:30:00+00:00"
-      },
-      "market": "5:2",
-      "legs": [
-        {
-          "selection": "X2",
-          "book": "bk:485",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 -0.5",
-          "book": "bk:714",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T18:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "95a1546852703b4dcc4688640c117ae9",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        17592186044416,
         0,
         0,
         0,
@@ -7435,7 +6980,7 @@
       "legs": [
         {
           "selection": "X2",
-          "book": "Olimpo",
+          "book": "Virginbet",
           "odds": 2.02
         },
         {
@@ -7452,7 +6997,7 @@
       "label": "surebet",
       "expires_hint": "2026-12-23T18:30:00+00:00",
       "source": "betburger",
-      "arb_id": "eaed6161dbdf1a17ed7b40cd0ec4d79f",
+      "arb_id": "e6e25e814e43810fd20b07e6f6010b8b",
       "is_live": false,
       "bk_ids": [
         0,
@@ -7460,7 +7005,294 @@
         0,
         0,
         4398046511104,
-        8589934592
+        16
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Spain. Liga Asobal",
+      "event": {
+        "home": "Reale Ademar Leon",
+        "away": "Proin Triana Sevilla",
+        "commence": "2026-12-23T18:30:00+00:00"
+      },
+      "market": "5:2",
+      "legs": [
+        {
+          "selection": "X2",
+          "book": "bk:485",
+          "odds": 2.02
+        },
+        {
+          "selection": "AH 1 -0.5",
+          "book": "bk:714",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T18:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "95a1546852703b4dcc4688640c117ae9",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17592186044416,
+        0,
+        0,
+        0,
+        2097152
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Spain. Liga Asobal",
+      "event": {
+        "home": "Reale Ademar Leon",
+        "away": "Proin Triana Sevilla",
+        "commence": "2026-12-23T18:30:00+00:00"
+      },
+      "market": "5:2",
+      "legs": [
+        {
+          "selection": "X2",
+          "book": "Betplay",
+          "odds": 2.02
+        },
+        {
+          "selection": "AH 1 -0.5",
+          "book": "bk:294",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T18:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "b389df6a17f00a55ac11bfdfdc558302",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        4398046511104,
+        0,
+        0,
+        35184372088832
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. Setka Cup. Singles",
+      "event": {
+        "home": "Molochko, Anton",
+        "away": "Kogut, Bogdan",
+        "commence": "2026-12-23T08:35:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Stoiximan",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "Betsson",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T08:35:00+00:00",
+      "source": "betburger",
+      "arb_id": "5430af083f8461790202f1a9a46d8069",
+      "is_live": false,
+      "bk_ids": [
+        281474976710656,
+        8192
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. Setka Cup. Singles",
+      "event": {
+        "home": "Molochko, Anton",
+        "away": "Kogut, Bogdan",
+        "commence": "2026-12-23T08:35:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Betano",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T08:35:00+00:00",
+      "source": "betburger",
+      "arb_id": "87bf69778c50447cae239ee665479ba7",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68719476736
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Spain. Liga Asobal",
+      "event": {
+        "home": "Reale Ademar Leon",
+        "away": "Proin Triana Sevilla",
+        "commence": "2026-12-23T18:30:00+00:00"
+      },
+      "market": "5:2",
+      "legs": [
+        {
+          "selection": "X2",
+          "book": "BetRivers",
+          "odds": 2.02
+        },
+        {
+          "selection": "AH 1 -0.5",
+          "book": "bk:294",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T18:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "af915c3df1669c3bc71239d979b7506e",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        4398046511104,
+        0,
+        281474976710656
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Spain. Liga Asobal",
+      "event": {
+        "home": "Reale Ademar Leon",
+        "away": "Proin Triana Sevilla",
+        "commence": "2026-12-23T18:30:00+00:00"
+      },
+      "market": "5:2",
+      "legs": [
+        {
+          "selection": "X2",
+          "book": "bk:487",
+          "odds": 2.02
+        },
+        {
+          "selection": "AH 1 -0.5",
+          "book": "bk:714",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T18:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "b26b8d7edadafdbc0a28d5262ee18f12",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        70368744177664,
+        0,
+        0,
+        0,
+        2097152
       ],
       "direct_links": [
         "",
@@ -7524,7 +7356,7 @@
       "legs": [
         {
           "selection": "X2",
-          "book": "Betplay",
+          "book": "Olimpo",
           "odds": 2.02
         },
         {
@@ -7541,7 +7373,7 @@
       "label": "surebet",
       "expires_hint": "2026-12-23T18:30:00+00:00",
       "source": "betburger",
-      "arb_id": "b389df6a17f00a55ac11bfdfdc558302",
+      "arb_id": "eaed6161dbdf1a17ed7b40cd0ec4d79f",
       "is_live": false,
       "bk_ids": [
         0,
@@ -7549,9 +7381,7 @@
         0,
         0,
         4398046511104,
-        0,
-        0,
-        35184372088832
+        8589934592
       ],
       "direct_links": [
         "",
@@ -7560,23 +7390,23 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "Scotland. Premiership",
+      "sport": "Hádzaná",
+      "league": "Spain. Liga Asobal",
       "event": {
-        "home": "Falkirk",
-        "away": "Dundee United",
-        "commence": "2026-12-26T15:00:00+00:00"
+        "home": "Reale Ademar Leon",
+        "away": "Proin Triana Sevilla",
+        "commence": "2026-12-23T18:30:00+00:00"
       },
-      "market": "7:5",
+      "market": "5:1",
       "legs": [
         {
-          "selection": "typ1188 29.5",
-          "book": "Betano",
+          "selection": "1",
+          "book": "bk:792",
           "odds": 2.02
         },
         {
-          "selection": "typ1189 29.5",
-          "book": "Superbet",
+          "selection": "X2",
+          "book": "Betplay",
           "odds": 2.02
         }
       ],
@@ -7586,13 +7416,117 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-26T15:00:00+00:00",
+      "expires_hint": "2026-12-23T18:30:00+00:00",
       "source": "betburger",
-      "arb_id": "e6922cd4fd8fdc093325090ded451a4a",
+      "arb_id": "d4ddf36e0ed99880d22c74634268600c",
       "is_live": false,
       "bk_ids": [
         0,
-        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35184372088832,
+        0,
+        0,
+        0,
+        0,
+        68719476736
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hádzaná",
+      "league": "Spain. Liga Asobal",
+      "event": {
+        "home": "Reale Ademar Leon",
+        "away": "Proin Triana Sevilla",
+        "commence": "2026-12-23T18:30:00+00:00"
+      },
+      "market": "5:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "bk:792",
+          "odds": 2.02
+        },
+        {
+          "selection": "X2",
+          "book": "Virginbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T18:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "935ad0b7a60d5be37bd957e43c1d0df7",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68719476736
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. Setka Cup. Singles",
+      "event": {
+        "home": "Molochko, Anton",
+        "away": "Kogut, Bogdan",
+        "commence": "2026-12-23T08:35:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Betano",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "bk:71",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T08:35:00+00:00",
+      "source": "betburger",
+      "arb_id": "6ce9ebdf07f44c03150eef2d7c6ae43e",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        256,
         0,
         0,
         0,
@@ -7611,22 +7545,202 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "Scotland. Premiership",
+      "sport": "Stolný tenis",
+      "league": "World. Setka Cup. Singles",
       "event": {
-        "home": "Falkirk",
-        "away": "Dundee United",
-        "commence": "2026-12-26T15:00:00+00:00"
+        "home": "Molochko, Anton",
+        "away": "Kogut, Bogdan",
+        "commence": "2026-12-23T08:35:00+00:00"
       },
-      "market": "7:5",
+      "market": "13:1",
       "legs": [
         {
-          "selection": "typ1188 29.5",
+          "selection": "1",
           "book": "Stoiximan",
           "odds": 2.02
         },
         {
-          "selection": "typ1189 29.5",
+          "selection": "2",
+          "book": "1win",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T08:35:00+00:00",
+      "source": "betburger",
+      "arb_id": "81d10b397b627debe211c494235df6ef",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        8192,
+        0,
+        0,
+        0,
+        0,
+        140737488355328
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. Setka Cup. Singles",
+      "event": {
+        "home": "Molochko, Anton",
+        "away": "Kogut, Bogdan",
+        "commence": "2026-12-23T08:35:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Betano",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "bk:796",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T08:35:00+00:00",
+      "source": "betburger",
+      "arb_id": "ef065064d22edb6500fb32dc5b4e4417",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68719476736,
+        1099511627776
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. Setka Cup. Singles",
+      "event": {
+        "home": "Molochko, Anton",
+        "away": "Kogut, Bogdan",
+        "commence": "2026-12-23T08:35:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Stoiximan",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "PariMatch",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T08:35:00+00:00",
+      "source": "betburger",
+      "arb_id": "2afbf8c2d54f739536eeb00f26fe78fa",
+      "is_live": false,
+      "bk_ids": [
+        131072,
+        8192
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. Setka Cup. Singles",
+      "event": {
+        "home": "Molochko, Anton",
+        "away": "Kogut, Bogdan",
+        "commence": "2026-12-23T08:35:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Stoiximan",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
+          "book": "bk:71",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-23T08:35:00+00:00",
+      "source": "betburger",
+      "arb_id": "1549a44c960aafa1b70bd65017cef108",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        8448
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Stolný tenis",
+      "league": "World. Setka Cup. Singles",
+      "event": {
+        "home": "Molochko, Anton",
+        "away": "Kogut, Bogdan",
+        "commence": "2026-12-23T08:35:00+00:00"
+      },
+      "market": "13:1",
+      "legs": [
+        {
+          "selection": "1",
+          "book": "Stoiximan",
+          "odds": 2.02
+        },
+        {
+          "selection": "2",
           "book": "Superbet",
           "odds": 2.02
         }
@@ -7637,9 +7751,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-26T15:00:00+00:00",
+      "expires_hint": "2026-12-23T08:35:00+00:00",
       "source": "betburger",
-      "arb_id": "a1d1a1fc0fb7b55c623e664f453fb54b",
+      "arb_id": "763ab09ca13953ac127a616daea774a7",
       "is_live": false,
       "bk_ids": [
         0,
@@ -7652,23 +7766,23 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
+      "sport": "Stolný tenis",
+      "league": "World. Setka Cup. Singles",
       "event": {
-        "home": "Golden State Warriors",
-        "away": "Dallas Mavericks",
-        "commence": "2026-12-23T03:30:00+00:00"
+        "home": "Molochko, Anton",
+        "away": "Kogut, Bogdan",
+        "commence": "2026-12-23T08:35:00+00:00"
       },
-      "market": "2:10",
+      "market": "13:1",
       "legs": [
         {
-          "selection": "typ970 5.5",
-          "book": "bk:821",
+          "selection": "1",
+          "book": "Betano",
           "odds": 2.02
         },
         {
-          "selection": "typ971 5.5",
-          "book": "bk:759",
+          "selection": "2",
+          "book": "Betsson",
           "odds": 2.02
         }
       ],
@@ -7678,11 +7792,12 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-23T03:30:00+00:00",
+      "expires_hint": "2026-12-23T08:35:00+00:00",
       "source": "betburger",
-      "arb_id": "b34cc19ba3919e95d260e9d51d0183b3",
+      "arb_id": "9501cd04b5e89532c9ab11c11eed9350",
       "is_live": false,
       "bk_ids": [
+        281474976710656,
         0,
         0,
         0,
@@ -7693,10 +7808,7 @@
         0,
         0,
         0,
-        0,
-        0,
-        8,
-        4
+        68719476736
       ],
       "direct_links": [
         "",
@@ -7705,23 +7817,23 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
+      "sport": "Stolný tenis",
+      "league": "World. Setka Cup. Singles",
       "event": {
-        "home": "Golden State Warriors",
-        "away": "Dallas Mavericks",
-        "commence": "2026-12-23T03:30:00+00:00"
+        "home": "Molochko, Anton",
+        "away": "Kogut, Bogdan",
+        "commence": "2026-12-23T08:35:00+00:00"
       },
-      "market": "2:10",
+      "market": "13:1",
       "legs": [
         {
-          "selection": "typ970 5.5",
-          "book": "bk:810",
+          "selection": "1",
+          "book": "Betano",
           "odds": 2.02
         },
         {
-          "selection": "typ971 5.5",
-          "book": "bk:759",
+          "selection": "2",
+          "book": "1win",
           "odds": 2.02
         }
       ],
@@ -7731,9 +7843,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-23T03:30:00+00:00",
+      "expires_hint": "2026-12-23T08:35:00+00:00",
       "source": "betburger",
-      "arb_id": "ea60c8cf4a87effb81fb999a7341005c",
+      "arb_id": "8a2e731309ba3654bd6519a7555bc79b",
       "is_live": false,
       "bk_ids": [
         0,
@@ -7742,13 +7854,12 @@
         0,
         0,
         0,
+        140737488355328,
         0,
         0,
         0,
         0,
-        0,
-        0,
-        18014398509481992
+        68719476736
       ],
       "direct_links": [
         "",
@@ -7757,224 +7868,24 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
+      "sport": "Hádzaná",
+      "league": "Spain. Liga Asobal",
       "event": {
-        "home": "Golden State Warriors",
-        "away": "Dallas Mavericks",
-        "commence": "2026-12-23T03:30:00+00:00"
+        "home": "Reale Ademar Leon",
+        "away": "Proin Triana Sevilla",
+        "commence": "2026-12-23T18:30:00+00:00"
       },
-      "market": "2:10",
+      "market": "5:1",
       "legs": [
         {
-          "selection": "typ970 5.5",
-          "book": "bk:711",
+          "selection": "1",
+          "book": "bk:792",
           "odds": 2.02
         },
         {
-          "selection": "typ971 5.5",
-          "book": "bk:759",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T03:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "b8f055ae05ce9d009a7a798507170058",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        262144,
-        8
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Am. futbal",
-      "league": "USA. NFL",
-      "event": {
-        "home": "Denver Broncos",
-        "away": "Buffalo Bills",
-        "commence": "2026-12-25T21:30:00+00:00"
-      },
-      "market": "10:2",
-      "legs": [
-        {
-          "selection": "AH 1 0",
-          "book": "Synottip",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 2 0",
-          "book": "PariMatch",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-25T21:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "715cc3dffd50609ed7af92428636dbe7",
-      "is_live": false,
-      "bk_ids": [
-        131072,
-        0,
-        0,
-        0,
-        576460752303423488
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Golden State Warriors",
-        "away": "Dallas Mavericks",
-        "commence": "2026-12-23T03:30:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ970 5.5",
-          "book": "bk:496",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ971 5.5",
-          "book": "bk:759",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T03:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "955c6acd74ce3ecc446255fc7de0fdee",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        36028797018963968,
-        0,
-        0,
-        0,
-        0,
-        8
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Golden State Warriors",
-        "away": "Dallas Mavericks",
-        "commence": "2026-12-23T03:30:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ970 5.5",
-          "book": "bk:61",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ971 5.5",
-          "book": "bk:759",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-23T03:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "6e17dece209be8ff7924c1f3551f56df",
-      "is_live": false,
-      "bk_ids": [
-        2305843009213693952,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        8
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Volejbal",
-      "league": "Belgium. League Women",
-      "event": {
-        "home": "Saturnus Michelbeke Women",
-        "away": "Asterix Kieldrecht Women",
-        "commence": "2026-12-23T19:30:00+00:00"
-      },
-      "market": "9:2",
-      "legs": [
-        {
-          "selection": "AH 1 5.5",
+          "selection": "X2",
           "book": "bk:755",
           "odds": 2.02
-        },
-        {
-          "selection": "AH 2 -5.5",
-          "book": "bk:278",
-          "odds": 2.02
         }
       ],
       "edge": {
@@ -7983,23 +7894,24 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-23T19:30:00+00:00",
+      "expires_hint": "2026-12-23T18:30:00+00:00",
       "source": "betburger",
-      "arb_id": "a551c94ec0d84fed78ce73bb285e7ad3",
+      "arb_id": "b4a098cb9a8640411a957f8b5e51ec9a",
       "is_live": false,
       "bk_ids": [
         0,
         0,
         0,
         0,
-        67108864,
         0,
         0,
         0,
         0,
         0,
         0,
-        4611686018427387904
+        0,
+        4611686018427387904,
+        68719476736
       ],
       "direct_links": [
         "",
@@ -8008,23 +7920,23 @@
     },
     {
       "type": "arb",
-      "sport": "Volejbal",
-      "league": "Belgium. League Women",
+      "sport": "Stolný tenis",
+      "league": "World. Setka Cup. Singles",
       "event": {
-        "home": "Saturnus Michelbeke Women",
-        "away": "Asterix Kieldrecht Women",
-        "commence": "2026-12-23T19:30:00+00:00"
+        "home": "Molochko, Anton",
+        "away": "Kogut, Bogdan",
+        "commence": "2026-12-23T08:35:00+00:00"
       },
-      "market": "9:2",
+      "market": "13:1",
       "legs": [
         {
-          "selection": "AH 1 5.5",
-          "book": "bk:755",
+          "selection": "1",
+          "book": "Stoiximan",
           "odds": 2.02
         },
         {
-          "selection": "AH 2 -5.5",
-          "book": "bk:69",
+          "selection": "2",
+          "book": "bk:796",
           "odds": 2.02
         }
       ],
@@ -8034,13 +7946,13 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-23T19:30:00+00:00",
+      "expires_hint": "2026-12-23T08:35:00+00:00",
       "source": "betburger",
-      "arb_id": "3f112e92e30857b8ae77ed08539dfefa",
+      "arb_id": "a596de4ffcf94345f4a87799180ce50c",
       "is_live": false,
       "bk_ids": [
         0,
-        64,
+        8192,
         0,
         0,
         0,
@@ -8050,7 +7962,8 @@
         0,
         0,
         0,
-        4611686018427387904
+        0,
+        1099511627776
       ],
       "direct_links": [
         "",
@@ -8059,23 +7972,23 @@
     },
     {
       "type": "arb",
-      "sport": "Volejbal",
-      "league": "Belgium. League Women",
+      "sport": "Hádzaná",
+      "league": "Spain. Liga Asobal",
       "event": {
-        "home": "Saturnus Michelbeke Women",
-        "away": "Asterix Kieldrecht Women",
-        "commence": "2026-12-23T19:30:00+00:00"
+        "home": "Reale Ademar Leon",
+        "away": "Proin Triana Sevilla",
+        "commence": "2026-12-23T18:30:00+00:00"
       },
-      "market": "9:2",
+      "market": "5:1",
       "legs": [
         {
-          "selection": "AH 1 5.5",
-          "book": "FortuneJack",
+          "selection": "1",
+          "book": "bk:792",
           "odds": 2.02
         },
         {
-          "selection": "AH 2 -5.5",
-          "book": "bk:278",
+          "selection": "X2",
+          "book": "Unibet",
           "odds": 2.02
         }
       ],
@@ -8085,16 +7998,24 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-23T19:30:00+00:00",
+      "expires_hint": "2026-12-23T18:30:00+00:00",
       "source": "betburger",
-      "arb_id": "1eaa83aee14ef116f5c6da74e06fbf4b",
+      "arb_id": "425c2b2faac8dc9316bf3cc96ab374bc",
       "is_live": false,
       "bk_ids": [
+        524288,
         0,
         0,
-        2,
         0,
-        67108864
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68719476736
       ],
       "direct_links": [
         "",
@@ -8103,23 +8024,23 @@
     },
     {
       "type": "arb",
-      "sport": "Volejbal",
-      "league": "Belgium. League Women",
+      "sport": "Hádzaná",
+      "league": "Spain. Liga Asobal",
       "event": {
-        "home": "Saturnus Michelbeke Women",
-        "away": "Asterix Kieldrecht Women",
-        "commence": "2026-12-23T19:30:00+00:00"
+        "home": "Reale Ademar Leon",
+        "away": "Proin Triana Sevilla",
+        "commence": "2026-12-23T18:30:00+00:00"
       },
-      "market": "9:2",
+      "market": "5:2",
       "legs": [
         {
-          "selection": "AH 1 5.5",
-          "book": "FortuneJack",
+          "selection": "X2",
+          "book": "bk:485",
           "odds": 2.02
         },
         {
-          "selection": "AH 2 -5.5",
-          "book": "bk:69",
+          "selection": "AH 1 -0.5",
+          "book": "bk:294",
           "odds": 2.02
         }
       ],
@@ -8129,14 +8050,19 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-23T19:30:00+00:00",
+      "expires_hint": "2026-12-23T18:30:00+00:00",
       "source": "betburger",
-      "arb_id": "0bf0525d406e5b509dc15c70dd4bf8c2",
+      "arb_id": "20404ca83b2159ec1378d3fa4056b8ee",
       "is_live": false,
       "bk_ids": [
         0,
-        64,
-        2
+        0,
+        0,
+        0,
+        4398046511104,
+        0,
+        0,
+        17592186044416
       ],
       "direct_links": [
         "",
