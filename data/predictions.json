@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:57:08.773466+00:00",
+  "generated_at": "2026-12-22T16:06:46.711533+00:00",
   "bankroll": 1000,
   "kelly_fraction": 0.25,
   "sports": [
@@ -49,6 +49,25 @@
   ],
   "candidates": [
     {
+      "league": "Scotland Championship",
+      "sport_key": "soccer",
+      "home": "Arbroath",
+      "away": "Inverness CT",
+      "commence": "2026-12-23T19:30:00+00:00",
+      "market": "h2h",
+      "selection": "Arbroath",
+      "best_odds": 4.75,
+      "bookmaker": "Unibet",
+      "fair_prob": 0.2273,
+      "fair_odds": 4.4,
+      "ev_pct": 7.95,
+      "stake_pct": 0.53,
+      "stake_amount": 5.3,
+      "confidence": 0.8,
+      "n_books": 13,
+      "match_id": 8557547
+    },
+    {
       "league": "Greece Super League",
       "sport_key": "soccer",
       "home": "Olympiakos Piraeus",
@@ -68,23 +87,23 @@
       "match_id": 8603976
     },
     {
-      "league": "Scotland Championship",
+      "league": "Portugal Liga NOS",
       "sport_key": "soccer",
-      "home": "Arbroath",
-      "away": "Inverness CT",
-      "commence": "2026-12-23T19:30:00+00:00",
-      "market": "h2h",
-      "selection": "Arbroath",
-      "best_odds": 4.75,
-      "bookmaker": "Unibet",
-      "fair_prob": 0.2132,
-      "fair_odds": 4.691,
-      "ev_pct": 1.26,
-      "stake_pct": 0.08,
-      "stake_amount": 0.84,
-      "confidence": 0.8,
-      "n_books": 13,
-      "match_id": 8557547
+      "home": "Sporting Braga",
+      "away": "Academico Viseu",
+      "commence": "2026-12-22T18:45:00+00:00",
+      "market": "totals",
+      "selection": "Over 2.5",
+      "best_odds": 1.7,
+      "bookmaker": "1xbet",
+      "fair_prob": 0.5994,
+      "fair_odds": 1.668,
+      "ev_pct": 1.9,
+      "stake_pct": 0.68,
+      "stake_amount": 6.8,
+      "confidence": 0.55,
+      "n_books": 4,
+      "match_id": 8574350
     },
     {
       "league": "Morocco Botola Pro",
@@ -106,6 +125,25 @@
       "match_id": 8787176
     },
     {
+      "league": "England EFL League One",
+      "sport_key": "soccer",
+      "home": "Mansfield Town",
+      "away": "Leyton Orient",
+      "commence": "2026-12-22T19:45:00+00:00",
+      "market": "h2h",
+      "selection": "Mansfield Town",
+      "best_odds": 2.11,
+      "bookmaker": "Dafabet",
+      "fair_prob": 0.479,
+      "fair_odds": 2.088,
+      "ev_pct": 1.07,
+      "stake_pct": 0.24,
+      "stake_amount": 2.4,
+      "confidence": 0.8,
+      "n_books": 10,
+      "match_id": 8565325
+    },
+    {
       "league": "Scotland League One",
       "sport_key": "soccer",
       "home": "Alloa Athletic",
@@ -121,7 +159,7 @@
       "stake_pct": 0.2,
       "stake_amount": 2.01,
       "confidence": 0.8,
-      "n_books": 11,
+      "n_books": 12,
       "match_id": 8558273
     },
     {
@@ -132,35 +170,16 @@
       "commence": "2026-12-22T20:45:00+00:00",
       "market": "h2h",
       "selection": "Sporting CP",
-      "best_odds": 1.2,
+      "best_odds": 1.22,
       "bookmaker": "Ladbrokes",
-      "fair_prob": 0.8364,
-      "fair_odds": 1.196,
-      "ev_pct": 0.37,
-      "stake_pct": 0.46,
-      "stake_amount": 4.62,
+      "fair_prob": 0.821,
+      "fair_odds": 1.218,
+      "ev_pct": 0.16,
+      "stake_pct": 0.18,
+      "stake_amount": 1.79,
       "confidence": 0.8,
       "n_books": 14,
       "match_id": 8574370
-    },
-    {
-      "league": "Portugal Liga NOS",
-      "sport_key": "soccer",
-      "home": "Sporting Braga",
-      "away": "Academico Viseu",
-      "commence": "2026-12-22T18:45:00+00:00",
-      "market": "h2h",
-      "selection": "Sporting Braga",
-      "best_odds": 1.44,
-      "bookmaker": "Ladbrokes",
-      "fair_prob": 0.6966,
-      "fair_odds": 1.436,
-      "ev_pct": 0.31,
-      "stake_pct": 0.17,
-      "stake_amount": 1.74,
-      "confidence": 0.8,
-      "n_books": 15,
-      "match_id": 8574350
     }
   ],
   "staking": {
@@ -176,9 +195,9 @@
     "min_books": 4
   },
   "notes": [
-    "value zdroj: FootyStats — 96 líg | nadchádzajúcich 7544 | v horizonte 15 | detailov 15 | s kurzami 15 | eventov 30",
-    "[value-debug] odds_comparison tvar: {'type': 'dict', 'markets': ['2nd Half Goals', 'Half Time Result', 'Corners', '1st Half Goals', 'Both Teams To Score', 'Second Half Result', 'Goals Over/Under', 'Both Teams to Score in 1st Half', 'Both Teams to Score in 2nd Half', 'FT Result'], 'ft_type': 'dict', 'ft_keys': ['Draw', 'Away', 'Home'], 'ft_sample': \"{'bwin': '4.80', 'bet365': '4.50', 'Sbo': '4.32', 'Ladbrokes': '4.80', 'WilliamHill': '4.40', 'Macauslot': '4.64', 'Unibet': '4.35', 'Betsson': '4.55', 'Coral': '4.80', 'Pinnacle': '4.86', '1xbet': '4\"}",
+    "value zdroj: FootyStats — 96 líg | nadchádzajúcich 7629 | v horizonte 15 | detailov 15 | s kurzami 15 | eventov 30",
+    "[value-debug] odds_comparison tvar: {'type': 'dict', 'markets': ['2nd Half Goals', 'Half Time Result', '1st Half Goals', 'Corners', 'Both Teams To Score', 'Second Half Result', 'Goals Over/Under', 'FT Result', 'Both Teams to Score in 1st Half', 'Both Teams to Score in 2nd Half'], 'ft_type': 'dict', 'ft_keys': ['Draw', 'Away', 'Home'], 'ft_sample': \"{'bwin': '4.60', 'bet365': '4.50', 'Unibet': '4.35', 'MelBet': '4.50', 'Sbo': '4.32', 'Ladbrokes': '4.60', 'WilliamHill': '4.33', 'Betsson': '4.55', 'MansionBet': '4.65', 'Betfair': '4.60', 'Interwett\"}",
     "ratings.json chyba -> model preskoceny, pouziva sa cisty trh (OK pre MS).",
-    "6 zapasov preskocenych (ostra kniha nepokryva vsetky vybery)."
+    "7 zapasov preskocenych (ostra kniha nepokryva vsetky vybery)."
   ]
 }
