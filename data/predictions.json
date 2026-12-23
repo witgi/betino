@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:16:01.128597+00:00",
+  "generated_at": "2026-12-23T21:31:26.508610+00:00",
   "bankroll": 1000,
   "kelly_fraction": 0.25,
   "sports": [
@@ -17,8 +17,8 @@
     "max_odds": 4.0,
     "min_books": 4
   },
-  "requests_remaining": "FS:3429",
-  "n_events_considered": 136,
+  "requests_remaining": "FS:3431",
+  "n_events_considered": 132,
   "n_picks": 2,
   "performance": {
     "settled_bets": 11170,
@@ -182,6 +182,25 @@
       "match_id": 8557783
     },
     {
+      "league": "England Premier League",
+      "sport_key": "soccer",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "commence": "2026-12-26T20:00:00+00:00",
+      "market": "h2h",
+      "selection": "Manchester City",
+      "best_odds": 1.92,
+      "bookmaker": "1xbet",
+      "fair_prob": 0.5279,
+      "fair_odds": 1.894,
+      "ev_pct": 1.35,
+      "stake_pct": 0.37,
+      "stake_amount": 3.68,
+      "confidence": 0.8,
+      "n_books": 15,
+      "match_id": 8557949
+    },
+    {
       "league": "Scotland Premiership",
       "sport_key": "soccer",
       "home": "Dundee",
@@ -199,25 +218,6 @@
       "confidence": 0.8,
       "n_books": 13,
       "match_id": 8558442
-    },
-    {
-      "league": "Portugal LigaPro",
-      "sport_key": "soccer",
-      "home": "CD Tondela",
-      "away": "Benfica II",
-      "commence": "2026-12-23T20:15:00+00:00",
-      "market": "totals",
-      "selection": "Over 2.5",
-      "best_odds": 1.8,
-      "bookmaker": "bet365",
-      "fair_prob": 0.5609,
-      "fair_odds": 1.783,
-      "ev_pct": 0.96,
-      "stake_pct": 0.3,
-      "stake_amount": 3.02,
-      "confidence": 0.613,
-      "n_books": 5,
-      "match_id": 8574085
     },
     {
       "league": "England Premier League",
@@ -442,9 +442,9 @@
     "min_books": 4
   },
   "notes": [
-    "value zdroj: FootyStats — 96 líg | nadchádzajúcich 7919 | v horizonte 68 | detailov 68 | s kurzami 68 | eventov 136",
+    "value zdroj: FootyStats — 96 líg | nadchádzajúcich 7915 | v horizonte 66 | detailov 66 | s kurzami 66 | eventov 132",
     "[value-debug] odds_comparison tvar: {'type': 'dict', 'markets': ['FT Result', 'Both Teams To Score', '1st Half Goals', 'Half Time Result', 'Second Half Result', 'Double Chance', 'Goals Over/Under', 'Both Teams to Score in 1st Half', 'Both Teams to Score in 2nd Half', 'Win To Nil'], 'ft_type': 'dict', 'ft_keys': ['Away', 'Home', 'Draw'], 'ft_sample': \"{'bet365': '2.80', 'Sbo': '2.76', 'MelBet': '2.74', 'Coral': '2.80', '1xbet': '2.74', 'Pinnacle': '2.90', 'Betfair': '2.80', 'WilliamHill': '2.80', 'Unibet': '2.63', 'BetVictor': '2.70', 'MansionBet':\"}",
     "ratings.json chyba -> model preskoceny, pouziva sa cisty trh (OK pre MS).",
-    "4 zapasov preskocenych (ostra kniha nepokryva vsetky vybery)."
+    "1 zapasov preskocenych (ostra kniha nepokryva vsetky vybery)."
   ]
 }
