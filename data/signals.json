@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:49:17.944205+00:00",
+  "generated_at": "2026-12-26T20:23:36.147514+00:00",
   "legs_enabled": [
     "value",
     "prediction",
@@ -19,9 +19,9 @@
     "max_stake_pct": 2.5
   },
   "performance": {
-    "settled_bets": 11189,
+    "settled_bets": 11217,
     "win_rate_pct": 43.2,
-    "roi_pct": 4.02,
+    "roi_pct": 3.93,
     "clv_beat_pct": null
   },
   "all_books": [
@@ -41,21 +41,27 @@
     "Betsson",
     "Betsson (IT)",
     "Betway",
-    "bk:144",
-    "bk:148",
+    "bk:12",
+    "bk:131",
+    "bk:16",
+    "bk:255",
+    "bk:26",
+    "bk:294",
+    "bk:297",
+    "bk:32",
     "bk:34",
     "bk:42",
-    "bk:473",
-    "bk:485",
+    "bk:434",
+    "bk:458",
     "bk:492",
-    "bk:496",
-    "bk:61",
-    "bk:711",
+    "bk:69",
+    "bk:71",
+    "bk:714",
     "bk:74",
-    "bk:759",
-    "bk:77",
+    "bk:747",
+    "bk:775",
     "bk:81",
-    "bk:828",
+    "bk:816",
     "bk:92",
     "Bwin",
     "DafaSports",
@@ -227,6 +233,37 @@
     {
       "type": "value",
       "sport": "soccer",
+      "league": "England Premier League",
+      "event": {
+        "home": "Everton",
+        "away": "Manchester City",
+        "commence": "2026-12-29T20:15:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Everton",
+          "book": "1xbet",
+          "odds": 5.08,
+          "stake_pct": 0.19,
+          "fair_prob": 0.203
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 3.12
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 4.926,
+      "stake_amount": 1.91,
+      "n_books": 12,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
       "league": "Australia A-League",
       "event": {
         "home": "Adelaide United",
@@ -254,37 +291,6 @@
       "stake_amount": 2.18,
       "n_books": 14,
       "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "England Premier League",
-      "event": {
-        "home": "Newcastle United",
-        "away": "Manchester City",
-        "commence": "2026-12-26T20:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Newcastle United",
-          "book": "1xbet",
-          "odds": 3.78,
-          "stake_pct": 0.21,
-          "fair_prob": 0.2708
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.35
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.693,
-      "stake_amount": 2.11,
-      "n_books": 15,
-      "official": true
     },
     {
       "type": "value",
@@ -347,6 +353,37 @@
       "stake_amount": 5.04,
       "n_books": 13,
       "official": true
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "England Championship",
+      "event": {
+        "home": "Middlesbrough",
+        "away": "Bolton Wanderers",
+        "commence": "2026-12-29T19:45:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Middlesbrough",
+          "book": "Coral",
+          "odds": 1.33,
+          "stake_pct": 1.0,
+          "fair_prob": 0.7618
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 1.33
+      },
+      "confidence": 0.738,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.313,
+      "stake_amount": 10.04,
+      "n_books": 7,
+      "official": false
     },
     {
       "type": "value",
@@ -501,6 +538,37 @@
       "fair_odds": 1.43,
       "stake_amount": 4.03,
       "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Portugal Liga NOS",
+      "event": {
+        "home": "Casa Pia",
+        "away": "Famalicão",
+        "commence": "2026-12-29T18:45:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Casa Pia",
+          "book": "1xbet",
+          "odds": 3.12,
+          "stake_pct": 0.04,
+          "fair_prob": 0.3215
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.32
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 3.11,
+      "stake_amount": 0.38,
+      "n_books": 13,
       "official": false
     },
     {
@@ -6967,436 +7035,6 @@
     },
     {
       "type": "arb",
-      "sport": "Basketbal",
-      "league": "Spain. Liga ACB",
-      "event": {
-        "home": "Saski Baskonia",
-        "away": "CB Breogan",
-        "commence": "2026-12-27T11:00:00+00:00"
-      },
-      "market": "2:3",
-      "legs": [
-        {
-          "selection": "Nad 47.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 47.5",
-          "book": "bk:92",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-27T11:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "ecd79fd41b5e8ca68c21537fa5ec7aad",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        536879104
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "Spain. Liga ACB",
-      "event": {
-        "home": "Saski Baskonia",
-        "away": "CB Breogan",
-        "commence": "2026-12-27T11:00:00+00:00"
-      },
-      "market": "2:3",
-      "legs": [
-        {
-          "selection": "Nad 47.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 47.5",
-          "book": "bk:74",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-27T11:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "9efd90e84f409578756bde03f6f96743",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        10240
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "Spain. Liga ACB",
-      "event": {
-        "home": "Saski Baskonia",
-        "away": "CB Breogan",
-        "commence": "2026-12-27T11:00:00+00:00"
-      },
-      "market": "2:3",
-      "legs": [
-        {
-          "selection": "Nad 47.5",
-          "book": "Betano",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 47.5",
-          "book": "bk:92",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-27T11:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "920b045b6fb5a002c5ac5b8af2802507",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        536870912,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "Spain. Liga ACB",
-      "event": {
-        "home": "Saski Baskonia",
-        "away": "CB Breogan",
-        "commence": "2026-12-27T11:00:00+00:00"
-      },
-      "market": "2:3",
-      "legs": [
-        {
-          "selection": "Nad 47.5",
-          "book": "Betano",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 47.5",
-          "book": "bk:74",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-27T11:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "c5cd1770878999664e4c07b64cd9bfa2",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        2048,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "Spain. Liga ACB",
-      "event": {
-        "home": "Saski Baskonia",
-        "away": "CB Breogan",
-        "commence": "2026-12-27T11:00:00+00:00"
-      },
-      "market": "2:3",
-      "legs": [
-        {
-          "selection": "Nad 47.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 47.5",
-          "book": "bk:759",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-27T11:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "6fa8e96ede745ff0325d80822406561e",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        8
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "Spain. Liga ACB",
-      "event": {
-        "home": "Saski Baskonia",
-        "away": "CB Breogan",
-        "commence": "2026-12-27T11:00:00+00:00"
-      },
-      "market": "2:3",
-      "legs": [
-        {
-          "selection": "Nad 47.5",
-          "book": "Betano",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 47.5",
-          "book": "bk:759",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-27T11:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "caf3ac22c3a74e5a5f093544bbf92ec2",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719476736,
-        8
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "Germany. Bundesliga",
-      "event": {
-        "home": "Jena",
-        "away": "EWE Baskets Oldenburg",
-        "commence": "2026-12-27T15:30:00+00:00"
-      },
-      "market": "2:3",
-      "legs": [
-        {
-          "selection": "Nad 159",
-          "book": "bk:34",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 159",
-          "book": "bk:144",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-27T15:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "e472ab4e9e9734918834f9b72de7919c",
-      "is_live": false,
-      "bk_ids": [
-        17179869184,
-        0,
-        262144
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. PWHL Women",
-      "event": {
-        "home": "San Jose Sea Lions Women",
-        "away": "New York Sirens Women",
-        "commence": "2026-12-27T21:00:00+00:00"
-      },
-      "market": "6:3",
-      "legs": [
-        {
-          "selection": "Nad 4.5",
-          "book": "bk:828",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 4.5",
-          "book": "bk:148",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-27T21:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "feaed8aff973ceb88a93bf7162b3f03a",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        4194304,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        512
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Am. futbal",
-      "league": "USA. NCAA",
-      "event": {
-        "home": "Pittsburgh Panthers",
-        "away": "James Madison Dukes",
-        "commence": "2026-12-26T19:00:00+00:00"
-      },
-      "market": "10:2",
-      "legs": [
-        {
-          "selection": "AH 1 9",
-          "book": "bk:492",
-          "odds": 2.04
-        },
-        {
-          "selection": "AH 2 -8.5",
-          "book": "bk:81",
-          "odds": 2.0
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-26T19:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "d4484c586fc872c9e05cf4e79adf7a1b",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        262144,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2251799813685248
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
       "sport": "Am. futbal",
       "league": "USA. NFL",
       "event": {
@@ -7442,24 +7080,24 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "Australia. A-League",
+      "sport": "Am. futbal",
+      "league": "USA. NCAA",
       "event": {
-        "home": "Brisbane Roar",
-        "away": "Perth Glory",
-        "commence": "2026-12-30T08:40:00+00:00"
+        "home": "Central Michigan Chippewas",
+        "away": "Marshall Thundering Herd",
+        "commence": "2026-12-26T22:30:00+00:00"
       },
-      "market": "7:3",
+      "market": "10:2",
       "legs": [
         {
-          "selection": "Nad 2.75",
-          "book": "Stoiximan",
-          "odds": 2.02
+          "selection": "AH 1 6",
+          "book": "bk:492",
+          "odds": 2.04
         },
         {
-          "selection": "Pod 2.75",
-          "book": "BetRivers",
-          "odds": 2.02
+          "selection": "AH 2 -5.5",
+          "book": "bk:81",
+          "odds": 2.0
         }
       ],
       "edge": {
@@ -7468,18 +7106,19 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-30T08:40:00+00:00",
+      "expires_hint": "2026-12-26T22:30:00+00:00",
       "source": "betburger",
-      "arb_id": "2ae8537dba0e92c1d6e978eeb61501aa",
+      "arb_id": "e1de7e24c95b76dfb652e99a6bc3526e",
       "is_live": false,
       "bk_ids": [
         0,
-        8192,
+        262144,
         0,
         0,
         0,
         0,
-        281474976710656
+        0,
+        2251799813685248
       ],
       "direct_links": [
         "",
@@ -7488,23 +7127,23 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "Australia. A-League",
+      "sport": "Basketbal",
+      "league": "Korea Republic. KBL",
       "event": {
-        "home": "Brisbane Roar",
-        "away": "Perth Glory",
-        "commence": "2026-12-30T08:40:00+00:00"
+        "home": "Daegu KoGas Pegasus",
+        "away": "Seoul Samsung Thunders",
+        "commence": "2026-12-27T05:00:00+00:00"
       },
-      "market": "7:3",
+      "market": "2:3",
       "legs": [
         {
-          "selection": "Nad 2.75",
+          "selection": "Nad 42.5",
           "book": "Stoiximan",
           "odds": 2.02
         },
         {
-          "selection": "Pod 2.75",
-          "book": "Olimpo",
+          "selection": "Pod 42.5",
+          "book": "bk:294",
           "odds": 2.02
         }
       ],
@@ -7514,17 +7153,16 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-30T08:40:00+00:00",
+      "expires_hint": "2026-12-27T05:00:00+00:00",
       "source": "betburger",
-      "arb_id": "5647c0514a3513adc36fd5da0ef189e4",
+      "arb_id": "a4d69d2de861d64873176bbf4e83382b",
       "is_live": false,
       "bk_ids": [
         0,
         8192,
         0,
         0,
-        0,
-        8589934592
+        4398046511104
       ],
       "direct_links": [
         "",
@@ -7533,23 +7171,23 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "Australia. A-League",
+      "sport": "Basketbal",
+      "league": "Korea Republic. KBL",
       "event": {
-        "home": "Brisbane Roar",
-        "away": "Perth Glory",
-        "commence": "2026-12-30T08:40:00+00:00"
+        "home": "Daegu KoGas Pegasus",
+        "away": "Seoul Samsung Thunders",
+        "commence": "2026-12-27T05:00:00+00:00"
       },
-      "market": "7:3",
+      "market": "2:3",
       "legs": [
         {
-          "selection": "Nad 2.75",
+          "selection": "Nad 42.5",
           "book": "Stoiximan",
           "odds": 2.02
         },
         {
-          "selection": "Pod 2.75",
-          "book": "Unibet",
+          "selection": "Pod 42.5",
+          "book": "Leon",
           "odds": 2.02
         }
       ],
@@ -7559,12 +7197,12 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-30T08:40:00+00:00",
+      "expires_hint": "2026-12-27T05:00:00+00:00",
       "source": "betburger",
-      "arb_id": "5862635c8147229fdcf2a79092853ccb",
+      "arb_id": "989ec78ba8121321098fa083f0c53d7a",
       "is_live": false,
       "bk_ids": [
-        524288,
+        1073741824,
         8192
       ],
       "direct_links": [
@@ -7574,23 +7212,23 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "Australia. A-League",
+      "sport": "Basketbal",
+      "league": "Korea Republic. KBL",
       "event": {
-        "home": "Brisbane Roar",
-        "away": "Perth Glory",
-        "commence": "2026-12-30T08:40:00+00:00"
+        "home": "Daegu KoGas Pegasus",
+        "away": "Seoul Samsung Thunders",
+        "commence": "2026-12-27T05:00:00+00:00"
       },
-      "market": "7:3",
+      "market": "2:3",
       "legs": [
         {
-          "selection": "Nad 2.75",
-          "book": "Stoiximan",
+          "selection": "Nad 42.5",
+          "book": "Betano",
           "odds": 2.02
         },
         {
-          "selection": "Pod 2.75",
-          "book": "Virginbet",
+          "selection": "Pod 42.5",
+          "book": "bk:294",
           "odds": 2.02
         }
       ],
@@ -7600,17 +7238,23 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-30T08:40:00+00:00",
+      "expires_hint": "2026-12-27T05:00:00+00:00",
       "source": "betburger",
-      "arb_id": "6bf7783092a8ee476fd839c6d18e1942",
+      "arb_id": "67b309a10acaa124fc0da4654abf9848",
       "is_live": false,
       "bk_ids": [
         0,
-        8192,
         0,
         0,
         0,
-        16
+        4398046511104,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68719476736
       ],
       "direct_links": [
         "",
@@ -7619,23 +7263,23 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "Australia. A-League",
+      "sport": "Tenis",
+      "league": "World. Women. Exhibition Matches. Singles",
       "event": {
-        "home": "Brisbane Roar",
-        "away": "Perth Glory",
-        "commence": "2026-12-30T08:40:00+00:00"
+        "home": "Sabalenka, Aryna",
+        "away": "Andreeva, Mirra",
+        "commence": "2026-12-27T05:00:00+00:00"
       },
-      "market": "7:3",
+      "market": "8:3",
       "legs": [
         {
-          "selection": "Nad 2.75",
-          "book": "Stoiximan",
+          "selection": "Nad 9.5",
+          "book": "Betcity",
           "odds": 2.02
         },
         {
-          "selection": "Pod 2.75",
-          "book": "Betplay",
+          "selection": "Pod 9.5",
+          "book": "bk:71",
           "odds": 2.02
         }
       ],
@@ -7645,19 +7289,13 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-30T08:40:00+00:00",
+      "expires_hint": "2026-12-27T05:00:00+00:00",
       "source": "betburger",
-      "arb_id": "fa9191a14dd6866fad0cc9442eb1ba0d",
+      "arb_id": "69cdec623e4893ad91372152693bacbe",
       "is_live": false,
       "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        0,
-        35184372088832
+        4,
+        256
       ],
       "direct_links": [
         "",
@@ -7666,23 +7304,23 @@
     },
     {
       "type": "arb",
-      "sport": "Futbal",
-      "league": "Australia. A-League",
+      "sport": "Tenis",
+      "league": "World. Women. Exhibition Matches. Singles",
       "event": {
-        "home": "Brisbane Roar",
-        "away": "Perth Glory",
-        "commence": "2026-12-30T08:40:00+00:00"
+        "home": "Sabalenka, Aryna",
+        "away": "Andreeva, Mirra",
+        "commence": "2026-12-27T05:00:00+00:00"
       },
-      "market": "7:3",
+      "market": "8:3",
       "legs": [
         {
-          "selection": "Nad 2.75",
-          "book": "Stoiximan",
+          "selection": "Nad 9.5",
+          "book": "1xBet",
           "odds": 2.02
         },
         {
-          "selection": "Pod 2.75",
-          "book": "bk:485",
+          "selection": "Pod 9.5",
+          "book": "bk:71",
           "odds": 2.02
         }
       ],
@@ -7692,19 +7330,147 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-30T08:40:00+00:00",
+      "expires_hint": "2026-12-27T05:00:00+00:00",
       "source": "betburger",
-      "arb_id": "48a8a30f4a435dbd7fc7c189428b6c57",
+      "arb_id": "6700583d8b809242bafde342d9748b3d",
+      "is_live": false,
+      "bk_ids": [
+        2097152,
+        256
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Korea Republic. KBL",
+      "event": {
+        "home": "Daegu KoGas Pegasus",
+        "away": "Seoul Samsung Thunders",
+        "commence": "2026-12-27T05:00:00+00:00"
+      },
+      "market": "2:3",
+      "legs": [
+        {
+          "selection": "Nad 42.5",
+          "book": "Betano",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 42.5",
+          "book": "Leon",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-27T05:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "f9bf18a1feb02ec9078ee7fc61cc976b",
+      "is_live": false,
+      "bk_ids": [
+        1073741824,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68719476736
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Tenis",
+      "league": "World. Women. Exhibition Matches. Singles",
+      "event": {
+        "home": "Sabalenka, Aryna",
+        "away": "Andreeva, Mirra",
+        "commence": "2026-12-27T05:00:00+00:00"
+      },
+      "market": "8:3",
+      "legs": [
+        {
+          "selection": "Nad 9.5",
+          "book": "bk:131",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 9.5",
+          "book": "bk:71",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-27T05:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "d624488820aacd1f1f994f64e771e96f",
       "is_live": false,
       "bk_ids": [
         0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        0,
-        17592186044416
+        256,
+        32
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "USA. NHL",
+      "event": {
+        "home": "Los Angeles Kings",
+        "away": "Utah Mammoth",
+        "commence": "2026-12-27T03:00:00+00:00"
+      },
+      "market": "6:10",
+      "legs": [
+        {
+          "selection": "typ966 2.5",
+          "book": "PariMatch",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ967 2.5",
+          "book": "Superbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-27T03:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "3c7561fc66b17e7c9b4fca2bed138241",
+      "is_live": false,
+      "bk_ids": [
+        131072,
+        128
       ],
       "direct_links": [
         "",
@@ -7755,21 +7521,21 @@
     {
       "type": "arb",
       "sport": "Basketbal",
-      "league": "USA. NBA",
+      "league": "Iceland. Premier League",
       "event": {
-        "home": "Brooklyn Nets",
-        "away": "New Orleans Pelicans",
-        "commence": "2026-12-26T23:00:00+00:00"
+        "home": "Alftanes",
+        "away": "Stjarnan",
+        "commence": "2026-12-28T19:15:00+00:00"
       },
-      "market": "2:10",
+      "market": "2:3",
       "legs": [
         {
-          "selection": "typ1510 3.5",
-          "book": "bk:61",
+          "selection": "Nad 196.5",
+          "book": "Betcity",
           "odds": 2.02
         },
         {
-          "selection": "typ1511 3.5",
+          "selection": "Pod 196.5",
           "book": "Betano",
           "odds": 2.02
         }
@@ -7780,12 +7546,12 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-26T23:00:00+00:00",
+      "expires_hint": "2026-12-28T19:15:00+00:00",
       "source": "betburger",
-      "arb_id": "85093c3ecdabc2e465535effa15a561c",
+      "arb_id": "925cca3a76270bafba1a450c73d1ac69",
       "is_live": false,
       "bk_ids": [
-        2305843009213693952,
+        4,
         0,
         0,
         0,
@@ -7806,21 +7572,21 @@
     {
       "type": "arb",
       "sport": "Basketbal",
-      "league": "USA. NBA",
+      "league": "Iceland. Premier League",
       "event": {
-        "home": "Brooklyn Nets",
-        "away": "New Orleans Pelicans",
-        "commence": "2026-12-26T23:00:00+00:00"
+        "home": "Alftanes",
+        "away": "Stjarnan",
+        "commence": "2026-12-28T19:15:00+00:00"
       },
-      "market": "2:10",
+      "market": "2:3",
       "legs": [
         {
-          "selection": "typ1510 3.5",
-          "book": "bk:711",
+          "selection": "Nad 196.5",
+          "book": "Betcity",
           "odds": 2.02
         },
         {
-          "selection": "typ1511 3.5",
+          "selection": "Pod 196.5",
           "book": "Stoiximan",
           "odds": 2.02
         }
@@ -7831,212 +7597,12 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-26T23:00:00+00:00",
+      "expires_hint": "2026-12-28T19:15:00+00:00",
       "source": "betburger",
-      "arb_id": "74a68a70d72116f7b38241aa6aeb3b12",
+      "arb_id": "eaa1648ce59313e1195d98b8af87eeff",
       "is_live": false,
       "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        262144
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Brooklyn Nets",
-        "away": "New Orleans Pelicans",
-        "commence": "2026-12-26T23:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ1510 3.5",
-          "book": "bk:496",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ1511 3.5",
-          "book": "Betano",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-26T23:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "fea4d45067f9d6431260fedf6d261bda",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        36028797018963968,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Brooklyn Nets",
-        "away": "New Orleans Pelicans",
-        "commence": "2026-12-26T23:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ1510 3.5",
-          "book": "bk:711",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ1511 3.5",
-          "book": "Betano",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-26T23:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "7a6bfe7dd9b563bb779726ad5e14a327",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719738880
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Brooklyn Nets",
-        "away": "New Orleans Pelicans",
-        "commence": "2026-12-26T23:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ1510 3.5",
-          "book": "bk:496",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ1511 3.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-26T23:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "d42446aad0433e76a7fc33acebc83374",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        0,
-        36028797018963968
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "USA. NBA",
-      "event": {
-        "home": "Brooklyn Nets",
-        "away": "New Orleans Pelicans",
-        "commence": "2026-12-26T23:00:00+00:00"
-      },
-      "market": "2:10",
-      "legs": [
-        {
-          "selection": "typ1510 3.5",
-          "book": "bk:61",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ1511 3.5",
-          "book": "Stoiximan",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-26T23:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "9a0d24d060bc04a7579c9b3c1d1bf546",
-      "is_live": false,
-      "bk_ids": [
-        2305843009213693952,
+        4,
         8192
       ],
       "direct_links": [
@@ -8046,23 +7612,23 @@
     },
     {
       "type": "arb",
-      "sport": "Hokej",
-      "league": "Austria. ICE Hockey League",
+      "sport": "Basketbal",
+      "league": "Iceland. Premier League",
       "event": {
-        "home": "Bolzano",
-        "away": "HC TWK Innsbruck",
-        "commence": "2026-12-26T18:45:00+00:00"
+        "home": "Alftanes",
+        "away": "Stjarnan",
+        "commence": "2026-12-28T19:15:00+00:00"
       },
-      "market": "6:3",
+      "market": "2:3",
       "legs": [
         {
-          "selection": "Nad 6.5",
-          "book": "bk:473",
+          "selection": "Nad 196.5",
+          "book": "Betcity",
           "odds": 2.02
         },
         {
-          "selection": "Pod 6.5",
-          "book": "Olimpo",
+          "selection": "Pod 196.5",
+          "book": "bk:92",
           "odds": 2.02
         }
       ],
@@ -8072,19 +7638,64 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-26T18:45:00+00:00",
+      "expires_hint": "2026-12-28T19:15:00+00:00",
       "source": "betburger",
-      "arb_id": "ae46ad93bfdc75c52c1aeb995398c5e3",
+      "arb_id": "314ff808cb9246447d3dd25b8f4fd1f6",
+      "is_live": false,
+      "bk_ids": [
+        4,
+        536870912
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Australia. NBL",
+      "event": {
+        "home": "Sydney Kings",
+        "away": "Melbourne United",
+        "commence": "2026-12-29T08:30:00+00:00"
+      },
+      "market": "2:4",
+      "legs": [
+        {
+          "selection": "Nad 24.5 (dom.)",
+          "book": "Pamestoixima",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 24.5 (dom.)",
+          "book": "bk:714",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-29T08:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "727e86c98acbfb117b6088b5e584f13f",
       "is_live": false,
       "bk_ids": [
         0,
+        2147483648,
         0,
         0,
         0,
         0,
-        8589934592,
         0,
-        4294967296
+        0,
+        0,
+        0,
+        0,
+        2097152
       ],
       "direct_links": [
         "",
@@ -8094,22 +7705,22 @@
     {
       "type": "arb",
       "sport": "Hokej",
-      "league": "Austria. ICE Hockey League",
+      "league": "USA. NHL",
       "event": {
-        "home": "Bolzano",
-        "away": "HC TWK Innsbruck",
-        "commence": "2026-12-26T18:45:00+00:00"
+        "home": "New Jersey Devils",
+        "away": "Boston Bruins",
+        "commence": "2026-12-28T00:00:00+00:00"
       },
       "market": "6:3",
       "legs": [
         {
           "selection": "Nad 6.5",
-          "book": "bk:77",
+          "book": "bk:26",
           "odds": 2.02
         },
         {
           "selection": "Pod 6.5",
-          "book": "Olimpo",
+          "book": "bk:816",
           "odds": 2.02
         }
       ],
@@ -8119,17 +7730,24 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-26T18:45:00+00:00",
+      "expires_hint": "2026-12-28T00:00:00+00:00",
       "source": "betburger",
-      "arb_id": "060a60234ad51b0e1c36ca310eb14f41",
+      "arb_id": "81f5af0bc149a639320c66aa878d69e3",
       "is_live": false,
       "bk_ids": [
-        0,
-        16384,
-        0,
+        67108864,
         0,
         0,
-        8589934592
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1152921504606846976
       ],
       "direct_links": [
         "",
@@ -8139,22 +7757,22 @@
     {
       "type": "arb",
       "sport": "Hokej",
-      "league": "Austria. ICE Hockey League",
+      "league": "USA. NHL",
       "event": {
-        "home": "Bolzano",
-        "away": "HC TWK Innsbruck",
-        "commence": "2026-12-26T18:45:00+00:00"
+        "home": "New Jersey Devils",
+        "away": "Boston Bruins",
+        "commence": "2026-12-28T00:00:00+00:00"
       },
       "market": "6:3",
       "legs": [
         {
           "selection": "Nad 6.5",
-          "book": "bk:77",
+          "book": "bk:458",
           "odds": 2.02
         },
         {
           "selection": "Pod 6.5",
-          "book": "Betplay",
+          "book": "bk:816",
           "odds": 2.02
         }
       ],
@@ -8164,15 +7782,605 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-26T18:45:00+00:00",
+      "expires_hint": "2026-12-28T00:00:00+00:00",
       "source": "betburger",
-      "arb_id": "6d83f09b61fedf550ef9f489083bf9a1",
+      "arb_id": "0a234b6bccf2d116432399b996633a6b",
       "is_live": false,
       "bk_ids": [
         0,
-        16384,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        131072,
+        0,
+        0,
+        0,
+        0,
+        1152921504606846976
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "USA. NHL",
+      "event": {
+        "home": "New Jersey Devils",
+        "away": "Boston Bruins",
+        "commence": "2026-12-28T00:00:00+00:00"
+      },
+      "market": "6:3",
+      "legs": [
+        {
+          "selection": "Nad 6.5",
+          "book": "bk:434",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 6.5",
+          "book": "bk:816",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-28T00:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "2601416884fb9aec3ee572719867473f",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72057594037927936,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1152921504606846976
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "USA. NHL",
+      "event": {
+        "home": "New Jersey Devils",
+        "away": "Boston Bruins",
+        "commence": "2026-12-28T00:00:00+00:00"
+      },
+      "market": "6:3",
+      "legs": [
+        {
+          "selection": "Nad 6.5",
+          "book": "FB Sports",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 6.5",
+          "book": "bk:816",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-28T00:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "3e0cc752f72e7e814fe90e8ac558d851",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        0,
+        1152921504606846976
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "USA. NHL",
+      "event": {
+        "home": "New Jersey Devils",
+        "away": "Boston Bruins",
+        "commence": "2026-12-28T00:00:00+00:00"
+      },
+      "market": "6:3",
+      "legs": [
+        {
+          "selection": "Nad 6.5",
+          "book": "bk:69",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 6.5",
+          "book": "bk:816",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-28T00:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "29b85c396e4e3ad74d429526bce28e3e",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1152921504606846976
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Asia. AFC Champions League",
+      "event": {
+        "home": "Al Nassr Riyadh",
+        "away": "Al Wasl",
+        "commence": "2026-12-27T16:00:00+00:00"
+      },
+      "market": "7:2",
+      "legs": [
+        {
+          "selection": "2 (bez remízy)",
+          "book": "bk:12",
+          "odds": 2.02
+        },
+        {
+          "selection": "AH 1 0",
+          "book": "bk:747",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-27T16:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "80dd4f1ac06ad72a3f0e982511117d6e",
+      "is_live": false,
+      "bk_ids": [
+        4096,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18014398509481984
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Brazil. NBB",
+      "event": {
+        "home": "Pinheiros",
+        "away": "Bauru",
+        "commence": "2026-12-27T14:00:00+00:00"
+      },
+      "market": "2:3",
+      "legs": [
+        {
+          "selection": "Nad 40.5",
+          "book": "bk:74",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 40.5",
+          "book": "FB Sports",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-27T14:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "c9d33d1ae9caa7cf35cee8b3c019c6e1",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        2048,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "Slovakia. League 1",
+      "event": {
+        "home": "HC TEBS Bratislava",
+        "away": "Nove Zamky",
+        "commence": "2026-12-28T17:30:00+00:00"
+      },
+      "market": "6:3",
+      "legs": [
+        {
+          "selection": "Nad 2",
+          "book": "Lvbet",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 2",
+          "book": "bk:775",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-28T17:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "459613dc0663f5e5d364b0f46a9b1de5",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        524288
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Philippines. PBA Governors Cup",
+      "event": {
+        "home": "NLEX Road Warriors",
+        "away": "TnT Tropang Giga",
+        "commence": "2026-12-27T11:00:00+00:00"
+      },
+      "market": "2:3",
+      "legs": [
+        {
+          "selection": "Nad 47.5",
+          "book": "Synottip",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 48",
+          "book": "bk:26",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-27T11:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "223a571504d7501c4bc69557ecda7d22",
+      "is_live": false,
+      "bk_ids": [
+        67108864,
+        0,
+        0,
+        0,
+        576460752303423488
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Philippines. PBA Governors Cup",
+      "event": {
+        "home": "NLEX Road Warriors",
+        "away": "TnT Tropang Giga",
+        "commence": "2026-12-27T11:00:00+00:00"
+      },
+      "market": "2:3",
+      "legs": [
+        {
+          "selection": "Nad 47.5",
+          "book": "Synottip",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 47.5",
+          "book": "bk:16",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-27T11:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "cd1fac1ba3453c79e8e2f8051a3416ae",
+      "is_live": false,
+      "bk_ids": [
+        65536,
+        0,
+        0,
+        0,
+        576460752303423488
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "Slovakia. League 1",
+      "event": {
+        "home": "HC TEBS Bratislava",
+        "away": "Nove Zamky",
+        "commence": "2026-12-28T17:30:00+00:00"
+      },
+      "market": "6:3",
+      "legs": [
+        {
+          "selection": "Nad 2",
+          "book": "bk:34",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 2",
+          "book": "bk:775",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-28T17:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "c2530f286cf1663ffe777695e082a2c6",
+      "is_live": false,
+      "bk_ids": [
+        17179869184,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        524288
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "USA. NBA",
+      "event": {
+        "home": "Orlando Magic",
+        "away": "Toronto Raptors",
+        "commence": "2026-12-27T00:00:00+00:00"
+      },
+      "market": "2:2",
+      "legs": [
+        {
+          "selection": "AH 1 -7.5",
+          "book": "Leon",
+          "odds": 3.57
+        },
+        {
+          "selection": "AH 2 7.5",
+          "book": "Kalshi",
+          "odds": 1.408
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 0.999
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-27T00:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "f86b16ef0a87725da09b047d1b67e5e9",
+      "is_live": false,
+      "bk_ids": [
+        1073741824,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        34359738368
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "World. World Championship U20",
+      "event": {
+        "home": "Canada U20",
+        "away": "Switzerland U20",
+        "commence": "2026-12-26T23:00:00+00:00"
+      },
+      "market": "6:1",
+      "legs": [
+        {
+          "selection": "2",
+          "book": "bk:255",
+          "odds": 35.0
+        },
+        {
+          "selection": "1X",
+          "book": "bk:32",
+          "odds": 1.04
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 0.999
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-26T23:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "5ca838c0320106edabdca97b67c8529f",
+      "is_live": false,
+      "bk_ids": [
+        4294967296,
+        0,
+        0,
+        0,
+        8
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Japan. League Premier Women",
+      "event": {
+        "home": "Eneos Sunflowers Women",
+        "away": "Fujitsu Red Wave Women",
+        "commence": "2026-12-27T05:00:00+00:00"
+      },
+      "market": "2:4",
+      "legs": [
+        {
+          "selection": "Nad 65.5 (dom.)",
+          "book": "Bet365",
+          "odds": 1.86
+        },
+        {
+          "selection": "Pod 65.5 (dom.)",
+          "book": "bk:297",
+          "odds": 2.21
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 0.998
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2026-12-27T05:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "212e2ebafda09738eebea9562f7cc7c8",
+      "is_live": false,
+      "bk_ids": [
+        1024,
         0,
         0,
         0,
@@ -8185,184 +8393,45 @@
     },
     {
       "type": "arb",
-      "sport": "Hokej",
-      "league": "Austria. ICE Hockey League",
+      "sport": "Basketbal",
+      "league": "Japan. League Premier Women",
       "event": {
-        "home": "Bolzano",
-        "away": "HC TWK Innsbruck",
-        "commence": "2026-12-26T18:45:00+00:00"
+        "home": "Eneos Sunflowers Women",
+        "away": "Fujitsu Red Wave Women",
+        "commence": "2026-12-27T05:00:00+00:00"
       },
-      "market": "6:3",
+      "market": "2:4",
       "legs": [
         {
-          "selection": "Nad 6.5",
-          "book": "bk:473",
-          "odds": 2.02
+          "selection": "Nad 65.5 (dom.)",
+          "book": "Bet365",
+          "odds": 1.86
         },
         {
-          "selection": "Pod 6.5",
-          "book": "Unibet",
-          "odds": 2.02
+          "selection": "Pod 65.5 (dom.)",
+          "book": "Tipos",
+          "odds": 2.21
         }
       ],
       "edge": {
         "metric": "arb_profit_pct",
-        "value": 1.0
+        "value": 0.998
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2026-12-26T18:45:00+00:00",
+      "expires_hint": "2026-12-27T05:00:00+00:00",
       "source": "betburger",
-      "arb_id": "eb5c9f3de442f385bd9f758da7f92da4",
+      "arb_id": "b435a78da468999ca1fdde9ba3adedfd",
       "is_live": false,
       "bk_ids": [
-        524288,
+        1024,
         0,
         0,
         0,
         0,
         0,
         0,
-        4294967296
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "Austria. ICE Hockey League",
-      "event": {
-        "home": "Bolzano",
-        "away": "HC TWK Innsbruck",
-        "commence": "2026-12-26T18:45:00+00:00"
-      },
-      "market": "6:3",
-      "legs": [
-        {
-          "selection": "Nad 6.5",
-          "book": "bk:473",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 6.5",
-          "book": "Virginbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-26T18:45:00+00:00",
-      "source": "betburger",
-      "arb_id": "0e6478bdc736c39822053c52536f81d8",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        16,
-        0,
-        4294967296
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "Austria. ICE Hockey League",
-      "event": {
-        "home": "Bolzano",
-        "away": "HC TWK Innsbruck",
-        "commence": "2026-12-26T18:45:00+00:00"
-      },
-      "market": "6:3",
-      "legs": [
-        {
-          "selection": "Nad 6.5",
-          "book": "bk:77",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 6.5",
-          "book": "Virginbet",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-26T18:45:00+00:00",
-      "source": "betburger",
-      "arb_id": "445a7ca6a55d96b1d6d5bd75e6c2b1f4",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        16384,
-        0,
-        0,
-        0,
-        16
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "Austria. ICE Hockey League",
-      "event": {
-        "home": "Bolzano",
-        "away": "HC TWK Innsbruck",
-        "commence": "2026-12-26T18:45:00+00:00"
-      },
-      "market": "6:3",
-      "legs": [
-        {
-          "selection": "Nad 6.5",
-          "book": "bk:473",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 6.5",
-          "book": "Betplay",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2026-12-26T18:45:00+00:00",
-      "source": "betburger",
-      "arb_id": "6fc33eeb0051f317e51f95f0fe7e1878",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        35188667056128
+        281474976710656
       ],
       "direct_links": [
         "",
