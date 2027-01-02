@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:37:04.222824+00:00",
+  "generated_at": "2027-01-02T15:46:43.758484+00:00",
   "legs_enabled": [
     "value",
     "prediction",
@@ -19,9 +19,9 @@
     "max_stake_pct": 2.5
   },
   "performance": {
-    "settled_bets": 11379,
-    "win_rate_pct": 43.1,
-    "roi_pct": 3.78,
+    "settled_bets": 11381,
+    "win_rate_pct": 43.2,
+    "roi_pct": 3.77,
     "clv_beat_pct": null
   },
   "all_books": [
@@ -41,26 +41,22 @@
     "Betsson",
     "Betsson (IT)",
     "Betway",
-    "bk:131",
+    "bk:129",
+    "bk:148",
     "bk:150",
+    "bk:163",
     "bk:188",
-    "bk:196",
-    "bk:200",
-    "bk:433",
-    "bk:456",
-    "bk:480",
-    "bk:490",
-    "bk:71",
-    "bk:714",
-    "bk:736",
-    "bk:755",
+    "bk:22",
+    "bk:255",
+    "bk:26",
+    "bk:34",
+    "bk:458",
+    "bk:485",
+    "bk:61",
+    "bk:74",
     "bk:759",
-    "bk:767",
-    "bk:795",
-    "bk:81",
-    "bk:828",
-    "bk:831",
-    "bk:92",
+    "bk:796",
+    "bk:819",
     "Bwin",
     "DafaSports",
     "DaznBet",
@@ -138,33 +134,95 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Spain La Liga",
+      "league": "France Ligue 1",
       "event": {
-        "home": "RCD Espanyol",
-        "away": "FC Barcelona",
+        "home": "Toulouse",
+        "away": "Angers SCO",
+        "commence": "2027-01-02T20:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Angers SCO",
+          "book": "1xbet",
+          "odds": 6.78,
+          "stake_pct": 0.24,
+          "fair_prob": 0.1558
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 5.65
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 6.418,
+      "stake_amount": 2.44,
+      "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "France Ligue 1",
+      "event": {
+        "home": "Toulouse",
+        "away": "Angers SCO",
         "commence": "2027-01-02T20:00:00+00:00"
       },
       "market": "totals",
       "legs": [
         {
-          "selection": "Under 2.5",
-          "book": "Betfair",
-          "odds": 4.1,
-          "stake_pct": 0.42,
-          "fair_prob": 0.2565
+          "selection": "Over 2.5",
+          "book": "1xbet",
+          "odds": 1.72,
+          "stake_pct": 1.61,
+          "fair_prob": 0.6084
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 5.16
+        "value": 4.64
       },
-      "confidence": 0.613,
+      "confidence": 0.55,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.899,
-      "stake_amount": 4.16,
-      "n_books": 5,
-      "official": false
+      "fair_odds": 1.644,
+      "stake_amount": 16.12,
+      "n_books": 4,
+      "official": true
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "France Ligue 1",
+      "event": {
+        "home": "Monaco",
+        "away": "Nice",
+        "commence": "2027-01-02T20:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Nice",
+          "book": "1xbet",
+          "odds": 3.84,
+          "stake_pct": 0.34,
+          "fair_prob": 0.2704
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 3.82
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 3.699,
+      "stake_amount": 3.37,
+      "n_books": 15,
+      "official": true
     },
     {
       "type": "value",
@@ -181,50 +239,19 @@
           "selection": "Le Mans",
           "book": "1xbet",
           "odds": 4.16,
-          "stake_pct": 0.39,
-          "fair_prob": 0.2521
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 4.89
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.966,
-      "stake_amount": 3.87,
-      "n_books": 15,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Scotland Premiership",
-      "event": {
-        "home": "Rangers",
-        "away": "Celtic",
-        "commence": "2027-01-03T12:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "Dafabet",
-          "odds": 4.1,
           "stake_pct": 0.29,
-          "fair_prob": 0.2526
+          "fair_prob": 0.2493
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 3.57
+        "value": 3.7
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.959,
-      "stake_amount": 2.88,
+      "fair_odds": 4.011,
+      "stake_amount": 2.93,
       "n_books": 15,
       "official": false
     },
@@ -262,281 +289,64 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "France Ligue 1",
-      "event": {
-        "home": "Brest",
-        "away": "Olympique Marseille",
-        "commence": "2027-01-02T16:00:00+00:00"
-      },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Over 2.5",
-          "book": "1xbet",
-          "odds": 1.81,
-          "stake_pct": 1.03,
-          "fair_prob": 0.5709
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 3.33
-      },
-      "confidence": 0.675,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.752,
-      "stake_amount": 10.29,
-      "n_books": 6,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Scotland Championship",
-      "event": {
-        "home": "Stenhousemuir",
-        "away": "Partick Thistle",
-        "commence": "2027-01-02T15:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Stenhousemuir",
-          "book": "Betfair",
-          "odds": 7.5,
-          "stake_pct": 0.12,
-          "fair_prob": 0.1376
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 3.23
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 7.265,
-      "stake_amount": 1.24,
-      "n_books": 15,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
       "league": "Spain Segunda División",
       "event": {
         "home": "Granada CF",
         "away": "Almería",
         "commence": "2027-01-02T20:00:00+00:00"
       },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "Unibet",
-          "odds": 3.2,
-          "stake_pct": 0.36,
-          "fair_prob": 0.3225
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 3.19
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.101,
-      "stake_amount": 3.63,
-      "n_books": 15,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "France Ligue 1",
-      "event": {
-        "home": "Brest",
-        "away": "Olympique Marseille",
-        "commence": "2027-01-02T16:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Olympique Marseille",
-          "book": "1xbet",
-          "odds": 2.65,
-          "stake_pct": 0.41,
-          "fair_prob": 0.3877
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.73
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.58,
-      "stake_amount": 4.13,
-      "n_books": 15,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "France Ligue 1",
-      "event": {
-        "home": "Toulouse",
-        "away": "Angers SCO",
-        "commence": "2027-01-02T20:00:00+00:00"
-      },
       "market": "totals",
       "legs": [
         {
           "selection": "Over 2.5",
-          "book": "1xbet",
-          "odds": 1.72,
-          "stake_pct": 0.82,
-          "fair_prob": 0.5951
+          "book": "bet365",
+          "odds": 1.95,
+          "stake_pct": 0.85,
+          "fair_prob": 0.5293
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 2.36
+        "value": 3.22
       },
-      "confidence": 0.55,
+      "confidence": 0.613,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.68,
-      "stake_amount": 8.19,
-      "n_books": 4,
+      "fair_odds": 1.889,
+      "stake_amount": 8.47,
+      "n_books": 5,
       "official": true
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Spain La Liga",
+      "league": "Spain Segunda División",
       "event": {
-        "home": "Rayo Vallecano",
-        "away": "Atlético Madrid",
-        "commence": "2027-01-02T13:00:00+00:00"
+        "home": "Real Valladolid",
+        "away": "Burgos CF",
+        "commence": "2027-01-02T17:30:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Atlético Madrid",
-          "book": "1xbet",
-          "odds": 1.76,
-          "stake_pct": 0.76,
-          "fair_prob": 0.5813
+          "selection": "Real Valladolid",
+          "book": "MansionBet",
+          "odds": 1.89,
+          "stake_pct": 0.59,
+          "fair_prob": 0.5401
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 2.32
+        "value": 2.09
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.72,
-      "stake_amount": 7.62,
+      "fair_odds": 1.851,
+      "stake_amount": 5.86,
       "n_books": 15,
       "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "France Ligue 1",
-      "event": {
-        "home": "Monaco",
-        "away": "Nice",
-        "commence": "2027-01-02T20:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Monaco",
-          "book": "1xbet",
-          "odds": 2.02,
-          "stake_pct": 0.56,
-          "fair_prob": 0.5065
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.3
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.975,
-      "stake_amount": 5.65,
-      "n_books": 15,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain La Liga",
-      "event": {
-        "home": "Villarreal",
-        "away": "Sevilla FC",
-        "commence": "2027-01-03T13:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Villarreal",
-          "book": "1xbet",
-          "odds": 1.99,
-          "stake_pct": 0.57,
-          "fair_prob": 0.5139
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.27
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.946,
-      "stake_amount": 5.74,
-      "n_books": 15,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Italy Serie A",
-      "event": {
-        "home": "Roma",
-        "away": "Frosinone",
-        "commence": "2027-01-02T17:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Frosinone",
-          "book": "1xbet",
-          "odds": 6.13,
-          "stake_pct": 0.11,
-          "fair_prob": 0.1668
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.26
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 5.994,
-      "stake_amount": 1.1,
-      "n_books": 15,
-      "official": false
     },
     {
       "type": "value",
@@ -553,82 +363,20 @@
           "selection": "Ceuta",
           "book": "bet365",
           "odds": 5.5,
-          "stake_pct": 0.12,
-          "fair_prob": 0.1856
+          "stake_pct": 0.11,
+          "fair_prob": 0.1854
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 2.1
+        "value": 1.95
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 5.387,
-      "stake_amount": 1.17,
+      "fair_odds": 5.395,
+      "stake_amount": 1.08,
       "n_books": 14,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "France Ligue 1",
-      "event": {
-        "home": "Lens",
-        "away": "PSG",
-        "commence": "2027-01-03T19:45:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "PSG",
-          "book": "1xbet",
-          "odds": 1.67,
-          "stake_pct": 0.77,
-          "fair_prob": 0.6111
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 2.05
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.636,
-      "stake_amount": 7.67,
-      "n_books": 15,
-      "official": true
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain Segunda División",
-      "event": {
-        "home": "Granada CF",
-        "away": "Almería",
-        "commence": "2027-01-02T20:00:00+00:00"
-      },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Under 2.5",
-          "book": "1xbet",
-          "odds": 1.86,
-          "stake_pct": 0.57,
-          "fair_prob": 0.5482
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.97
-      },
-      "confidence": 0.675,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.824,
-      "stake_amount": 5.74,
-      "n_books": 6,
       "official": false
     },
     {
@@ -665,31 +413,62 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "England EFL League Two",
+      "league": "France Ligue 1",
       "event": {
-        "home": "Northampton Town",
-        "away": "Bristol Rovers",
-        "commence": "2027-01-02T15:00:00+00:00"
+        "home": "Troyes",
+        "away": "Rennes",
+        "commence": "2027-01-02T20:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Draw",
-          "book": "Dafabet",
-          "odds": 3.3,
-          "stake_pct": 0.2,
-          "fair_prob": 0.3085
+          "selection": "Troyes",
+          "book": "1xbet",
+          "odds": 3.75,
+          "stake_pct": 0.17,
+          "fair_prob": 0.2716
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 1.79
+        "value": 1.84
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.242,
-      "stake_amount": 1.95,
+      "fair_odds": 3.682,
+      "stake_amount": 1.67,
+      "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "France Ligue 1",
+      "event": {
+        "home": "Brest",
+        "away": "Olympique Marseille",
+        "commence": "2027-01-02T16:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Olympique Marseille",
+          "book": "1xbet",
+          "odds": 2.55,
+          "stake_pct": 0.29,
+          "fair_prob": 0.3993
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 1.81
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.505,
+      "stake_amount": 2.92,
       "n_books": 15,
       "official": false
     },
@@ -698,60 +477,153 @@
       "sport": "soccer",
       "league": "Spain La Liga",
       "event": {
-        "home": "Racing Santander",
-        "away": "Athletic Club Bilbao",
-        "commence": "2027-01-03T17:30:00+00:00"
+        "home": "Villarreal",
+        "away": "Sevilla FC",
+        "commence": "2027-01-03T13:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Racing Santander",
-          "book": "bet365",
-          "odds": 4.5,
-          "stake_pct": 0.11,
-          "fair_prob": 0.2256
+          "selection": "Villarreal",
+          "book": "1xbet",
+          "odds": 1.99,
+          "stake_pct": 0.45,
+          "fair_prob": 0.5114
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 1.53
+        "value": 1.78
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 4.432,
-      "stake_amount": 1.09,
+      "fair_odds": 1.955,
+      "stake_amount": 4.48,
       "n_books": 15,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Italy Serie A",
+      "league": "France Ligue 1",
       "event": {
-        "home": "Bologna",
-        "away": "Juventus",
-        "commence": "2027-01-03T19:45:00+00:00"
+        "home": "Monaco",
+        "away": "Nice",
+        "commence": "2027-01-02T20:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Juventus",
-          "book": "1xbet",
-          "odds": 2.09,
-          "stake_pct": 0.35,
-          "fair_prob": 0.4858
+          "selection": "Draw",
+          "book": "MansionBet",
+          "odds": 3.8,
+          "stake_pct": 0.14,
+          "fair_prob": 0.2673
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 1.53
+        "value": 1.58
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 2.059,
-      "stake_amount": 3.5,
+      "fair_odds": 3.741,
+      "stake_amount": 1.41,
+      "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Spain Segunda División",
+      "event": {
+        "home": "Granada CF",
+        "away": "Almería",
+        "commence": "2027-01-02T20:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Almería",
+          "book": "MansionBet",
+          "odds": 2.81,
+          "stake_pct": 0.22,
+          "fair_prob": 0.3614
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 1.56
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.767,
+      "stake_amount": 2.16,
+      "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "France Ligue 1",
+      "event": {
+        "home": "Lens",
+        "away": "PSG",
+        "commence": "2027-01-03T19:45:00+00:00"
+      },
+      "market": "totals",
+      "legs": [
+        {
+          "selection": "Over 2.5",
+          "book": "bet365",
+          "odds": 1.44,
+          "stake_pct": 0.88,
+          "fair_prob": 0.7052
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 1.55
+      },
+      "confidence": 0.613,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.418,
+      "stake_amount": 8.82,
+      "n_books": 5,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "France Ligue 2",
+      "event": {
+        "home": "Dunkerque",
+        "away": "Boulogne",
+        "commence": "2027-01-02T18:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Boulogne",
+          "book": "MansionBet",
+          "odds": 2.74,
+          "stake_pct": 0.22,
+          "fair_prob": 0.3706
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 1.55
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.698,
+      "stake_amount": 2.23,
       "n_books": 15,
       "official": false
     },
@@ -789,93 +661,62 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "England Premier League",
+      "league": "Spain La Liga",
       "event": {
-        "home": "Sunderland",
-        "away": "Hull City",
-        "commence": "2027-01-02T15:00:00+00:00"
+        "home": "Málaga CF",
+        "away": "Elche CF",
+        "commence": "2027-01-03T17:30:00+00:00"
       },
-      "market": "h2h",
+      "market": "totals",
       "legs": [
         {
-          "selection": "Sunderland",
+          "selection": "Over 2.5",
           "book": "1xbet",
-          "odds": 2.08,
-          "stake_pct": 0.34,
-          "fair_prob": 0.4879
+          "odds": 1.81,
+          "stake_pct": 0.46,
+          "fair_prob": 0.5607
         }
       ],
       "edge": {
         "metric": "ev_pct",
         "value": 1.49
       },
-      "confidence": 0.8,
+      "confidence": 0.675,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 2.05,
-      "stake_amount": 3.44,
-      "n_books": 15,
+      "fair_odds": 1.783,
+      "stake_amount": 4.59,
+      "n_books": 6,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Morocco Botola 2",
+      "league": "Spain La Liga",
       "event": {
-        "home": "Chabab Mohammedia",
-        "away": "Olympique Dcheïra",
-        "commence": "2027-01-02T14:30:00+00:00"
+        "home": "Racing Santander",
+        "away": "Athletic Club Bilbao",
+        "commence": "2027-01-03T17:30:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Draw",
-          "book": "Unibet",
-          "odds": 3.1,
-          "stake_pct": 0.17,
-          "fair_prob": 0.3272
+          "selection": "Racing Santander",
+          "book": "bet365",
+          "odds": 4.5,
+          "stake_pct": 0.1,
+          "fair_prob": 0.2255
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 1.42
+        "value": 1.46
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.057,
-      "stake_amount": 1.69,
-      "n_books": 13,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "England Premier League",
-      "event": {
-        "home": "Nottingham Forest",
-        "away": "Fulham",
-        "commence": "2027-01-02T15:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Nottingham Forest",
-          "book": "1xbet",
-          "odds": 1.94,
-          "stake_pct": 0.37,
-          "fair_prob": 0.5226
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.39
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.913,
-      "stake_amount": 3.71,
+      "fair_odds": 4.435,
+      "stake_amount": 1.04,
       "n_books": 15,
       "official": false
     },
@@ -884,142 +725,142 @@
       "sport": "soccer",
       "league": "Italy Serie A",
       "event": {
-        "home": "Fiorentina",
-        "away": "Lazio",
-        "commence": "2027-01-02T14:00:00+00:00"
-      },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Over 2.5",
-          "book": "1xbet",
-          "odds": 1.66,
-          "stake_pct": 0.49,
-          "fair_prob": 0.6101
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.28
-      },
-      "confidence": 0.487,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.639,
-      "stake_amount": 4.86,
-      "n_books": 3,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Cyprus First Division",
-      "event": {
-        "home": "APOEL",
-        "away": "Anorthosis",
-        "commence": "2027-01-02T15:00:00+00:00"
-      },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Under 2.5",
-          "book": "bet365",
-          "odds": 2.07,
-          "stake_pct": 0.28,
-          "fair_prob": 0.4889
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 1.21
-      },
-      "confidence": 0.675,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.045,
-      "stake_amount": 2.82,
-      "n_books": 6,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "England EFL League One",
-      "event": {
-        "home": "Plymouth Argyle",
-        "away": "Luton Town",
-        "commence": "2027-01-02T15:00:00+00:00"
+        "home": "Roma",
+        "away": "Frosinone",
+        "commence": "2027-01-02T17:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Plymouth Argyle",
-          "book": "bet365",
-          "odds": 3.7,
-          "stake_pct": 0.09,
-          "fair_prob": 0.2729
+          "selection": "Roma",
+          "book": "MansionBet",
+          "odds": 1.45,
+          "stake_pct": 0.8,
+          "fair_prob": 0.6996
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.98
-      },
-      "confidence": 0.738,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.664,
-      "stake_amount": 0.9,
-      "n_books": 7,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "France Ligue 2",
-      "event": {
-        "home": "Rodez",
-        "away": "Red Star",
-        "commence": "2027-01-02T18:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "MelBet",
-          "odds": 3.55,
-          "stake_pct": 0.09,
-          "fair_prob": 0.2843
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.94
+        "value": 1.44
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.517,
-      "stake_amount": 0.92,
+      "fair_odds": 1.429,
+      "stake_amount": 8.02,
       "n_books": 15,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Spain Segunda División",
+      "league": "Scotland Premiership",
       "event": {
-        "home": "Girona FC",
-        "away": "CE Sabadell FC",
-        "commence": "2027-01-02T15:15:00+00:00"
+        "home": "Rangers",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "CE Sabadell FC",
+          "selection": "Draw",
+          "book": "Dafabet",
+          "odds": 4.0,
+          "stake_pct": 0.11,
+          "fair_prob": 0.2532
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 1.28
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 3.949,
+      "stake_amount": 1.07,
+      "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Italy Serie A",
+      "event": {
+        "home": "Bologna",
+        "away": "Juventus",
+        "commence": "2027-01-03T19:45:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Juventus",
           "book": "1xbet",
-          "odds": 4.33,
+          "odds": 2.08,
+          "stake_pct": 0.23,
+          "fair_prob": 0.4856
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 1.0
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.059,
+      "stake_amount": 2.32,
+      "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Italy Serie A",
+      "event": {
+        "home": "Monza",
+        "away": "AC Milan",
+        "commence": "2027-01-02T19:45:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Monza",
+          "book": "1xbet",
+          "odds": 4.37,
           "stake_pct": 0.07,
-          "fair_prob": 0.233
+          "fair_prob": 0.231
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.95
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 4.329,
+      "stake_amount": 0.7,
+      "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Spain La Liga",
+      "event": {
+        "home": "Real Madrid",
+        "away": "Getafe CF",
+        "commence": "2027-01-03T15:15:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Real Madrid",
+          "book": "1xbet",
+          "odds": 1.11,
+          "stake_pct": 2.0,
+          "fair_prob": 0.9088
         }
       ],
       "edge": {
@@ -1029,9 +870,71 @@
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 4.292,
-      "stake_amount": 0.66,
+      "fair_odds": 1.1,
+      "stake_amount": 20.01,
       "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "France Ligue 1",
+      "event": {
+        "home": "Lens",
+        "away": "PSG",
+        "commence": "2027-01-03T19:45:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "PSG",
+          "book": "Unibet",
+          "odds": 1.61,
+          "stake_pct": 0.33,
+          "fair_prob": 0.6261
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.8
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.597,
+      "stake_amount": 3.26,
+      "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Spain Segunda División",
+      "event": {
+        "home": "CD Eldense",
+        "away": "Ceuta",
+        "commence": "2027-01-04T20:00:00+00:00"
+      },
+      "market": "totals",
+      "legs": [
+        {
+          "selection": "Over 2.5",
+          "book": "Sbo",
+          "odds": 1.95,
+          "stake_pct": 0.18,
+          "fair_prob": 0.5163
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.68
+      },
+      "confidence": 0.613,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.937,
+      "stake_amount": 1.78,
+      "n_books": 5,
       "official": false
     },
     {
@@ -1043,88 +946,26 @@
         "away": "Deportivo La Coruña",
         "commence": "2027-01-03T20:00:00+00:00"
       },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Deportivo La Coruña",
-          "book": "1xbet",
-          "odds": 4.36,
-          "stake_pct": 0.06,
-          "fair_prob": 0.2312
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.79
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 4.326,
-      "stake_amount": 0.59,
-      "n_books": 15,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain Segunda División",
-      "event": {
-        "home": "Real Valladolid",
-        "away": "Burgos CF",
-        "commence": "2027-01-02T17:30:00+00:00"
-      },
       "market": "totals",
       "legs": [
         {
           "selection": "Under 2.5",
           "book": "1xbet",
           "odds": 1.87,
-          "stake_pct": 0.22,
-          "fair_prob": 0.5389
+          "stake_pct": 0.18,
+          "fair_prob": 0.5381
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.78
+        "value": 0.63
       },
       "confidence": 0.675,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.855,
-      "stake_amount": 2.25,
+      "fair_odds": 1.858,
+      "stake_amount": 1.82,
       "n_books": 6,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Scotland Championship",
-      "event": {
-        "home": "Greenock Morton",
-        "away": "Livingston",
-        "commence": "2027-01-02T15:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "Dafabet",
-          "odds": 3.95,
-          "stake_pct": 0.06,
-          "fair_prob": 0.2551
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.76
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.92,
-      "stake_amount": 0.64,
-      "n_books": 15,
       "official": false
     },
     {
@@ -1132,216 +973,92 @@
       "sport": "soccer",
       "league": "Spain Segunda División",
       "event": {
-        "home": "Girona FC",
-        "away": "CE Sabadell FC",
-        "commence": "2027-01-02T15:15:00+00:00"
+        "home": "UD Las Palmas",
+        "away": "CD Tenerife",
+        "commence": "2027-01-03T17:30:00+00:00"
       },
       "market": "totals",
       "legs": [
         {
           "selection": "Under 2.5",
           "book": "1xbet",
-          "odds": 1.77,
-          "stake_pct": 0.23,
-          "fair_prob": 0.5689
+          "odds": 1.82,
+          "stake_pct": 0.18,
+          "fair_prob": 0.5526
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.69
+        "value": 0.58
       },
       "confidence": 0.675,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.758,
-      "stake_amount": 2.25,
+      "fair_odds": 1.81,
+      "stake_amount": 1.76,
       "n_books": 6,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "France Ligue 1",
+      "league": "Spain Segunda División",
       "event": {
-        "home": "Lorient",
-        "away": "Auxerre",
-        "commence": "2027-01-02T20:00:00+00:00"
+        "home": "Córdoba",
+        "away": "FC Andorra",
+        "commence": "2027-01-03T13:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Auxerre",
-          "book": "Betfair",
-          "odds": 6.5,
-          "stake_pct": 0.03,
-          "fair_prob": 0.1549
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.68
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 6.456,
-      "stake_amount": 0.31,
-      "n_books": 15,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "England Premier League",
-      "event": {
-        "home": "AFC Bournemouth",
-        "away": "Aston Villa",
-        "commence": "2027-01-02T17:30:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "AFC Bournemouth",
-          "book": "1xbet",
-          "odds": 2.29,
-          "stake_pct": 0.13,
-          "fair_prob": 0.4395
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.66
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.275,
-      "stake_amount": 1.27,
-      "n_books": 15,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "France Ligue 1",
-      "event": {
-        "home": "Troyes",
-        "away": "Rennes",
-        "commence": "2027-01-02T20:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Rennes",
-          "book": "1xbet",
-          "odds": 2.06,
-          "stake_pct": 0.15,
-          "fair_prob": 0.4885
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.63
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.047,
-      "stake_amount": 1.48,
-      "n_books": 15,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain La Liga",
-      "event": {
-        "home": "Levante UD",
-        "away": "Valencia CF",
-        "commence": "2027-01-02T15:15:00+00:00"
-      },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Under 2.5",
-          "book": "1xbet",
-          "odds": 1.86,
-          "stake_pct": 0.17,
-          "fair_prob": 0.5408
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.59
-      },
-      "confidence": 0.675,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.849,
-      "stake_amount": 1.72,
-      "n_books": 6,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Spain La Liga",
-      "event": {
-        "home": "Levante UD",
-        "away": "Valencia CF",
-        "commence": "2027-01-02T15:15:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "Unibet",
-          "odds": 3.4,
-          "stake_pct": 0.06,
-          "fair_prob": 0.2957
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.54
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.382,
-      "stake_amount": 0.56,
-      "n_books": 15,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "France Ligue 1",
-      "event": {
-        "home": "Troyes",
-        "away": "Rennes",
-        "commence": "2027-01-02T20:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Troyes",
+          "selection": "FC Andorra",
           "book": "bet365",
-          "odds": 3.75,
-          "stake_pct": 0.04,
-          "fair_prob": 0.268
+          "odds": 3.9,
+          "stake_pct": 0.05,
+          "fair_prob": 0.2578
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.49
+        "value": 0.55
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.732,
-      "stake_amount": 0.44,
-      "n_books": 15,
+      "fair_odds": 3.879,
+      "stake_amount": 0.48,
+      "n_books": 14,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Portugal Liga NOS",
+      "event": {
+        "home": "Vitória Guimarães",
+        "away": "Rio Ave FC",
+        "commence": "2027-01-03T20:30:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Vitória Guimarães",
+          "book": "1xbet",
+          "odds": 1.6,
+          "stake_pct": 0.21,
+          "fair_prob": 0.6282
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.51
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 1.592,
+      "stake_amount": 2.14,
+      "n_books": 14,
       "official": false
     },
     {
@@ -1359,19 +1076,19 @@
           "selection": "Athletic Club Bilbao",
           "book": "1xbet",
           "odds": 1.77,
-          "stake_pct": 0.15,
-          "fair_prob": 0.5676
+          "stake_pct": 0.14,
+          "fair_prob": 0.5674
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.47
+        "value": 0.44
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
       "fair_odds": 1.762,
-      "stake_amount": 1.52,
+      "stake_amount": 1.42,
       "n_books": 15,
       "official": false
     },
@@ -1396,75 +1113,75 @@
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.44
+        "value": 0.43
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
       "fair_odds": 2.599,
-      "stake_amount": 0.68,
+      "stake_amount": 0.67,
       "n_books": 15,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Spain Segunda División",
+      "league": "Italy Serie A",
       "event": {
-        "home": "CD Eldense",
-        "away": "Ceuta",
-        "commence": "2027-01-04T20:00:00+00:00"
+        "home": "Udinese",
+        "away": "Atalanta",
+        "commence": "2027-01-03T14:00:00+00:00"
       },
-      "market": "totals",
+      "market": "h2h",
       "legs": [
         {
-          "selection": "Over 2.5",
-          "book": "Sbo",
-          "odds": 1.95,
-          "stake_pct": 0.11,
-          "fair_prob": 0.515
+          "selection": "Atalanta",
+          "book": "1xbet",
+          "odds": 2.16,
+          "stake_pct": 0.09,
+          "fair_prob": 0.465
         }
       ],
       "edge": {
         "metric": "ev_pct",
         "value": 0.43
       },
-      "confidence": 0.613,
+      "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.942,
-      "stake_amount": 1.12,
-      "n_books": 5,
+      "fair_odds": 2.151,
+      "stake_amount": 0.94,
+      "n_books": 15,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Spain La Liga",
+      "league": "France Ligue 1",
       "event": {
-        "home": "RCD Espanyol",
-        "away": "FC Barcelona",
-        "commence": "2027-01-02T20:00:00+00:00"
+        "home": "Lens",
+        "away": "PSG",
+        "commence": "2027-01-03T19:45:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "FC Barcelona",
-          "book": "Coral",
-          "odds": 1.2,
-          "stake_pct": 0.51,
-          "fair_prob": 0.8367
+          "selection": "Lens",
+          "book": "bet365",
+          "odds": 5.5,
+          "stake_pct": 0.02,
+          "fair_prob": 0.1825
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.41
+        "value": 0.38
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.195,
-      "stake_amount": 5.08,
+      "fair_odds": 5.479,
+      "stake_amount": 0.21,
       "n_books": 15,
       "official": false
     },
@@ -1502,99 +1219,6 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Spain Segunda División",
-      "event": {
-        "home": "UD Las Palmas",
-        "away": "CD Tenerife",
-        "commence": "2027-01-03T17:30:00+00:00"
-      },
-      "market": "totals",
-      "legs": [
-        {
-          "selection": "Under 2.5",
-          "book": "1xbet",
-          "odds": 1.82,
-          "stake_pct": 0.11,
-          "fair_prob": 0.5515
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.37
-      },
-      "confidence": 0.675,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.813,
-      "stake_amount": 1.14,
-      "n_books": 6,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Italy Serie A",
-      "event": {
-        "home": "Udinese",
-        "away": "Atalanta",
-        "commence": "2027-01-03T14:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Atalanta",
-          "book": "1xbet",
-          "odds": 2.16,
-          "stake_pct": 0.08,
-          "fair_prob": 0.4647
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.37
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 2.152,
-      "stake_amount": 0.8,
-      "n_books": 15,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
-      "league": "Scotland Championship",
-      "event": {
-        "home": "Stenhousemuir",
-        "away": "Partick Thistle",
-        "commence": "2027-01-02T15:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Partick Thistle",
-          "book": "Unibet",
-          "odds": 1.53,
-          "stake_pct": 0.17,
-          "fair_prob": 0.656
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.37
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 1.524,
-      "stake_amount": 1.73,
-      "n_books": 15,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
       "league": "Spain La Liga",
       "event": {
         "home": "Real Betis",
@@ -1626,32 +1250,32 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Spain La Liga",
+      "league": "France Ligue 1",
       "event": {
-        "home": "Real Sociedad",
-        "away": "CA Osasuna",
-        "commence": "2027-01-02T17:30:00+00:00"
+        "home": "Brest",
+        "away": "Olympique Marseille",
+        "commence": "2027-01-02T16:00:00+00:00"
       },
-      "market": "h2h",
+      "market": "totals",
       "legs": [
         {
-          "selection": "Real Sociedad",
+          "selection": "Over 2.5",
           "book": "1xbet",
-          "odds": 1.69,
-          "stake_pct": 0.12,
-          "fair_prob": 0.5936
+          "odds": 1.74,
+          "stake_pct": 0.11,
+          "fair_prob": 0.5766
         }
       ],
       "edge": {
         "metric": "ev_pct",
         "value": 0.32
       },
-      "confidence": 0.8,
+      "confidence": 0.675,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.685,
-      "stake_amount": 1.18,
-      "n_books": 15,
+      "fair_odds": 1.734,
+      "stake_amount": 1.09,
+      "n_books": 6,
       "official": false
     },
     {
@@ -1719,41 +1343,10 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Italy Serie A",
-      "event": {
-        "home": "Torino",
-        "away": "Venezia",
-        "commence": "2027-01-02T14:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Draw",
-          "book": "1xbet",
-          "odds": 3.38,
-          "stake_pct": 0.03,
-          "fair_prob": 0.2966
-        }
-      ],
-      "edge": {
-        "metric": "ev_pct",
-        "value": 0.26
-      },
-      "confidence": 0.8,
-      "label": "overená value",
-      "expires_hint": null,
-      "fair_odds": 3.371,
-      "stake_amount": 0.28,
-      "n_books": 15,
-      "official": false
-    },
-    {
-      "type": "value",
-      "sport": "soccer",
       "league": "France Ligue 1",
       "event": {
-        "home": "Troyes",
-        "away": "Rennes",
+        "home": "Monaco",
+        "away": "Nice",
         "commence": "2027-01-02T20:00:00+00:00"
       },
       "market": "totals",
@@ -1761,21 +1354,21 @@
         {
           "selection": "Over 2.5",
           "book": "1xbet",
-          "odds": 1.65,
-          "stake_pct": 0.1,
-          "fair_prob": 0.6076
+          "odds": 1.82,
+          "stake_pct": 0.08,
+          "fair_prob": 0.5509
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.25
+        "value": 0.27
       },
-      "confidence": 0.613,
+      "confidence": 0.55,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 1.646,
-      "stake_amount": 0.97,
-      "n_books": 5,
+      "fair_odds": 1.815,
+      "stake_amount": 0.82,
+      "n_books": 4,
       "official": false
     },
     {
@@ -1790,54 +1383,54 @@
       "market": "h2h",
       "legs": [
         {
-          "selection": "Draw",
-          "book": "1xbet",
-          "odds": 4.21,
-          "stake_pct": 0.01,
-          "fair_prob": 0.2379
+          "selection": "Newcastle United",
+          "book": "Unibet",
+          "odds": 4.5,
+          "stake_pct": 0.02,
+          "fair_prob": 0.2228
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.14
+        "value": 0.25
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 4.204,
-      "stake_amount": 0.11,
+      "fair_odds": 4.489,
+      "stake_amount": 0.18,
       "n_books": 15,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "England Premier League",
+      "league": "Spain Segunda División",
       "event": {
-        "home": "Nottingham Forest",
-        "away": "Fulham",
-        "commence": "2027-01-02T15:00:00+00:00"
+        "home": "Cádiz",
+        "away": "Albacete Balompié",
+        "commence": "2027-01-03T15:15:00+00:00"
       },
-      "market": "h2h",
+      "market": "totals",
       "legs": [
         {
-          "selection": "Draw",
+          "selection": "Under 2.5",
           "book": "1xbet",
-          "odds": 3.74,
-          "stake_pct": 0.01,
-          "fair_prob": 0.2677
+          "odds": 2.03,
+          "stake_pct": 0.03,
+          "fair_prob": 0.4933
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.11
+        "value": 0.13
       },
-      "confidence": 0.8,
+      "confidence": 0.675,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 3.736,
-      "stake_amount": 0.1,
-      "n_books": 15,
+      "fair_odds": 2.027,
+      "stake_amount": 0.32,
+      "n_books": 6,
       "official": false
     },
     {
@@ -1905,20 +1498,82 @@
     {
       "type": "value",
       "sport": "soccer",
-      "league": "England Premier League",
+      "league": "Italy Serie A",
       "event": {
-        "home": "Chelsea",
-        "away": "Newcastle United",
-        "commence": "2027-01-03T14:00:00+00:00"
+        "home": "Roma",
+        "away": "Frosinone",
+        "commence": "2027-01-02T17:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Newcastle United",
-          "book": "Unibet",
-          "odds": 4.5,
-          "stake_pct": 0.01,
-          "fair_prob": 0.2224
+          "selection": "Draw",
+          "book": "Dafabet",
+          "odds": 6.2,
+          "stake_pct": 0.0,
+          "fair_prob": 0.1614
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.1
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 6.194,
+      "stake_amount": 0.05,
+      "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "France Ligue 2",
+      "event": {
+        "home": "Montpellier",
+        "away": "Guingamp",
+        "commence": "2027-01-02T18:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Montpellier",
+          "book": "MansionBet",
+          "odds": 2.06,
+          "stake_pct": 0.02,
+          "fair_prob": 0.4859
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.1
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 2.058,
+      "stake_amount": 0.24,
+      "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "Spain La Liga",
+      "event": {
+        "home": "RCD Espanyol",
+        "away": "FC Barcelona",
+        "commence": "2027-01-02T20:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "FC Barcelona",
+          "book": "Coral",
+          "odds": 1.22,
+          "stake_pct": 0.1,
+          "fair_prob": 0.8204
         }
       ],
       "edge": {
@@ -1928,59 +1583,59 @@
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 4.496,
-      "stake_amount": 0.06,
+      "fair_odds": 1.219,
+      "stake_amount": 1.02,
       "n_books": 15,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "Spain La Liga",
+      "league": "England Premier League",
       "event": {
-        "home": "Levante UD",
-        "away": "Valencia CF",
-        "commence": "2027-01-02T15:15:00+00:00"
+        "home": "Chelsea",
+        "away": "Newcastle United",
+        "commence": "2027-01-03T14:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Levante UD",
+          "selection": "Draw",
           "book": "1xbet",
-          "odds": 2.75,
-          "stake_pct": 0.01,
-          "fair_prob": 0.3639
+          "odds": 4.22,
+          "stake_pct": 0.0,
+          "fair_prob": 0.237
         }
       ],
       "edge": {
         "metric": "ev_pct",
-        "value": 0.07
+        "value": 0.02
       },
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 2.748,
-      "stake_amount": 0.1,
+      "fair_odds": 4.219,
+      "stake_amount": 0.02,
       "n_books": 15,
       "official": false
     },
     {
       "type": "value",
       "sport": "soccer",
-      "league": "France Ligue 2",
+      "league": "Spain Segunda División",
       "event": {
-        "home": "Dijon",
-        "away": "Nantes",
-        "commence": "2027-01-02T18:00:00+00:00"
+        "home": "Granada CF",
+        "away": "Almería",
+        "commence": "2027-01-02T20:00:00+00:00"
       },
       "market": "h2h",
       "legs": [
         {
-          "selection": "Dijon",
-          "book": "Dafabet",
-          "odds": 2.85,
+          "selection": "Draw",
+          "book": "BetVictor",
+          "odds": 3.4,
           "stake_pct": 0.0,
-          "fair_prob": 0.3509
+          "fair_prob": 0.2941
         }
       ],
       "edge": {
@@ -1990,8 +1645,39 @@
       "confidence": 0.8,
       "label": "overená value",
       "expires_hint": null,
-      "fair_odds": 2.85,
-      "stake_amount": 0.02,
+      "fair_odds": 3.4,
+      "stake_amount": 0.01,
+      "n_books": 15,
+      "official": false
+    },
+    {
+      "type": "value",
+      "sport": "soccer",
+      "league": "France Ligue 2",
+      "event": {
+        "home": "Grenoble Foot 38",
+        "away": "Sochaux",
+        "commence": "2027-01-02T18:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Sochaux",
+          "book": "Unibet",
+          "odds": 3.1,
+          "stake_pct": 0.0,
+          "fair_prob": 0.3226
+        }
+      ],
+      "edge": {
+        "metric": "ev_pct",
+        "value": 0.01
+      },
+      "confidence": 0.8,
+      "label": "overená value",
+      "expires_hint": null,
+      "fair_odds": 3.1,
+      "stake_amount": 0.01,
       "n_books": 15,
       "official": false
     },
@@ -2889,7 +2575,7 @@
         {
           "selection": "Real Madrid",
           "book": "(trh)",
-          "odds": 1.1,
+          "odds": 1.11,
           "fair_prob": 0.7039
         }
       ],
@@ -2907,7 +2593,7 @@
         "away": 0.9
       },
       "pick": "home",
-      "model_ev_pct": -22.57,
+      "model_ev_pct": -21.87,
       "probs_1x2": {
         "home": 0.704,
         "draw": 0.172,
@@ -8080,86 +7766,6 @@
       "sport": "soccer",
       "league": "",
       "event": {
-        "home": "Celtic",
-        "away": "Dundee",
-        "commence": "2027-01-09T15:00:00+00:00"
-      },
-      "market": "h2h",
-      "legs": [
-        {
-          "selection": "Celtic",
-          "book": "(trh)",
-          "odds": 0.0,
-          "fair_prob": 0.639
-        }
-      ],
-      "edge": {
-        "metric": "model_prob",
-        "value": 0.639
-      },
-      "confidence": 1.0,
-      "label": "predikcia (neoverená value)",
-      "expires_hint": "2027-01-09T15:00:00+00:00",
-      "source": "footystats",
-      "match_id": 8558379,
-      "xg": {
-        "home": 2.4,
-        "away": 1.2
-      },
-      "pick": "home",
-      "model_ev_pct": null,
-      "probs_1x2": {
-        "home": 0.639,
-        "draw": 0.184,
-        "away": 0.176
-      },
-      "ou25": {
-        "over": 0.697,
-        "under": 0.303
-      },
-      "btts": {
-        "yes": 0.635,
-        "no": 0.365
-      },
-      "top_scores": [
-        [
-          "2-1",
-          0.094
-        ],
-        [
-          "1-1",
-          0.079
-        ],
-        [
-          "2-0",
-          0.079
-        ],
-        [
-          "3-1",
-          0.076
-        ],
-        [
-          "1-0",
-          0.066
-        ]
-      ],
-      "market_odds": {
-        "1": 0.0,
-        "x": 0.0,
-        "2": 0.0,
-        "over25": 0.0,
-        "btts_yes": 0.0
-      },
-      "fs_potential": {
-        "o25": 66,
-        "btts": 61
-      }
-    },
-    {
-      "type": "prediction",
-      "sport": "soccer",
-      "league": "",
-      "event": {
         "home": "Partizan",
         "away": "LFK Mladost Lučani",
         "commence": "2027-02-06T00:00:00+00:00"
@@ -8320,6 +7926,86 @@
       "sport": "soccer",
       "league": "",
       "event": {
+        "home": "Celtic",
+        "away": "Dundee",
+        "commence": "2027-01-09T15:00:00+00:00"
+      },
+      "market": "h2h",
+      "legs": [
+        {
+          "selection": "Celtic",
+          "book": "(trh)",
+          "odds": 0.0,
+          "fair_prob": 0.6368
+        }
+      ],
+      "edge": {
+        "metric": "model_prob",
+        "value": 0.637
+      },
+      "confidence": 1.0,
+      "label": "predikcia (neoverená value)",
+      "expires_hint": "2027-01-09T15:00:00+00:00",
+      "source": "footystats",
+      "match_id": 8558379,
+      "xg": {
+        "home": 2.4,
+        "away": 1.21
+      },
+      "pick": "home",
+      "model_ev_pct": null,
+      "probs_1x2": {
+        "home": 0.637,
+        "draw": 0.185,
+        "away": 0.178
+      },
+      "ou25": {
+        "over": 0.699,
+        "under": 0.301
+      },
+      "btts": {
+        "yes": 0.638,
+        "no": 0.362
+      },
+      "top_scores": [
+        [
+          "2-1",
+          0.094
+        ],
+        [
+          "1-1",
+          0.079
+        ],
+        [
+          "2-0",
+          0.078
+        ],
+        [
+          "3-1",
+          0.075
+        ],
+        [
+          "1-0",
+          0.065
+        ]
+      ],
+      "market_odds": {
+        "1": 0.0,
+        "x": 0.0,
+        "2": 0.0,
+        "over25": 0.0,
+        "btts_yes": 0.0
+      },
+      "fs_potential": {
+        "o25": 67,
+        "btts": 62
+      }
+    },
+    {
+      "type": "prediction",
+      "sport": "soccer",
+      "league": "",
+      "event": {
         "home": "Köln",
         "away": "Union Berlin",
         "commence": "2027-03-06T00:00:00+00:00"
@@ -8398,23 +8084,23 @@
     {
       "type": "arb",
       "sport": "Futbal",
-      "league": "France. Ligue 2",
+      "league": "France. Ligue 1",
       "event": {
-        "home": "Rodez Aveyron",
-        "away": "Red Star FC 93",
-        "commence": "2027-01-02T18:00:00+00:00"
+        "home": "Brest",
+        "away": "Marseille",
+        "commence": "2027-01-02T16:00:00+00:00"
       },
-      "market": "7:3",
+      "market": "7:5",
       "legs": [
         {
-          "selection": "Nad 2",
-          "book": "bk:767",
-          "odds": 3.0
+          "selection": "typ283 1.5",
+          "book": "bk:796",
+          "odds": 2.02
         },
         {
-          "selection": "Pod 2",
-          "book": "bk:200",
-          "odds": 1.523
+          "selection": "typ284 1.5",
+          "book": "bk:26",
+          "odds": 2.02
         }
       ],
       "edge": {
@@ -8423,16 +8109,12 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2027-01-02T18:00:00+00:00",
+      "expires_hint": "2027-01-02T16:00:00+00:00",
       "source": "betburger",
-      "arb_id": "0a46f790a3e6ba9c367b70fcab979e35",
+      "arb_id": "697c5a5a5ee646af132f2fecdbfcf34d",
       "is_live": false,
       "bk_ids": [
-        0,
-        0,
-        0,
-        2048,
-        0,
+        67108864,
         0,
         0,
         0,
@@ -8440,49 +8122,11 @@
         0,
         0,
         0,
-        2048
-      ],
-      "direct_links": [
-        "",
-        null
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Am. futbal",
-      "league": "USA. NFL",
-      "event": {
-        "home": "San Francisco 49ers",
-        "away": "Philadelphia Eagles",
-        "commence": "2027-01-03T21:25:00+00:00"
-      },
-      "market": "10:10",
-      "legs": [
-        {
-          "selection": "typ1476 21.5",
-          "book": "bk:150",
-          "odds": 2.5
-        },
-        {
-          "selection": "typ1477 21.5",
-          "book": "bk:188",
-          "odds": 1.695
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T21:25:00+00:00",
-      "source": "betburger",
-      "arb_id": "41904574e337d5648fefffcaa86578b2",
-      "is_live": false,
-      "bk_ids": [
         0,
         0,
-        4611686018444165120
+        0,
+        0,
+        1099511627776
       ],
       "direct_links": [
         "",
@@ -8492,23 +8136,23 @@
     {
       "type": "arb",
       "sport": "Futbal",
-      "league": "Italy. Serie A",
+      "league": "France. Ligue 1",
       "event": {
-        "home": "Bologna",
-        "away": "Juventus",
-        "commence": "2027-01-03T19:45:00+00:00"
+        "home": "Brest",
+        "away": "Marseille",
+        "commence": "2027-01-02T16:00:00+00:00"
       },
-      "market": "7:2",
+      "market": "7:5",
       "legs": [
         {
-          "selection": "1 (bez remízy)",
-          "book": "Betfair",
-          "odds": 3.083
+          "selection": "typ283 1.5",
+          "book": "Betsson",
+          "odds": 2.02
         },
         {
-          "selection": "AH 2 0",
-          "book": "1xBet",
-          "odds": 1.502
+          "selection": "typ284 1.5",
+          "book": "bk:458",
+          "odds": 2.02
         }
       ],
       "edge": {
@@ -8517,13 +8161,385 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2027-01-03T19:45:00+00:00",
+      "expires_hint": "2027-01-02T16:00:00+00:00",
       "source": "betburger",
-      "arb_id": "4b644b18fc6335e898b1513fb8b20831",
+      "arb_id": "28c690151048ff6c55bfdf8f2c38558b",
       "is_live": false,
       "bk_ids": [
-        2099200,
+        281474976710656,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        131072
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Spain. Primera",
+      "event": {
+        "home": "Racing Santander",
+        "away": "Athletic Bilbao",
+        "commence": "2027-01-03T17:30:00+00:00"
+      },
+      "market": "7:9",
+      "legs": [
+        {
+          "selection": "typ765 2.5",
+          "book": "Lvbet",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ766 2.5",
+          "book": "Pamestoixima",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T17:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "cd288e16914a59334af7f49cedda24f5",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        2147483648,
+        0,
+        0,
+        0,
+        8
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "France. Ligue 1",
+      "event": {
+        "home": "Brest",
+        "away": "Marseille",
+        "commence": "2027-01-02T16:00:00+00:00"
+      },
+      "market": "7:5",
+      "legs": [
+        {
+          "selection": "typ283 1.5",
+          "book": "Betsson",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ284 1.5",
+          "book": "bk:26",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-02T16:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "8daea09d5448bd49bc2e60b7c659a5be",
+      "is_live": false,
+      "bk_ids": [
+        281475043819520,
         0
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "France. Ligue 1",
+      "event": {
+        "home": "Brest",
+        "away": "Marseille",
+        "commence": "2027-01-02T16:00:00+00:00"
+      },
+      "market": "7:5",
+      "legs": [
+        {
+          "selection": "typ283 1.5",
+          "book": "bk:796",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ284 1.5",
+          "book": "bk:458",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-02T16:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "6f2927c7b54d8a10dfa396cd359bda34",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        131072,
+        0,
+        0,
+        0,
+        0,
+        1099511627776
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Spain. Primera",
+      "event": {
+        "home": "Villarreal",
+        "away": "Sevilla",
+        "commence": "2027-01-03T13:00:00+00:00"
+      },
+      "market": "7:9",
+      "legs": [
+        {
+          "selection": "typ761 5.5",
+          "book": "PariMatch",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ762 5.5",
+          "book": "Pamestoixima",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T13:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "50134ec5ac99d2cb58f3207d1cf3835b",
+      "is_live": false,
+      "bk_ids": [
+        131072,
+        2147483648
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "USA. NHL",
+      "event": {
+        "home": "Detroit Red Wings",
+        "away": "Edmonton Oilers",
+        "commence": "2027-01-02T20:30:00+00:00"
+      },
+      "market": "6:10",
+      "legs": [
+        {
+          "selection": "typ1394 0.5",
+          "book": "bk:34",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ1395 0.5",
+          "book": "Stoiximan",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-02T20:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "63d30754c95f9ed1819fef367bed363f",
+      "is_live": false,
+      "bk_ids": [
+        17179869184,
+        8192
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "USA. NHL",
+      "event": {
+        "home": "Detroit Red Wings",
+        "away": "Edmonton Oilers",
+        "commence": "2027-01-02T20:30:00+00:00"
+      },
+      "market": "6:10",
+      "legs": [
+        {
+          "selection": "typ1394 0.5",
+          "book": "bk:34",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ1395 0.5",
+          "book": "Betano",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-02T20:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "a2e57027701f53eeddae2369fb172804",
+      "is_live": false,
+      "bk_ids": [
+        17179869184,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68719476736
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Hokej",
+      "league": "USA. NHL",
+      "event": {
+        "home": "San Jose Sharks",
+        "away": "Toronto Maple Leafs",
+        "commence": "2027-01-03T00:00:00+00:00"
+      },
+      "market": "6:3",
+      "legs": [
+        {
+          "selection": "Nad 5.5",
+          "book": "Pinnacle",
+          "odds": 1.632
+        },
+        {
+          "selection": "Pod 5.5",
+          "book": "bk:255",
+          "odds": 2.65
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T00:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "5e50e00d3e978d786a9213029d55a509",
+      "is_live": false,
+      "bk_ids": [
+        2,
+        0,
+        0,
+        0,
+        8
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Am. futbal",
+      "league": "USA. NFL",
+      "event": {
+        "home": "Cleveland Browns",
+        "away": "Indianapolis Colts",
+        "commence": "2027-01-03T18:00:00+00:00"
+      },
+      "market": "10:10",
+      "legs": [
+        {
+          "selection": "typ1482 0.5",
+          "book": "Kalshi",
+          "odds": 1.639
+        },
+        {
+          "selection": "typ1483 0.5",
+          "book": "bk:188",
+          "odds": 2.631
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T18:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "109cebb096c8099b13cf896d80e6fbf5",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        4611686018427387904,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        34359738368
       ],
       "direct_links": [
         "",
@@ -8585,21 +8601,565 @@
     {
       "type": "arb",
       "sport": "Futbal",
-      "league": "France. Ligue 1",
+      "league": "Scotland. Premiership",
       "event": {
-        "home": "Monaco",
-        "away": "Nice",
-        "commence": "2027-01-02T20:00:00+00:00"
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:163",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "BetRivers",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "c7323e8604fdc1703cfb63ba72f1071b",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        137438953472,
+        0,
+        0,
+        0,
+        281474976710656
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:129",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "BetRivers",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "9b323ae2927cb9230c31df848b9bc8f7",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        281474976710656
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:163",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "Virginbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "19bce5f7045ba35ceae69a94e849a305",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        137438953472,
+        0,
+        0,
+        16
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:163",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "Betplay",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "99654b6817d70620eb1919f50f150b4b",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        137438953472,
+        0,
+        0,
+        0,
+        0,
+        35184372088832
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:163",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "Olimpo",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "f83068f951d23a6d7e69ec48b3f02a60",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        137438953472,
+        0,
+        0,
+        8589934592
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:129",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "Unibet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "3e25ade2b2a5aa59c8a2dae13ecb5802",
+      "is_live": false,
+      "bk_ids": [
+        524288,
+        0,
+        8
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:163",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "bk:485",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "c0c1ace2edb903ed320bbe71ae2e49d5",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        137438953472,
+        0,
+        0,
+        0,
+        0,
+        17592186044416
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:129",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "Virginbet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "f6c425a96bad72cffd2e1236e36ec379",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        8,
+        0,
+        0,
+        16
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:129",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "bk:485",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "08b7d382647048d1a7969dfab19f89c1",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        17592186044416
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:163",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "Unibet",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "be7c91c1dc667d46961d38b8e66b8b9d",
+      "is_live": false,
+      "bk_ids": [
+        524288,
+        0,
+        137438953472
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:129",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "Betplay",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "7ef1f8b97324f085527e98c143cfd721",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        35184372088832
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "Scotland. Premiership",
+      "event": {
+        "home": "Glasgow Rangers FC",
+        "away": "Celtic",
+        "commence": "2027-01-03T12:00:00+00:00"
+      },
+      "market": "7:8",
+      "legs": [
+        {
+          "selection": "typ55 4.5",
+          "book": "bk:129",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ56 4.5",
+          "book": "Olimpo",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T12:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "17a7775bd9a5a4faa01f65f7a28c546c",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        0,
+        8,
+        0,
+        0,
+        8589934592
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Futbal",
+      "league": "England. Premier League",
+      "event": {
+        "home": "Manchester City",
+        "away": "Tottenham Hotspur",
+        "commence": "2027-01-03T16:30:00+00:00"
       },
       "market": "7:5",
       "legs": [
         {
-          "selection": "typ263 23.5",
-          "book": "Marathon",
+          "selection": "typ281 1.5",
+          "book": "Leon",
           "odds": 2.02
         },
         {
-          "selection": "typ264 23.5",
+          "selection": "typ282 1.5",
           "book": "Superbet",
           "odds": 2.02
         }
@@ -8610,12 +9170,12 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2027-01-02T20:00:00+00:00",
+      "expires_hint": "2027-01-03T16:30:00+00:00",
       "source": "betburger",
-      "arb_id": "40270f4fc7f119a945e64e5eb2460148",
+      "arb_id": "639b883874d790be79bc42285413f7dc",
       "is_live": false,
       "bk_ids": [
-        16,
+        1073741824,
         128
       ],
       "direct_links": [
@@ -8625,592 +9185,24 @@
     },
     {
       "type": "arb",
-      "sport": "Hokej",
-      "league": "Germany. DEL2",
-      "event": {
-        "home": "Ravensburg Towerstars",
-        "away": "ECDC Memmingen Indians",
-        "commence": "2027-01-03T17:30:00+00:00"
-      },
-      "market": "6:3",
-      "legs": [
-        {
-          "selection": "Nad 6.5",
-          "book": "bk:755",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 6.5",
-          "book": "Leon",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T17:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "dc4259a5e5751f2077802ce8cda0a99c",
-      "is_live": false,
-      "bk_ids": [
-        1073741824,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4611686018427387904
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "Germany. DEL2",
-      "event": {
-        "home": "Ravensburg Towerstars",
-        "away": "ECDC Memmingen Indians",
-        "commence": "2027-01-03T17:30:00+00:00"
-      },
-      "market": "6:3",
-      "legs": [
-        {
-          "selection": "Nad 6.5",
-          "book": "bk:755",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 6.5",
-          "book": "bk:490",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T17:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "2ddbf24de7d30c48133ca455ae37f6c1",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        562949953421312,
-        0,
-        0,
-        0,
-        4611686018427387904
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "Germany. DEL2",
-      "event": {
-        "home": "Ravensburg Towerstars",
-        "away": "ECDC Memmingen Indians",
-        "commence": "2027-01-03T17:30:00+00:00"
-      },
-      "market": "6:3",
-      "legs": [
-        {
-          "selection": "Nad 6.5",
-          "book": "bk:755",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 6.5",
-          "book": "Pinnacle",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T17:30:00+00:00",
-      "source": "betburger",
-      "arb_id": "e19f1ce32b5ed03dc35fb3b79bfbacb2",
-      "is_live": false,
-      "bk_ids": [
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4611686018427387904
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. NHL",
-      "event": {
-        "home": "Dallas Stars",
-        "away": "Chicago Blackhawks",
-        "commence": "2027-01-03T01:00:00+00:00"
-      },
-      "market": "6:4",
-      "legs": [
-        {
-          "selection": "Nad 3.5 (dom.)",
-          "book": "bk:71",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 3.5 (dom.)",
-          "book": "Betano",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "d4898c3eaa4b7daea460fee5d7a15edd",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        256,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. NHL",
-      "event": {
-        "home": "Dallas Stars",
-        "away": "Chicago Blackhawks",
-        "commence": "2027-01-03T01:00:00+00:00"
-      },
-      "market": "6:4",
-      "legs": [
-        {
-          "selection": "Nad 3.5 (dom.)",
-          "book": "bk:71",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 3.5 (dom.)",
-          "book": "Stoiximan",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "3857d325c0df6a660702698b3450663b",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8448
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. NHL",
-      "event": {
-        "home": "Dallas Stars",
-        "away": "Chicago Blackhawks",
-        "commence": "2027-01-03T01:00:00+00:00"
-      },
-      "market": "6:4",
-      "legs": [
-        {
-          "selection": "Nad 3.5 (dom.)",
-          "book": "Olimp",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 3.5 (dom.)",
-          "book": "Betano",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "a9a2c9795713d578548e3db20eb3afe8",
-      "is_live": false,
-      "bk_ids": [
-        134217728,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
       "sport": "Futbal",
-      "league": "Spain. Primera",
+      "league": "Italy. Serie C",
       "event": {
-        "home": "Villarreal",
-        "away": "Sevilla",
-        "commence": "2027-01-03T13:00:00+00:00"
+        "home": "Gubbio",
+        "away": "Guidonia Montecelio 1937 FC",
+        "commence": "2027-01-03T13:30:00+00:00"
       },
-      "market": "7:3",
+      "market": "7:8",
       "legs": [
         {
-          "selection": "Nad 3",
-          "book": "Betano",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 3",
-          "book": "bk:480",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T13:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "33c342b165b8ad51895cd92c87bf29ee",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        549755813888,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "Spain. Primera",
-      "event": {
-        "home": "Villarreal",
-        "away": "Sevilla",
-        "commence": "2027-01-03T13:00:00+00:00"
-      },
-      "market": "7:3",
-      "legs": [
-        {
-          "selection": "Nad 3",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 3",
-          "book": "bk:480",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T13:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "700a56b1a030c9178b27158a2ececf94",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        8192,
-        0,
-        0,
-        0,
-        0,
-        0,
-        549755813888
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. NHL",
-      "event": {
-        "home": "Dallas Stars",
-        "away": "Chicago Blackhawks",
-        "commence": "2027-01-03T01:00:00+00:00"
-      },
-      "market": "6:4",
-      "legs": [
-        {
-          "selection": "Nad 3.5 (dom.)",
-          "book": "Fonbet",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 3.5 (dom.)",
-          "book": "Stoiximan",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "220f137a27adf9c56f4e8d758ed07dfe",
-      "is_live": false,
-      "bk_ids": [
-        64,
-        8192
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. NHL",
-      "event": {
-        "home": "Dallas Stars",
-        "away": "Chicago Blackhawks",
-        "commence": "2027-01-03T01:00:00+00:00"
-      },
-      "market": "6:4",
-      "legs": [
-        {
-          "selection": "Nad 3.5 (dom.)",
-          "book": "Fonbet",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 3.5 (dom.)",
-          "book": "Betano",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "ea1de6e6dc1f0986118fa71dbab29c0d",
-      "is_live": false,
-      "bk_ids": [
-        64,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "USA. NHL",
-      "event": {
-        "home": "Dallas Stars",
-        "away": "Chicago Blackhawks",
-        "commence": "2027-01-03T01:00:00+00:00"
-      },
-      "market": "6:4",
-      "legs": [
-        {
-          "selection": "Nad 3.5 (dom.)",
-          "book": "Olimp",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 3.5 (dom.)",
-          "book": "Stoiximan",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T01:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "e005eec8a0981491c7f0d6262eb9b1b5",
-      "is_live": false,
-      "bk_ids": [
-        134217728,
-        8192
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Basketbal",
-      "league": "Turkey. Super League",
-      "event": {
-        "home": "Turk Telekom",
-        "away": "Bahcesehir Koleji",
-        "commence": "2027-01-02T15:00:00+00:00"
-      },
-      "market": "2:3",
-      "legs": [
-        {
-          "selection": "Nad 42.5",
-          "book": "bk:71",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 42.5",
-          "book": "Leon",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-02T15:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "ff26604f1e03f0e86c92923ab0cae187",
-      "is_live": false,
-      "bk_ids": [
-        1073741824,
-        256
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "India. I-League",
-      "event": {
-        "home": "Chanmari FC Lunglei",
-        "away": "Real Kashmir",
-        "commence": "2027-01-02T13:00:00+00:00"
-      },
-      "market": "7:2",
-      "legs": [
-        {
-          "selection": "2 (bez remízy)",
-          "book": "bk:828",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 0",
+          "selection": "typ51 8",
           "book": "Bet365",
           "odds": 2.02
+        },
+        {
+          "selection": "typ52 8.25",
+          "book": "bk:819",
+          "odds": 2.02
         }
       ],
       "edge": {
@@ -9219,9 +9211,9 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2027-01-02T13:00:00+00:00",
+      "expires_hint": "2027-01-03T13:30:00+00:00",
       "source": "betburger",
-      "arb_id": "8b8d9c4691890a3bd8e0a1c5a3925eda",
+      "arb_id": "5c77e2e5546ddc6dd24b1dc73605638c",
       "is_live": false,
       "bk_ids": [
         1024,
@@ -9237,7 +9229,7 @@
         0,
         0,
         0,
-        512
+        1
       ],
       "direct_links": [
         "",
@@ -9247,206 +9239,22 @@
     {
       "type": "arb",
       "sport": "Futbal",
-      "league": "India. I-League",
+      "league": "Italy. Serie A",
       "event": {
-        "home": "Chanmari FC Lunglei",
-        "away": "Real Kashmir",
-        "commence": "2027-01-02T13:00:00+00:00"
-      },
-      "market": "7:2",
-      "legs": [
-        {
-          "selection": "2 (bez remízy)",
-          "book": "Betano",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 0",
-          "book": "Bet365",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-02T13:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "42a474bc9a11043ee66438bea974865b",
-      "is_live": false,
-      "bk_ids": [
-        1024,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        68719476736
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "India. I-League",
-      "event": {
-        "home": "Chanmari FC Lunglei",
-        "away": "Real Kashmir",
-        "commence": "2027-01-02T13:00:00+00:00"
-      },
-      "market": "7:2",
-      "legs": [
-        {
-          "selection": "2 (bez remízy)",
-          "book": "bk:92",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 0",
-          "book": "Bet365",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-02T13:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "bc476368af3cb9f2ef5deba33365ddd0",
-      "is_live": false,
-      "bk_ids": [
-        1024,
-        536870912
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "India. I-League",
-      "event": {
-        "home": "Chanmari FC Lunglei",
-        "away": "Real Kashmir",
-        "commence": "2027-01-02T13:00:00+00:00"
-      },
-      "market": "7:2",
-      "legs": [
-        {
-          "selection": "2 (bez remízy)",
-          "book": "Stoiximan",
-          "odds": 2.02
-        },
-        {
-          "selection": "AH 1 0",
-          "book": "Bet365",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-02T13:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "ddc0ba6a775e01fc1b9b96bac3ef5b81",
-      "is_live": false,
-      "bk_ids": [
-        1024,
-        8192
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Hokej",
-      "league": "Germany. DEL",
-      "event": {
-        "home": "EHC Red Bull Munchen",
-        "away": "Straubing Tigers",
-        "commence": "2027-01-03T13:00:00+00:00"
-      },
-      "market": "6:3",
-      "legs": [
-        {
-          "selection": "Nad 5.5",
-          "book": "bk:714",
-          "odds": 2.02
-        },
-        {
-          "selection": "Pod 5.5",
-          "book": "FortuneJack",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T13:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "cbb1c4d7044a8b2d948fc9beb3022dd3",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2097152
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Am. futbal",
-      "league": "USA. NCAA",
-      "event": {
-        "home": "Wisconsin Badgers",
-        "away": "Oklahoma Sooners",
+        "home": "AS Roma",
+        "away": "Frosinone",
         "commence": "2027-01-02T17:00:00+00:00"
       },
-      "market": "10:1",
+      "market": "7:5",
       "legs": [
         {
-          "selection": "1",
-          "book": "bk:433",
+          "selection": "typ1190 21.5",
+          "book": "PariMatch",
           "odds": 2.02
         },
         {
-          "selection": "2",
-          "book": "bk:456",
+          "selection": "typ1191 21.5",
+          "book": "Superbet",
           "odds": 2.02
         }
       ],
@@ -9458,59 +9266,10 @@
       "label": "surebet",
       "expires_hint": "2027-01-02T17:00:00+00:00",
       "source": "betburger",
-      "arb_id": "891d7263ff1b644c3d9734ec03adfb96",
+      "arb_id": "18cb7d88a287f8da52b922085135f7db",
       "is_live": false,
       "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        36028797018963968,
-        32768
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Am. futbal",
-      "league": "USA. NFL",
-      "event": {
-        "home": "Cleveland Browns",
-        "away": "Indianapolis Colts",
-        "commence": "2027-01-03T18:00:00+00:00"
-      },
-      "market": "10:10",
-      "legs": [
-        {
-          "selection": "typ1096 12.5",
-          "book": "bk:196",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ1097 12.5",
-          "book": "Betsson",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T18:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "a20300d3b7c9d34d10c02f1182a73134",
-      "is_live": false,
-      "bk_ids": [
-        281474976710656,
-        0,
-        0,
+        131072,
         128
       ],
       "direct_links": [
@@ -9520,23 +9279,157 @@
     },
     {
       "type": "arb",
-      "sport": "Tenis",
-      "league": "World. ATP. Brisbane. Doubles",
+      "sport": "Basketbal",
+      "league": "Korea Republic. WKBL Women",
       "event": {
-        "home": "Collignon, Raphael/Faria, Jaime",
-        "away": "Diaz Acosta, Facundo/Kubler, Jason",
-        "commence": "2027-01-04T01:00:00+00:00"
+        "home": "Yongin Samsung Life Blue Minx Women",
+        "away": "Asan Woori Bank Wibee Hansae Women",
+        "commence": "2027-01-03T07:00:00+00:00"
       },
-      "market": "8:1",
+      "market": "2:4",
+      "legs": [
+        {
+          "selection": "Nad 17.5 (hos.)",
+          "book": "bk:74",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 17.5 (hos.)",
+          "book": "Betano",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T07:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "fd2024b1dbd75214a1a1172b8b2aff57",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        2048,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68719476736
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Korea Republic. WKBL Women",
+      "event": {
+        "home": "Yongin Samsung Life Blue Minx Women",
+        "away": "Asan Woori Bank Wibee Hansae Women",
+        "commence": "2027-01-03T07:00:00+00:00"
+      },
+      "market": "2:4",
+      "legs": [
+        {
+          "selection": "Nad 17.5 (hos.)",
+          "book": "bk:74",
+          "odds": 2.02
+        },
+        {
+          "selection": "Pod 17.5 (hos.)",
+          "book": "Stoiximan",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T07:00:00+00:00",
+      "source": "betburger",
+      "arb_id": "4ef597e32a15fb8a472aa87041c6046d",
+      "is_live": false,
+      "bk_ids": [
+        0,
+        10240
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "USA. NBA",
+      "event": {
+        "home": "Atlanta Hawks",
+        "away": "Dallas Mavericks",
+        "commence": "2027-01-03T00:30:00+00:00"
+      },
+      "market": "2:10",
+      "legs": [
+        {
+          "selection": "typ972 3.5",
+          "book": "bk:150",
+          "odds": 2.02
+        },
+        {
+          "selection": "typ973 3.5",
+          "book": "bk:61",
+          "odds": 2.02
+        }
+      ],
+      "edge": {
+        "metric": "arb_profit_pct",
+        "value": 1.0
+      },
+      "confidence": null,
+      "label": "surebet",
+      "expires_hint": "2027-01-03T00:30:00+00:00",
+      "source": "betburger",
+      "arb_id": "2057c612895e0409b0c20ac579f74048",
+      "is_live": false,
+      "bk_ids": [
+        2305843009213693952,
+        0,
+        16777216
+      ],
+      "direct_links": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "arb",
+      "sport": "Basketbal",
+      "league": "Australia. NBL",
+      "event": {
+        "home": "New Zealand Breakers",
+        "away": "Perth Wildcats",
+        "commence": "2027-01-03T04:00:00+00:00"
+      },
+      "market": "2:1",
       "legs": [
         {
           "selection": "1",
-          "book": "Betfair",
+          "book": "bk:148",
           "odds": 2.02
         },
         {
           "selection": "2",
-          "book": "bk:131",
+          "book": "bk:22",
           "odds": 2.02
         }
       ],
@@ -9546,276 +9439,14 @@
       },
       "confidence": null,
       "label": "surebet",
-      "expires_hint": "2027-01-04T01:00:00+00:00",
+      "expires_hint": "2027-01-03T04:00:00+00:00",
       "source": "betburger",
-      "arb_id": "506c8c740fddf8c9c52d929e56a5471e",
+      "arb_id": "3d1feaa49915b16d029ef81d9de4fd33",
       "is_live": false,
       "bk_ids": [
-        2048,
+        4194304,
         0,
-        32
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Am. futbal",
-      "league": "USA. NFL",
-      "event": {
-        "home": "Dallas Cowboys",
-        "away": "New York Giants",
-        "commence": "2027-01-03T18:00:00+00:00"
-      },
-      "market": "10:10",
-      "legs": [
-        {
-          "selection": "typ1072 1.5",
-          "book": "Betsson",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ1073 1.5",
-          "book": "bk:831",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T18:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "f057c06b4a22e7e14c03324bd532d062",
-      "is_live": false,
-      "bk_ids": [
-        281474976710656,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4096
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Am. futbal",
-      "league": "USA. NFL",
-      "event": {
-        "home": "Dallas Cowboys",
-        "away": "New York Giants",
-        "commence": "2027-01-03T18:00:00+00:00"
-      },
-      "market": "10:10",
-      "legs": [
-        {
-          "selection": "typ1054 129.5",
-          "book": "bk:831",
-          "odds": 2.0
-        },
-        {
-          "selection": "typ1055 129.5",
-          "book": "bk:188",
-          "odds": 2.04
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-03T18:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "7ffb670243848f290d38a54d7ddea166",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        4611686018427387904,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4096
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Premier League",
-      "event": {
-        "home": "Liverpool",
-        "away": "Coventry City",
-        "commence": "2027-01-02T15:00:00+00:00"
-      },
-      "market": "7:8",
-      "legs": [
-        {
-          "selection": "typ49 -4.5",
-          "book": "bk:81",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ50 4.5",
-          "book": "bk:795",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-02T15:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "24c7006a382088851cfaea912082e60b",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        262144,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        549755813888
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Premier League",
-      "event": {
-        "home": "Liverpool",
-        "away": "Coventry City",
-        "commence": "2027-01-02T15:00:00+00:00"
-      },
-      "market": "7:8",
-      "legs": [
-        {
-          "selection": "typ49 -4.5",
-          "book": "Marathon (IT)",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ50 4.5",
-          "book": "bk:795",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-02T15:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "e4e08efe87e34faa9dc5fdde044e985d",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        128,
-        0,
-        0,
-        0,
-        0,
-        549755813888
-      ],
-      "direct_links": [
-        "",
-        ""
-      ]
-    },
-    {
-      "type": "arb",
-      "sport": "Futbal",
-      "league": "England. Premier League",
-      "event": {
-        "home": "Liverpool",
-        "away": "Coventry City",
-        "commence": "2027-01-02T15:00:00+00:00"
-      },
-      "market": "7:8",
-      "legs": [
-        {
-          "selection": "typ49 -4.5",
-          "book": "bk:736",
-          "odds": 2.02
-        },
-        {
-          "selection": "typ50 4.5",
-          "book": "bk:795",
-          "odds": 2.02
-        }
-      ],
-      "edge": {
-        "metric": "arb_profit_pct",
-        "value": 1.0
-      },
-      "confidence": null,
-      "label": "surebet",
-      "expires_hint": "2027-01-02T15:00:00+00:00",
-      "source": "betburger",
-      "arb_id": "a43c00979989305ca3fbbbf5b94fd7dc",
-      "is_live": false,
-      "bk_ids": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        8796093022208,
-        549755813888
+        4194304
       ],
       "direct_links": [
         "",
